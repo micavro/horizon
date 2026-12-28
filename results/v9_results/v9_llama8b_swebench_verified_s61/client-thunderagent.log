@@ -1,0 +1,2 @@
+{"thunder_admission": {"pause_checks": 178, "pauses": 181, "restores": 176, "admitted": 40, "max_active_seen": 34}}
+{"programs": 40, "wall_s": 3731.8, "out": "/home/lhy/branching/ab/v9_llama8b_swebench_verified_s61/thunderagent.jsonl"}

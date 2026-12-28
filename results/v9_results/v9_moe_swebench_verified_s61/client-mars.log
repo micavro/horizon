@@ -1,0 +1,2 @@
+{"mars_admission": {"admitted": 48, "deadlock_admits": 0, "window_min_seen": 4}}
+{"programs": 48, "wall_s": 1469.3, "out": "/home/lhy/branching/ab/v9_moe_swebench_verified_s61/mars.jsonl"}

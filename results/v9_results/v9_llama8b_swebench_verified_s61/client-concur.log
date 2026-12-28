@@ -1,0 +1,2 @@
+{"concur_admission": {"w_min_seen": 4, "w_max_seen": 64, "inc_steps": 111, "dec_steps": 36, "pauses": 117, "admitted": 40}}
+{"programs": 40, "wall_s": 3741.1, "out": "/home/lhy/branching/ab/v9_llama8b_swebench_verified_s61/concur.jsonl"}

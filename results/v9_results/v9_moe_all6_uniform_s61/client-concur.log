@@ -1,0 +1,2 @@
+{"concur_admission": {"w_min_seen": 4, "w_max_seen": 64, "inc_steps": 239, "dec_steps": 64, "pauses": 366, "admitted": 72}}
+{"programs": 72, "wall_s": 2227.8, "out": "/home/lhy/branching/ab/v9_moe_all6_uniform_s61/concur.jsonl"}
