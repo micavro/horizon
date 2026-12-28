@@ -1,0 +1,2 @@
+{"thunder_admission": {"pause_checks": 140, "pauses": 197, "restores": 187, "admitted": 72, "max_active_seen": 40}}
+{"programs": 72, "written": 72, "ok": 72, "failed": 0, "invalid": 0, "unique_programs": 72, "wall_s": 2254.7, "out": "/data01/lhy/branching/ab/v10_moe_all6_uniform_s61/thunderagent.jsonl"}

@@ -1,0 +1,2 @@
+{"thunder_admission": {"pause_checks": 39, "pauses": 144, "restores": 135, "admitted": 100, "max_active_seen": 60}}
+{"programs": 100, "written": 100, "ok": 100, "failed": 0, "invalid": 0, "unique_programs": 100, "wall_s": 1475.0, "out": "/data3/lhy/branching/ab/v10_a800_llama70b_suite_mixed_s61/thunderagent.jsonl"}

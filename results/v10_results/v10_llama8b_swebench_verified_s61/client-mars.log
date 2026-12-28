@@ -1,0 +1,2 @@
+{"mars_admission": {"admitted": 40, "deadlock_admits": 0, "window_min_seen": 4}}
+{"programs": 40, "written": 40, "ok": 40, "failed": 0, "invalid": 0, "unique_programs": 40, "wall_s": 2752.3, "out": "/data01/lhy/branching/ab/v10_llama8b_swebench_verified_s61/mars.jsonl"}

@@ -1,0 +1,2 @@
+{"thunder_admission": {"pause_checks": 158, "pauses": 270, "restores": 252, "admitted": 80, "max_active_seen": 29}}
+{"programs": 80, "written": 80, "ok": 80, "failed": 0, "invalid": 0, "unique_programs": 80, "wall_s": 2621.3, "out": "/home/lhy/branching/ab_sweep/8b_suite_rates_s61/r014/thunderagent.jsonl"}

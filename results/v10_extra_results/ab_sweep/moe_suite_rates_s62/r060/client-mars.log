@@ -1,0 +1,2 @@
+{"mars_admission": {"admitted": 120, "deadlock_admits": 0, "window_min_seen": 4}}
+{"programs": 120, "written": 120, "ok": 120, "failed": 0, "invalid": 0, "unique_programs": 120, "wall_s": 2890.8, "out": "/home/lhy/branching/ab_sweep/moe_suite_rates_s62/r060/mars.jsonl"}

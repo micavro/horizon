@@ -1,0 +1,2 @@
+{"thunder_admission": {"pause_checks": 274, "pauses": 291, "restores": 275, "admitted": 60, "max_active_seen": 24}}
+{"programs": 60, "written": 60, "ok": 60, "failed": 0, "invalid": 0, "unique_programs": 60, "wall_s": 3404.0, "out": "/home/lhy/branching/ab_diag/diag_wp_8b_all6/thunderagent_seed0.jsonl"}
