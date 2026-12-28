@@ -1,0 +1,292 @@
+[
+ {
+  "file": "live_tree_search_120.jsonl",
+  "programs": 120,
+  "status": {
+   "ok": 120
+  },
+  "invalid_dags": 0,
+  "errors": {},
+  "llm_calls": 2977,
+  "llm_calls_per_program": {
+   "n": 120,
+   "p50": 15,
+   "p90": 55,
+   "p99": 59,
+   "max": 59
+  },
+  "fork_width": {
+   "n": 203,
+   "p50": 4,
+   "p90": 5,
+   "p99": 5,
+   "max": 5
+  },
+  "forks": 203,
+  "and_joins": 114,
+  "or_collapses": 89,
+  "reflect_retries": 114,
+  "cancelled_llm_calls": 46,
+  "cancelled_llm_calls_started": 46,
+  "new_tokens": {
+   "n": 2931,
+   "p50": 153,
+   "p90": 3997,
+   "p99": 8067,
+   "max": 13473
+  },
+  "prompt_tokens": {
+   "n": 2931,
+   "p50": 1029,
+   "p90": 5033,
+   "p99": 9202,
+   "max": 14572
+  },
+  "output_tokens": {
+   "n": 2931,
+   "p50": 32,
+   "p90": 86,
+   "p99": 121,
+   "max": 161
+  },
+  "cached_share": 0.286,
+  "truncated_outputs": 20,
+  "truncated_by_max_tokens": {
+   "48": 20
+  },
+  "near_ctx_limit_calls": 0,
+  "tool_obs_words": {
+   "fetch": {
+    "n": 749,
+    "p50": 2213,
+    "p90": 4524,
+    "p99": 5771,
+    "max": 5923
+   },
+   "search": {
+    "n": 815,
+    "p50": 536,
+    "p90": 617,
+    "p99": 627,
+    "max": 640
+   },
+   "verify": {
+    "n": 621,
+    "p50": 0,
+    "p90": 0,
+    "p99": 0,
+    "max": 0
+   }
+  },
+  "tool_injected_s": {
+   "n": 2185,
+   "p50": 1.1758458868515524,
+   "p90": 9.097946232729068,
+   "p99": 86.50909133531272,
+   "max": 600.0
+  },
+  "llm_call_latency_s": {
+   "n": 2931,
+   "p50": 0.7433941789786331,
+   "p90": 2.623542026965879,
+   "p99": 5.47591315000318,
+   "max": 12.263139606977347
+  },
+  "program_jct_s": {
+   "n": 120,
+   "p50": 15.193643300037365,
+   "p90": 267.9658182869898,
+   "p99": 644.3351871289779,
+   "max": 748.6881265080301
+  }
+ },
+ {
+  "file": "live_mixed_150.jsonl",
+  "programs": 150,
+  "status": {
+   "ok": 150
+  },
+  "invalid_dags": 0,
+  "errors": {},
+  "llm_calls": 874,
+  "llm_calls_per_program": {
+   "n": 150,
+   "p50": 6,
+   "p90": 6,
+   "p99": 10,
+   "max": 12
+  },
+  "fork_width": {
+   "n": 0,
+   "p50": null,
+   "p90": null,
+   "p99": null,
+   "max": null
+  },
+  "forks": 0,
+  "and_joins": 0,
+  "or_collapses": 0,
+  "reflect_retries": 0,
+  "cancelled_llm_calls": 0,
+  "cancelled_llm_calls_started": 0,
+  "new_tokens": {
+   "n": 874,
+   "p50": 469,
+   "p90": 611,
+   "p99": 10529,
+   "max": 18482
+  },
+  "prompt_tokens": {
+   "n": 874,
+   "p50": 1539,
+   "p90": 5100,
+   "p99": 14619,
+   "max": 18482
+  },
+  "output_tokens": {
+   "n": 874,
+   "p50": 13,
+   "p90": 105,
+   "p99": 205,
+   "max": 293
+  },
+  "cached_share": 0.379,
+  "truncated_outputs": 24,
+  "truncated_by_max_tokens": {
+   "48": 24
+  },
+  "near_ctx_limit_calls": 0,
+  "tool_obs_words": {
+   "fetch": {
+    "n": 110,
+    "p50": 5156,
+    "p90": 9006,
+    "p99": 11543,
+    "max": 11917
+   },
+   "search": {
+    "n": 751,
+    "p50": 313,
+    "p90": 815,
+    "p99": 963,
+    "max": 986
+   }
+  },
+  "tool_injected_s": {
+   "n": 861,
+   "p50": 1.7406205408437216,
+   "p90": 14.856536128542713,
+   "p99": 102.12176209525067,
+   "max": 600.0
+  },
+  "llm_call_latency_s": {
+   "n": 874,
+   "p50": 0.26421121903695166,
+   "p90": 1.8228187880013138,
+   "p99": 4.154761740996037,
+   "max": 5.827076330024283
+  },
+  "program_jct_s": {
+   "n": 150,
+   "p50": 25.8915611889679,
+   "p90": 87.04891329997918,
+   "p99": 650.8387651150115,
+   "max": 726.8347610020428
+  }
+ },
+ {
+  "file": "live_deep_research_60.jsonl",
+  "programs": 60,
+  "status": {
+   "ok": 59,
+   "failed": 1
+  },
+  "invalid_dags": 0,
+  "errors": {
+   "Server disconnected": 1
+  },
+  "llm_calls": 3067,
+  "llm_calls_per_program": {
+   "n": 60,
+   "p50": 50,
+   "p90": 62,
+   "p99": 74,
+   "max": 74
+  },
+  "fork_width": {
+   "n": 60,
+   "p50": 8,
+   "p90": 8,
+   "p99": 8,
+   "max": 8
+  },
+  "forks": 60,
+  "and_joins": 59,
+  "or_collapses": 0,
+  "reflect_retries": 0,
+  "cancelled_llm_calls": 1,
+  "cancelled_llm_calls_started": 1,
+  "new_tokens": {
+   "n": 3066,
+   "p50": 434,
+   "p90": 6787,
+   "p99": 14125,
+   "max": 32843
+  },
+  "prompt_tokens": {
+   "n": 3066,
+   "p50": 2260,
+   "p90": 9001,
+   "p99": 16823,
+   "max": 33998
+  },
+  "output_tokens": {
+   "n": 3066,
+   "p50": 45,
+   "p90": 99,
+   "p99": 149,
+   "max": 211
+  },
+  "cached_share": 0.378,
+  "truncated_outputs": 0,
+  "truncated_by_max_tokens": {},
+  "near_ctx_limit_calls": 0,
+  "tool_obs_words": {
+   "fetch": {
+    "n": 996,
+    "p50": 3146,
+    "p90": 6864,
+    "p99": 14374,
+    "max": 21559
+   },
+   "search": {
+    "n": 997,
+    "p50": 548,
+    "p90": 620,
+    "p99": 633,
+    "max": 643
+   }
+  },
+  "tool_injected_s": {
+   "n": 1993,
+   "p50": 1.7531667712957297,
+   "p90": 15.936590739225096,
+   "p99": 190.68932206151445,
+   "max": 600.0
+  },
+  "llm_call_latency_s": {
+   "n": 3066,
+   "p50": 1.684534456988331,
+   "p90": 7.029508111998439,
+   "p99": 21.187355247035157,
+   "max": 39.70266000495758
+  },
+  "program_jct_s": {
+   "n": 59,
+   "p50": 163.39707572897896,
+   "p90": 523.6325864849496,
+   "p99": 641.5174870500341,
+   "max": 641.5174870500341
+  }
+ }
+]

@@ -1,0 +1,12 @@
+A qwen30b_a3b_tp2  P_obs=4k load=0.7: vs prog | cp all +0% dag +0% hp +0% | cp2 all +0% dag +0% hp +0% | oracle cp2 vs oracle prog all +0% dag +0% hp +0% | gate_cp2 vs gate_prog all -1% dag -1% hp -1%
+A qwen30b_a3b_tp2  P_obs=4k load=0.9: vs prog | cp all +0% dag +0% hp +0% | cp2 all +0% dag +0% hp +0% | oracle cp2 vs oracle prog all +0% dag +0% hp +0% | gate_cp2 vs gate_prog all -1% dag -1% hp -1%
+A qwen30b_a3b_tp2  P_obs=8k load=0.7: vs prog | cp all +0% dag +0% hp +0% | cp2 all +0% dag +0% hp +0% | oracle cp2 vs oracle prog all +0% dag +0% hp +0% | gate_cp2 vs gate_prog all -1% dag -2% hp -0%
+A qwen30b_a3b_tp2  P_obs=8k load=0.9: vs prog | cp all +0% dag +0% hp +0% | cp2 all +0% dag -0% hp +0% | oracle cp2 vs oracle prog all -0% dag -0% hp -0% | gate_cp2 vs gate_prog all -2% dag -4% hp -0%
+A qwen30b_a3b_tp2  P_obs=16k load=0.7: vs prog | cp all +0% dag +0% hp +0% | cp2 all +0% dag +0% hp +0% | oracle cp2 vs oracle prog all +0% dag +0% hp +0% | gate_cp2 vs gate_prog all -0% dag -2% hp +1%
+A qwen30b_a3b_tp2  P_obs=16k load=0.9: vs prog | cp all +1% dag +1% hp +1% | cp2 all +1% dag +1% hp +1% | oracle cp2 vs oracle prog all +0% dag +0% hp -0% | gate_cp2 vs gate_prog all -9% dag -16% hp -1%
+A llama8b          P_obs=4k load=0.7: vs prog | cp all +0% dag +0% hp +0% | cp2 all +0% dag +0% hp +0% | oracle cp2 vs oracle prog all +0% dag +0% hp +0% | gate_cp2 vs gate_prog all -0% dag +0% hp -1%
+A llama8b          P_obs=4k load=0.9: vs prog | cp all +0% dag +0% hp +0% | cp2 all -0% dag -0% hp -0% | oracle cp2 vs oracle prog all -0% dag -0% hp -0% | gate_cp2 vs gate_prog all -0% dag +0% hp -1%
+A llama8b          P_obs=8k load=0.7: vs prog | cp all -0% dag +0% hp -0% | cp2 all -0% dag -0% hp -0% | oracle cp2 vs oracle prog all -0% dag -0% hp -0% | gate_cp2 vs gate_prog all -1% dag -1% hp -1%
+A llama8b          P_obs=8k load=0.9: vs prog | cp all -0% dag -0% hp -1% | cp2 all -1% dag -0% hp -1% | oracle cp2 vs oracle prog all -0% dag -1% hp -0% | gate_cp2 vs gate_prog all +8% dag +13% hp -3%
+A llama8b          P_obs=16k load=0.7: vs prog | cp all -1% dag -0% hp -1% | cp2 all -1% dag -1% hp -1% | oracle cp2 vs oracle prog all -0% dag -0% hp -0% | gate_cp2 vs gate_prog all -8% dag -11% hp -5%
+A llama8b          P_obs=16k load=0.9: vs prog | cp all -1% dag -1% hp -1% | cp2 all -1% dag -0% hp -1% | oracle cp2 vs oracle prog all -1% dag -0% hp -2% | gate_cp2 vs gate_prog all -7% dag -6% hp -7%

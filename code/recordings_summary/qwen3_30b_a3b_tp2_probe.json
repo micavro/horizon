@@ -1,0 +1,61 @@
+{
+ "prefill": [
+  {
+   "tokens": 2048,
+   "seconds": 0.1545,
+   "tok_per_s": 13256
+  },
+  {
+   "tokens": 2048,
+   "seconds": 0.1514,
+   "tok_per_s": 13526
+  },
+  {
+   "tokens": 8192,
+   "seconds": 0.5886,
+   "tok_per_s": 13917
+  },
+  {
+   "tokens": 8192,
+   "seconds": 0.5847,
+   "tok_per_s": 14011
+  },
+  {
+   "tokens": 16384,
+   "seconds": 1.4294,
+   "tok_per_s": 11462
+  },
+  {
+   "tokens": 16384,
+   "seconds": 1.4267,
+   "tok_per_s": 11484
+  },
+  {
+   "tokens": 32768,
+   "seconds": 4.081,
+   "tok_per_s": 8029
+  },
+  {
+   "tokens": 32768,
+   "seconds": 4.0818,
+   "tok_per_s": 8028
+  }
+ ],
+ "decode": [
+  {
+   "batch": 1,
+   "seconds": 2.087,
+   "step_ms": 7.88
+  },
+  {
+   "batch": 8,
+   "seconds": 4.269,
+   "step_ms": 16.44
+  },
+  {
+   "batch": 16,
+   "seconds": 5.862,
+   "step_ms": 22.69
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+E1 llama8b          P=16k n_d=100 load=0.8 sigma=0.4: vsproxy | oracle all +1% hp +10% lp +58% | est all +2% hp +9% lp +41% | est+guard all +1% hp +4% lp +20% | guard vs fcfs all +2%
+E1 llama8b          P=16k n_d=100 load=0.8 sigma=0.7: vsproxy | oracle all +1% hp +10% lp +58% | est all +0% hp +6% lp +31% | est+guard all +0% hp +4% lp +19% | guard vs fcfs all +1%
+E1 llama8b          P=32k n_d=30 load=0.8 sigma=0.4: vsproxy | oracle all +17% hp +31% lp +3% | est all +16% hp +28% lp +1% | est+guard all +14% hp +25% lp +0% | guard vs fcfs all +37%
+E1 llama8b          P=32k n_d=30 load=0.8 sigma=0.7: vsproxy | oracle all +18% hp +32% lp +1% | est all +15% hp +31% lp +5% | est+guard all +12% hp +26% lp +6% | guard vs fcfs all +35%
+E1 llama8b          P=64k n_d=10 load=0.95 sigma=0.4: vsproxy | oracle all +11% hp +19% lp +2% | est all +9% hp +17% lp +2% | est+guard all +9% hp +17% lp +2% | guard vs fcfs all +29%
+E1 llama8b          P=64k n_d=10 load=0.95 sigma=0.7: vsproxy | oracle all +13% hp +20% lp -1% | est all +11% hp +18% lp +0% | est+guard all +11% hp +18% lp +0% | guard vs fcfs all +29%
+E1 qwen30b_a3b_tp2  P=64k n_d=100 load=0.95 sigma=0.4: vsproxy | oracle all +43% hp +63% lp -5% | est all +41% hp +62% lp -0% | est+guard all +38% hp +58% lp -2% | guard vs fcfs all +58%
+E1 qwen30b_a3b_tp2  P=64k n_d=100 load=0.95 sigma=0.7: vsproxy | oracle all +44% hp +64% lp -5% | est all +41% hp +64% lp +2% | est+guard all +38% hp +57% lp +0% | guard vs fcfs all +57%
+E1 qwen30b_a3b_tp2  P=16k n_d=10 load=0.95 sigma=0.4: vsproxy | oracle all +31% hp +37% lp -20% | est all +28% hp +36% lp -17% | est+guard all -1% hp -3% lp -0% | guard vs fcfs all +34%
+E1 qwen30b_a3b_tp2  P=16k n_d=10 load=0.95 sigma=0.7: vsproxy | oracle all +32% hp +38% lp -22% | est all +27% hp +34% lp -15% | est+guard all +3% hp +3% lp -2% | guard vs fcfs all +36%
+E1 qwen30b_a3b_tp2  P=8k n_d=10 load=0.8 sigma=0.4: vsproxy | oracle all +12% hp +14% lp -2% | est all +12% hp +14% lp -1% | est+guard all +9% hp +12% lp +3% | guard vs fcfs all +9%
+E1 qwen30b_a3b_tp2  P=8k n_d=10 load=0.8 sigma=0.7: vsproxy | oracle all +12% hp +14% lp -2% | est all +11% hp +13% lp -2% | est+guard all +9% hp +12% lp +2% | guard vs fcfs all +9%
+E2 llama8b          P_obs=4k load=0.7: vs proxy_prog | proxy_cp all +0% dag +0% hp +0% | gate_prog all +1% dag -4% hp +4% | gate_cp all +1% dag -3% hp +2% | gate_cp vs fcfs all +1%
+E2 llama8b          P_obs=4k load=0.9: vs proxy_prog | proxy_cp all +0% dag -0% hp +0% | gate_prog all -4% dag -4% hp -4% | gate_cp all -5% dag -3% hp -6% | gate_cp vs fcfs all +5%
+E2 llama8b          P_obs=8k load=0.7: vs proxy_prog | proxy_cp all +0% dag +0% hp +0% | gate_prog all +3% dag +1% hp +3% | gate_cp all +1% dag -1% hp +3% | gate_cp vs fcfs all +5%
+E2 llama8b          P_obs=8k load=0.9: vs proxy_prog | proxy_cp all +0% dag +0% hp +0% | gate_prog all +6% dag -2% hp +9% | gate_cp all +5% dag -3% hp +8% | gate_cp vs fcfs all +7%
+E2 llama8b          P_obs=16k load=0.7: vs proxy_prog | proxy_cp all -3% dag +1% hp -5% | gate_prog all -1% dag -0% hp -2% | gate_cp all -4% dag -1% hp -6% | gate_cp vs fcfs all +36%
+E2 llama8b          P_obs=16k load=0.9: vs proxy_prog | proxy_cp all -1% dag -3% hp +0% | gate_prog all -1% dag -3% hp -1% | gate_cp all -2% dag -1% hp -3% | gate_cp vs fcfs all +33%
+E2 llama8b          P_obs=32k load=0.7: vs proxy_prog | proxy_cp all -6% dag -1% hp -14% | gate_prog all +16% dag +7% hp +30% | gate_cp all +13% dag +5% hp +25% | gate_cp vs fcfs all +45%
+E2 llama8b          P_obs=32k load=0.9: vs proxy_prog | proxy_cp all -6% dag -1% hp -14% | gate_prog all +16% dag +7% hp +30% | gate_cp all +13% dag +5% hp +25% | gate_cp vs fcfs all +45%
+E2 qwen30b_a3b_tp2  P_obs=4k load=0.7: vs proxy_prog | proxy_cp all +0% dag +0% hp +0% | gate_prog all +5% dag +1% hp +6% | gate_cp all +5% dag -0% hp +7% | gate_cp vs fcfs all +5%
+E2 qwen30b_a3b_tp2  P_obs=4k load=0.9: vs proxy_prog | proxy_cp all +0% dag +0% hp +0% | gate_prog all +7% dag -1% hp +10% | gate_cp all +7% dag -2% hp +10% | gate_cp vs fcfs all +7%
+E2 qwen30b_a3b_tp2  P_obs=8k load=0.7: vs proxy_prog | proxy_cp all +0% dag +0% hp +0% | gate_prog all +11% dag +4% hp +13% | gate_cp all +10% dag +6% hp +11% | gate_cp vs fcfs all +10%
+E2 qwen30b_a3b_tp2  P_obs=8k load=0.9: vs proxy_prog | proxy_cp all -0% dag +0% hp -0% | gate_prog all +13% dag +3% hp +18% | gate_cp all +13% dag +2% hp +17% | gate_cp vs fcfs all +15%
+E2 qwen30b_a3b_tp2  P_obs=16k load=0.7: vs proxy_prog | proxy_cp all -0% dag -0% hp -0% | gate_prog all +15% dag +7% hp +18% | gate_cp all +10% dag +6% hp +11% | gate_cp vs fcfs all +16%
+E2 qwen30b_a3b_tp2  P_obs=16k load=0.9: vs proxy_prog | proxy_cp all +0% dag -0% hp +1% | gate_prog all +17% dag +8% hp +22% | gate_cp all +16% dag +9% hp +20% | gate_cp vs fcfs all +23%
+E2 qwen30b_a3b_tp2  P_obs=32k load=0.7: vs proxy_prog | proxy_cp all -0% dag +3% hp -6% | gate_prog all +26% dag +11% hp +42% | gate_cp all +27% dag +14% hp +40% | gate_cp vs fcfs all +37%
+E2 qwen30b_a3b_tp2  P_obs=32k load=0.9: vs proxy_prog | proxy_cp all -0% dag +3% hp -6% | gate_prog all +26% dag +11% hp +42% | gate_cp all +27% dag +14% hp +40% | gate_cp vs fcfs all +37%

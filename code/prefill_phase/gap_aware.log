@@ -1,0 +1,12 @@
+SER llama8b          P=16k n_d=100 load=0.8: sprint2 all -1% hp +5% lp +32% | gap all -2% hp -0% lp +14%
+SER llama8b          P=32k n_d=30 load=0.8: sprint2 all +16% hp +30% lp +4% | gap all +11% hp +19% lp +0%
+SER llama8b          P=16k n_d=10 load=0.95: sprint2 all -1% hp +6% lp +10% | gap all +3% hp +8% lp +3%
+SER qwen30b_a3b_tp2  P=64k n_d=100 load=0.95: sprint2 all +41% hp +64% lp +2% | gap all +29% hp +47% lp +4%
+SER qwen30b_a3b_tp2  P=16k n_d=10 load=0.95: sprint2 all +27% hp +36% lp -14% | gap all +3% hp +5% lp -0%
+SER qwen30b_a3b_tp2  P=8k n_d=10 load=0.8: sprint2 all +11% hp +13% lp -0% | gap all +10% hp +13% lp +2%
+DAG llama8b          P_obs=8k load=0.9: sprint2 all -31% dag -79% hp -7% | gap all -10% dag -17% hp -7%
+DAG llama8b          P_obs=16k load=0.9: sprint2 all -24% dag -68% hp +14% | gap all -16% dag -12% hp -19%
+DAG llama8b          P_obs=32k load=0.9: sprint2 all +1% dag -19% hp +45% | gap all +2% dag -3% hp +12%
+DAG qwen30b_a3b_tp2  P_obs=8k load=0.9: sprint2 all +28% dag +15% hp +34% | gap all +25% dag +13% hp +30%
+DAG qwen30b_a3b_tp2  P_obs=16k load=0.9: sprint2 all +45% dag +38% hp +50% | gap all +29% dag +26% hp +31%
+DAG qwen30b_a3b_tp2  P_obs=32k load=0.9: sprint2 all +50% dag +37% hp +59% | gap all +40% dag +27% hp +48%

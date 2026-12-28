@@ -1,0 +1,18 @@
+G llama8b          P=16k n_d=100 load=0.8 sigma=0.7: est all +0% hp +6% lp +31% | budget1 all -1% hp +2% lp +14% | budget2 all -0% hp +3% lp +21%
+G llama8b          P=32k n_d=30 load=0.8 sigma=0.7: est all +15% hp +31% lp +5% | budget1 all +16% hp +31% lp +2% | budget2 all +13% hp +26% lp +5%
+G llama8b          P=64k n_d=10 load=0.95 sigma=0.7: est all +11% hp +18% lp +0% | budget1 all +11% hp +18% lp +0% | budget2 all +11% hp +18% lp +0%
+G qwen30b_a3b_tp2  P=64k n_d=100 load=0.95 sigma=0.7: est all +41% hp +64% lp +2% | budget1 all +40% hp +61% lp +1% | budget2 all +42% hp +64% lp +1%
+G qwen30b_a3b_tp2  P=16k n_d=10 load=0.95 sigma=0.7: est all +27% hp +34% lp -15% | budget1 all +1% hp +0% lp -1% | budget2 all +4% hp +6% lp -2%
+G qwen30b_a3b_tp2  P=8k n_d=10 load=0.8 sigma=0.7: est all +11% hp +13% lp -2% | budget1 all +7% hp +10% lp +2% | budget2 all +9% hp +11% lp -0%
+E2b llama8b          P_obs=8k load=0.7: proxy_cp all +0% dag +1% hp +0% | gate_prog all -3% dag -2% hp -4% | gate_cp all -3% dag -1% hp -5% | gate_prog vs fcfs all +10%
+E2b llama8b          P_obs=8k load=0.9: proxy_cp all +0% dag -0% hp +0% | gate_prog all -4% dag -2% hp -4% | gate_cp all -5% dag -2% hp -6% | gate_prog vs fcfs all +7%
+E2b llama8b          P_obs=16k load=0.7: proxy_cp all -1% dag +1% hp -3% | gate_prog all -2% dag -4% hp -1% | gate_cp all -2% dag -3% hp -2% | gate_prog vs fcfs all +26%
+E2b llama8b          P_obs=16k load=0.9: proxy_cp all -1% dag -2% hp -0% | gate_prog all -16% dag -20% hp -12% | gate_cp all -17% dag -17% hp -17% | gate_prog vs fcfs all +39%
+E2b llama8b          P_obs=32k load=0.7: proxy_cp all +1% dag +0% hp +1% | gate_prog all +19% dag +4% hp +27% | gate_cp all +20% dag +2% hp +32% | gate_prog vs fcfs all +40%
+E2b llama8b          P_obs=32k load=0.9: proxy_cp all -0% dag -2% hp +4% | gate_prog all +4% dag -8% hp +29% | gate_cp all +8% dag -5% hp +36% | gate_prog vs fcfs all +71%
+E2b qwen30b_a3b_tp2  P_obs=8k load=0.7: proxy_cp all +0% dag -0% hp +0% | gate_prog all +10% dag +3% hp +12% | gate_cp all +9% dag +5% hp +11% | gate_prog vs fcfs all +10%
+E2b qwen30b_a3b_tp2  P_obs=8k load=0.9: proxy_cp all +0% dag +0% hp -0% | gate_prog all +7% dag +2% hp +9% | gate_cp all +7% dag +3% hp +8% | gate_prog vs fcfs all +9%
+E2b qwen30b_a3b_tp2  P_obs=16k load=0.7: proxy_cp all -0% dag -0% hp +0% | gate_prog all +7% dag +9% hp +6% | gate_cp all +7% dag +11% hp +5% | gate_prog vs fcfs all +22%
+E2b qwen30b_a3b_tp2  P_obs=16k load=0.9: proxy_cp all -1% dag -0% hp -1% | gate_prog all +9% dag +9% hp +9% | gate_cp all +7% dag +10% hp +5% | gate_prog vs fcfs all +26%
+E2b qwen30b_a3b_tp2  P_obs=32k load=0.7: proxy_cp all -3% dag -5% hp -1% | gate_prog all +30% dag +24% hp +38% | gate_cp all +31% dag +22% hp +43% | gate_prog vs fcfs all +59%
+E2b qwen30b_a3b_tp2  P_obs=32k load=0.9: proxy_cp all +0% dag +0% hp -0% | gate_prog all +31% dag +17% hp +40% | gate_cp all +34% dag +22% hp +41% | gate_prog vs fcfs all +47%

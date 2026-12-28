@@ -1,0 +1,14 @@
+S llama8b          P=16k n_d=100 load=0.8: est all +0% hp +6% lp +31% | sprint all -2% hp +0% lp +11% | sprint vs fcfs all -1%
+S llama8b          P=32k n_d=30 load=0.8: est all +15% hp +31% lp +5% | sprint all +13% hp +26% lp +4% | sprint vs fcfs all +36%
+S llama8b          P=64k n_d=10 load=0.95: est all +11% hp +18% lp +0% | sprint all +11% hp +18% lp +0% | sprint vs fcfs all +29%
+S qwen30b_a3b_tp2  P=64k n_d=100 load=0.95: est all +41% hp +64% lp +2% | sprint all +40% hp +63% lp +3% | sprint vs fcfs all +59%
+S qwen30b_a3b_tp2  P=16k n_d=10 load=0.95: est all +27% hp +34% lp -15% | sprint all +9% hp +14% lp -2% | sprint vs fcfs all +40%
+S qwen30b_a3b_tp2  P=8k n_d=10 load=0.8: est all +11% hp +13% lp -2% | sprint all +7% hp +9% lp -0% | sprint vs fcfs all +7%
+S llama8b          P=16k n_d=10 load=0.95: est all -0% hp +5% lp +6% | sprint all +2% hp +4% lp +0% | sprint vs fcfs all +42%
+S qwen30b_a3b_tp2  P=16k n_d=100 load=0.8: est all +7% hp +9% lp -1% | sprint all +2% hp +3% lp +1% | sprint vs fcfs all +2%
+S2 llama8b          P_obs=8k load=0.9: sprint all -3% dag -6% hp -2% | vs fcfs all +7%
+S2 llama8b          P_obs=16k load=0.9: sprint all -21% dag -51% hp +5% | vs fcfs all +36%
+S2 llama8b          P_obs=32k load=0.9: sprint all +5% dag -11% hp +39% | vs fcfs all +71%
+S2 qwen30b_a3b_tp2  P_obs=8k load=0.9: sprint all +6% dag +5% hp +7% | vs fcfs all +8%
+S2 qwen30b_a3b_tp2  P_obs=16k load=0.9: sprint all +26% dag +22% hp +29% | vs fcfs all +40%
+S2 qwen30b_a3b_tp2  P_obs=32k load=0.9: sprint all +49% dag +35% hp +58% | vs fcfs all +61%

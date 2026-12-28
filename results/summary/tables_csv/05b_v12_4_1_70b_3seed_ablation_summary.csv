@@ -1,0 +1,16 @@
+﻿model,workload,arm,n_seeds,s61_mean_s,s62_mean_s,s63_mean_s,mean_3seed_s,std_3seed_s,delta_vs_full_s,delta_vs_full_pct,p95_3seed_s,clean_mean_3seed_s,total_preemptions_3seeds
+llama-3.3-70b (8xA800),swebench_verified,v12_unified,3,566.98,691.61,578.76,612.45,68.81,0.0,0.0,1045.12,610.98,0
+llama-3.3-70b (8xA800),swebench_verified,v12_unified_e1sum,3,567.38,691.58,571.52,610.16,70.54,-2.29,-0.37,1064.44,607.35,0
+llama-3.3-70b (8xA800),swebench_verified,v12_unified_noren,3,749.59,893.68,706.48,783.25,98.03,170.8,27.89,1498.69,769.24,0
+llama-3.3-70b (8xA800),swebench_verified,v12_unified_phi0,3,627.0,693.03,579.63,633.22,56.96,20.77,3.39,1006.21,630.69,1
+llama-3.3-70b (8xA800),swebench_verified,v12_unified_noe3,3,558.72,673.47,579.61,603.93,61.12,-8.52,-1.39,1037.05,601.74,0
+llama-3.3-70b (8xA800),suite_mixed,v12_unified,3,328.46,285.77,281.05,298.43,26.12,0.0,0.0,1102.44,295.17,0
+llama-3.3-70b (8xA800),suite_mixed,v12_unified_e1sum,3,356.39,297.33,286.68,313.47,37.55,15.04,5.04,1070.44,309.58,0
+llama-3.3-70b (8xA800),suite_mixed,v12_unified_noren,3,356.97,323.0,314.97,331.65,22.3,33.22,11.13,1391.18,328.48,0
+llama-3.3-70b (8xA800),suite_mixed,v12_unified_phi0,3,351.32,318.77,299.92,323.34,26.0,24.91,8.35,1052.78,318.74,0
+llama-3.3-70b (8xA800),suite_mixed,v12_unified_noe3,3,319.81,283.36,290.35,297.84,19.34,-0.59,-0.2,1107.12,286.3,0
+llama-3.3-70b (8xA800),all6_uniform,v12_unified,3,533.78,606.31,645.16,595.08,56.53,0.0,0.0,1480.15,587.41,0
+llama-3.3-70b (8xA800),all6_uniform,v12_unified_e1sum,3,529.88,587.95,645.91,587.91,58.02,-7.17,-1.2,1443.89,584.69,0
+llama-3.3-70b (8xA800),all6_uniform,v12_unified_noren,3,572.51,584.47,655.78,604.25,45.02,9.17,1.54,1575.13,594.78,0
+llama-3.3-70b (8xA800),all6_uniform,v12_unified_phi0,3,539.63,608.73,651.97,600.11,56.66,5.03,0.84,1347.1,594.23,0
+llama-3.3-70b (8xA800),all6_uniform,v12_unified_noe3,3,519.25,585.94,622.91,576.03,52.54,-19.05,-3.2,1460.33,573.59,0

@@ -1,0 +1,3923 @@
+{
+ "MoE suite_mixed s62": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 7.08,
+    "hbm_hit_M": 32.41,
+    "cpu_hit_M": 26.85,
+    "hbm_hit_share": 0.489,
+    "pcie_load_TB": 2.64,
+    "pcie_store_TB": 0.69,
+    "async_stall_s": 819,
+    "preemptions": 10
+   },
+   "v8": {
+    "computed_M": 5.23,
+    "hbm_hit_M": 35.17,
+    "cpu_hit_M": 25.85,
+    "hbm_hit_share": 0.531,
+    "pcie_load_TB": 2.55,
+    "pcie_store_TB": 0.51,
+    "async_stall_s": 3619,
+    "preemptions": 8,
+    "gated_share": 0.47,
+    "pause_p95_s": 659.02,
+    "pause_max_s": 1384.75
+   },
+   "run": "v8r_suite_mixed_s62",
+   "baselines": {
+    "autellix_nopreempt": {
+     "computed_M": 5.16,
+     "hbm_hit_M": 30.86,
+     "cpu_hit_M": 30.22,
+     "hbm_hit_share": 0.466,
+     "pcie_load_TB": 2.97,
+     "pcie_store_TB": 0.5,
+     "async_stall_s": 879,
+     "preemptions": 6
+    },
+    "mars_engine_only": {
+     "computed_M": 5.5,
+     "hbm_hit_M": 35.31,
+     "cpu_hit_M": 25.59,
+     "hbm_hit_share": 0.532,
+     "pcie_load_TB": 2.52,
+     "pcie_store_TB": 0.53,
+     "async_stall_s": 1059,
+     "preemptions": 10
+    },
+    "pr65283_n16": {
+     "computed_M": 5.27,
+     "hbm_hit_M": 54.08,
+     "cpu_hit_M": 6.92,
+     "hbm_hit_share": 0.816,
+     "pcie_load_TB": 0.68,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 809,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 5.26,
+     "hbm_hit_M": 38.52,
+     "cpu_hit_M": 22.64,
+     "hbm_hit_share": 0.58,
+     "pcie_load_TB": 2.23,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 428,
+     "preemptions": 7,
+     "gated_share": 0.55,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 5.28,
+     "hbm_hit_M": 34.73,
+     "cpu_hit_M": 26.51,
+     "hbm_hit_share": 0.522,
+     "pcie_load_TB": 2.61,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 854,
+     "preemptions": 12
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 7.2,
+    "hbm_hit_M": 32.32,
+    "cpu_hit_M": 26.82,
+    "hbm_hit_share": 0.487,
+    "pcie_load_TB": 2.64,
+    "pcie_store_TB": 0.7,
+    "async_stall_s": 1547,
+    "preemptions": 8
+   },
+   "v8": {
+    "computed_M": 5.18,
+    "hbm_hit_M": 51.7,
+    "cpu_hit_M": 9.62,
+    "hbm_hit_share": 0.777,
+    "pcie_load_TB": 0.95,
+    "pcie_store_TB": 0.5,
+    "async_stall_s": 338,
+    "preemptions": 5,
+    "gated_share": 0.68,
+    "pause_p95_s": 1388.78,
+    "pause_max_s": 1670.87
+   },
+   "run": "v8h_suite_mixed_s62"
+  }
+ },
+ "MoE swe_loop s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 3.3,
+    "hbm_hit_M": 74.31,
+    "cpu_hit_M": 31.47,
+    "hbm_hit_share": 0.681,
+    "pcie_load_TB": 3.1,
+    "pcie_store_TB": 0.32,
+    "async_stall_s": 184,
+    "preemptions": 8
+   },
+   "v8": {
+    "computed_M": 3.44,
+    "hbm_hit_M": 80.86,
+    "cpu_hit_M": 27.91,
+    "hbm_hit_share": 0.721,
+    "pcie_load_TB": 2.76,
+    "pcie_store_TB": 0.33,
+    "async_stall_s": 167,
+    "preemptions": 18,
+    "gated_share": 0.14,
+    "pause_p95_s": 290.92,
+    "pause_max_s": 372.35
+   },
+   "run": "v8r_swe_loop_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.87,
+     "hbm_hit_M": 88.02,
+     "cpu_hit_M": 20.57,
+     "hbm_hit_share": 0.783,
+     "pcie_load_TB": 2.02,
+     "pcie_store_TB": 0.38,
+     "async_stall_s": 281,
+     "preemptions": 4
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.45,
+     "hbm_hit_M": 95.66,
+     "cpu_hit_M": 13.54,
+     "hbm_hit_share": 0.849,
+     "pcie_load_TB": 1.33,
+     "pcie_store_TB": 0.33,
+     "async_stall_s": 59,
+     "preemptions": 0,
+     "gated_share": 0.44,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 3.46,
+     "hbm_hit_M": 79.08,
+     "cpu_hit_M": 30.14,
+     "hbm_hit_share": 0.702,
+     "pcie_load_TB": 2.97,
+     "pcie_store_TB": 0.34,
+     "async_stall_s": 179,
+     "preemptions": 4
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.37,
+    "hbm_hit_M": 72.75,
+    "cpu_hit_M": 34.22,
+    "hbm_hit_share": 0.659,
+    "pcie_load_TB": 3.37,
+    "pcie_store_TB": 0.33,
+    "async_stall_s": 156,
+    "preemptions": 12
+   },
+   "v8": {
+    "computed_M": 3.33,
+    "hbm_hit_M": 85.74,
+    "cpu_hit_M": 20.35,
+    "hbm_hit_share": 0.784,
+    "pcie_load_TB": 2.01,
+    "pcie_store_TB": 0.32,
+    "async_stall_s": 100,
+    "preemptions": 13,
+    "gated_share": 0.32,
+    "pause_p95_s": 475.94,
+    "pause_max_s": 783.59
+   },
+   "run": "v8h_swe_loop_s61"
+  }
+ },
+ "MoE dr s44": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 12.07,
+    "hbm_hit_M": 1.65,
+    "cpu_hit_M": 3.03,
+    "hbm_hit_share": 0.098,
+    "pcie_load_TB": 0.3,
+    "pcie_store_TB": 1.18,
+    "async_stall_s": 240,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 10.5,
+    "hbm_hit_M": 4.57,
+    "cpu_hit_M": 1.68,
+    "hbm_hit_share": 0.273,
+    "pcie_load_TB": 0.17,
+    "pcie_store_TB": 1.03,
+    "async_stall_s": 1865,
+    "preemptions": 7,
+    "gated_share": 0.64,
+    "pause_p95_s": 400.15,
+    "pause_max_s": 613.64
+   },
+   "run": "v8r_drlock_s44",
+   "baselines": {
+    "mars_engine_only": {
+     "computed_M": 12.48,
+     "hbm_hit_M": 1.83,
+     "cpu_hit_M": 2.44,
+     "hbm_hit_share": 0.109,
+     "pcie_load_TB": 0.34,
+     "pcie_store_TB": 1.22,
+     "async_stall_s": 666,
+     "preemptions": 60
+    },
+    "pr65283_n16": {
+     "computed_M": 10.23,
+     "hbm_hit_M": 5.49,
+     "cpu_hit_M": 1.05,
+     "hbm_hit_share": 0.327,
+     "pcie_load_TB": 0.1,
+     "pcie_store_TB": 1.0,
+     "async_stall_s": 17,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 10.4,
+     "hbm_hit_M": 4.83,
+     "cpu_hit_M": 1.52,
+     "hbm_hit_share": 0.289,
+     "pcie_load_TB": 0.15,
+     "pcie_store_TB": 1.02,
+     "async_stall_s": 69,
+     "preemptions": 0,
+     "gated_share": 0.65,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 10.19,
+     "hbm_hit_M": 2.72,
+     "cpu_hit_M": 3.84,
+     "hbm_hit_share": 0.163,
+     "pcie_load_TB": 0.38,
+     "pcie_store_TB": 1.0,
+     "async_stall_s": 1936,
+     "preemptions": 0
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 11.95,
+    "hbm_hit_M": 1.51,
+    "cpu_hit_M": 3.29,
+    "hbm_hit_share": 0.09,
+    "pcie_load_TB": 0.32,
+    "pcie_store_TB": 1.17,
+    "async_stall_s": 372,
+    "preemptions": 1
+   },
+   "v8": {
+    "computed_M": 10.2,
+    "hbm_hit_M": 5.06,
+    "cpu_hit_M": 1.49,
+    "hbm_hit_share": 0.302,
+    "pcie_load_TB": 0.15,
+    "pcie_store_TB": 1.0,
+    "async_stall_s": 626,
+    "preemptions": 0,
+    "gated_share": 0.73,
+    "pause_p95_s": 944.01,
+    "pause_max_s": 960.39
+   },
+   "run": "v8h_drlock_s44"
+  }
+ },
+ "MoE dr_multiwave s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 24.37,
+    "hbm_hit_M": 7.58,
+    "cpu_hit_M": 9.54,
+    "hbm_hit_share": 0.183,
+    "pcie_load_TB": 0.95,
+    "pcie_store_TB": 2.39,
+    "async_stall_s": 706,
+    "preemptions": 11
+   },
+   "v8": {
+    "computed_M": 19.05,
+    "hbm_hit_M": 10.13,
+    "cpu_hit_M": 12.29,
+    "hbm_hit_share": 0.244,
+    "pcie_load_TB": 1.22,
+    "pcie_store_TB": 1.87,
+    "async_stall_s": 1206,
+    "preemptions": 11,
+    "gated_share": 0.46,
+    "pause_p95_s": 1109.26,
+    "pause_max_s": 1140.02
+   },
+   "run": "v8r_dr_multiwave_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 18.65,
+     "hbm_hit_M": 19.34,
+     "cpu_hit_M": 3.52,
+     "hbm_hit_share": 0.466,
+     "pcie_load_TB": 0.35,
+     "pcie_store_TB": 1.83,
+     "async_stall_s": 247,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 19.06,
+     "hbm_hit_M": 14.59,
+     "cpu_hit_M": 7.91,
+     "hbm_hit_share": 0.351,
+     "pcie_load_TB": 0.78,
+     "pcie_store_TB": 1.87,
+     "async_stall_s": 388,
+     "preemptions": 3,
+     "gated_share": 0.47,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 18.86,
+     "hbm_hit_M": 9.46,
+     "cpu_hit_M": 13.09,
+     "hbm_hit_share": 0.228,
+     "pcie_load_TB": 1.29,
+     "pcie_store_TB": 1.85,
+     "async_stall_s": 2311,
+     "preemptions": 13
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 25.15,
+    "hbm_hit_M": 7.01,
+    "cpu_hit_M": 9.32,
+    "hbm_hit_share": 0.169,
+    "pcie_load_TB": 0.92,
+    "pcie_store_TB": 2.47,
+    "async_stall_s": 758,
+    "preemptions": 8
+   },
+   "v8": {
+    "computed_M": 19.2,
+    "hbm_hit_M": 17.13,
+    "cpu_hit_M": 5.16,
+    "hbm_hit_share": 0.413,
+    "pcie_load_TB": 0.52,
+    "pcie_store_TB": 1.88,
+    "async_stall_s": 1734,
+    "preemptions": 12,
+    "gated_share": 0.67,
+    "pause_p95_s": 1682.52,
+    "pause_max_s": 1975.6
+   },
+   "run": "v8h_dr_multiwave_s61"
+  }
+ },
+ "MoE dr s44 tight-KV": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 15.2,
+    "hbm_hit_M": 1.55,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.092,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 11.01,
+    "hbm_hit_M": 5.74,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.343,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 0,
+    "gated_share": 0.72,
+    "pause_p95_s": 893.29,
+    "pause_max_s": 973.98
+   },
+   "run": "v8r_drlock_s44_nooff",
+   "baselines": {
+    "mars_engine_only": {
+     "computed_M": 15.02,
+     "hbm_hit_M": 1.73,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.103,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 759
+    },
+    "pr65283_n16": {
+     "computed_M": 10.99,
+     "hbm_hit_M": 5.77,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.344,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 10.98,
+     "hbm_hit_M": 5.77,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.345,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0,
+     "gated_share": 0.68,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 13.84,
+     "hbm_hit_M": 2.91,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.174,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 4
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 15.25,
+    "hbm_hit_M": 1.51,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.09,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 4
+   },
+   "v8": {
+    "computed_M": 11.05,
+    "hbm_hit_M": 5.71,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.341,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 1,
+    "gated_share": 0.76,
+    "pause_p95_s": 816.43,
+    "pause_max_s": 991.9
+   },
+   "run": "v8h_drlock_s44_nooff"
+  }
+ },
+ "MoE mixed s33 tight-KV": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 4.77,
+    "hbm_hit_M": 0.36,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.071,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 5
+   },
+   "v8": {
+    "computed_M": 4.07,
+    "hbm_hit_M": 1.03,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.203,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 1,
+    "gated_share": 0.45,
+    "pause_p95_s": 187.83,
+    "pause_max_s": 256.54
+   },
+   "run": "v8r_mixed_s33_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.05,
+     "hbm_hit_M": 1.08,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.21,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.05,
+     "hbm_hit_M": 1.06,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.208,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0,
+     "gated_share": 0.42,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 4.75,
+     "hbm_hit_M": 0.36,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.07,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 7
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.74,
+    "hbm_hit_M": 0.38,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.074,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 4.02,
+    "hbm_hit_M": 1.1,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.214,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 0,
+    "gated_share": 0.8,
+    "pause_p95_s": 332.42,
+    "pause_max_s": 528.43
+   },
+   "run": "v8h_mixed_s33_nooff"
+  }
+ },
+ "MoE tree s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 5.74,
+    "hbm_hit_M": 2.16,
+    "cpu_hit_M": 0.25,
+    "hbm_hit_share": 0.265,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.56,
+    "async_stall_s": 81,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 5.71,
+    "hbm_hit_M": 2.24,
+    "cpu_hit_M": 0.17,
+    "hbm_hit_share": 0.276,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.56,
+    "async_stall_s": 77,
+    "preemptions": 0,
+    "gated_share": 0.2,
+    "pause_p95_s": 97.11,
+    "pause_max_s": 204.69
+   },
+   "run": "v8r_tree_lock_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 5.47,
+     "hbm_hit_M": 2.21,
+     "cpu_hit_M": 0.1,
+     "hbm_hit_share": 0.284,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.54,
+     "async_stall_s": 23,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 5.65,
+     "hbm_hit_M": 2.23,
+     "cpu_hit_M": 0.16,
+     "hbm_hit_share": 0.278,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.55,
+     "async_stall_s": 48,
+     "preemptions": 0,
+     "gated_share": 0.23,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 5.7,
+     "hbm_hit_M": 2.19,
+     "cpu_hit_M": 0.2,
+     "hbm_hit_share": 0.27,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.56,
+     "async_stall_s": 233,
+     "preemptions": 0
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.77,
+    "hbm_hit_M": 2.14,
+    "cpu_hit_M": 0.29,
+    "hbm_hit_share": 0.261,
+    "pcie_load_TB": 0.03,
+    "pcie_store_TB": 0.56,
+    "async_stall_s": 126,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 5.58,
+    "hbm_hit_M": 2.21,
+    "cpu_hit_M": 0.1,
+    "hbm_hit_share": 0.28,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.55,
+    "async_stall_s": 51,
+    "preemptions": 0,
+    "gated_share": 0.62,
+    "pause_p95_s": 372.49,
+    "pause_max_s": 650.31
+   },
+   "run": "v8h_tree_lock_s61"
+  }
+ },
+ "MoE pipeline r012 s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 4.42,
+    "hbm_hit_M": 1.14,
+    "cpu_hit_M": 0.06,
+    "hbm_hit_share": 0.204,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 98,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 4.41,
+    "hbm_hit_M": 1.14,
+    "cpu_hit_M": 0.04,
+    "hbm_hit_share": 0.204,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 80,
+    "preemptions": 0,
+    "gated_share": 0.0,
+    "pause_p95_s": 1.48,
+    "pause_max_s": 1.64
+   },
+   "run": "v8r_pipeline_r012_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.43,
+     "hbm_hit_M": 1.07,
+     "cpu_hit_M": 0.12,
+     "hbm_hit_share": 0.191,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.43,
+     "async_stall_s": 145,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.41,
+     "hbm_hit_M": 1.16,
+     "cpu_hit_M": 0.04,
+     "hbm_hit_share": 0.206,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.43,
+     "async_stall_s": 19,
+     "preemptions": 0,
+     "gated_share": 0.0,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 4.41,
+     "hbm_hit_M": 1.15,
+     "cpu_hit_M": 0.05,
+     "hbm_hit_share": 0.205,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.43,
+     "async_stall_s": 232,
+     "preemptions": 1
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.41,
+    "hbm_hit_M": 1.15,
+    "cpu_hit_M": 0.04,
+    "hbm_hit_share": 0.205,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 21,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 4.41,
+    "hbm_hit_M": 1.15,
+    "cpu_hit_M": 0.04,
+    "hbm_hit_share": 0.205,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 110,
+    "preemptions": 0,
+    "gated_share": 0.06,
+    "pause_p95_s": 30.43,
+    "pause_max_s": 61.82
+   },
+   "run": "v8h_pipeline_r012_s61"
+  }
+ },
+ "Dense suite_mixed s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 5.26,
+    "hbm_hit_M": 25.18,
+    "cpu_hit_M": 28.8,
+    "hbm_hit_share": 0.425,
+    "pcie_load_TB": 3.79,
+    "pcie_store_TB": 0.69,
+    "async_stall_s": 1381,
+    "preemptions": 18
+   },
+   "v8": {
+    "computed_M": 4.61,
+    "hbm_hit_M": 28.53,
+    "cpu_hit_M": 26.24,
+    "hbm_hit_share": 0.48,
+    "pcie_load_TB": 3.46,
+    "pcie_store_TB": 0.62,
+    "async_stall_s": 7092,
+    "preemptions": 22,
+    "gated_share": 0.43,
+    "pause_p95_s": 773.68,
+    "pause_max_s": 1855.24
+   },
+   "run": "v8r_llama8b_suite_mixed_s61",
+   "baselines": {
+    "autellix_nopreempt": {
+     "computed_M": 21.8,
+     "hbm_hit_M": 22.91,
+     "cpu_hit_M": 14.57,
+     "hbm_hit_share": 0.386,
+     "pcie_load_TB": 1.92,
+     "pcie_store_TB": 2.87,
+     "async_stall_s": 966,
+     "preemptions": 15
+    },
+    "mars_engine_only": {
+     "computed_M": 18.73,
+     "hbm_hit_M": 24.26,
+     "cpu_hit_M": 14.58,
+     "hbm_hit_share": 0.421,
+     "pcie_load_TB": 2.29,
+     "pcie_store_TB": 2.42,
+     "async_stall_s": 937,
+     "preemptions": 262
+    },
+    "pr65283_n16": {
+     "computed_M": 4.07,
+     "hbm_hit_M": 40.18,
+     "cpu_hit_M": 14.81,
+     "hbm_hit_share": 0.68,
+     "pcie_load_TB": 1.96,
+     "pcie_store_TB": 0.54,
+     "async_stall_s": 2450,
+     "preemptions": 15
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.13,
+     "hbm_hit_M": 28.99,
+     "cpu_hit_M": 26.35,
+     "hbm_hit_share": 0.487,
+     "pcie_load_TB": 3.47,
+     "pcie_store_TB": 0.55,
+     "async_stall_s": 1195,
+     "preemptions": 14,
+     "gated_share": 0.44,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 4.21,
+     "hbm_hit_M": 28.73,
+     "cpu_hit_M": 26.15,
+     "hbm_hit_share": 0.486,
+     "pcie_load_TB": 3.45,
+     "pcie_store_TB": 0.56,
+     "async_stall_s": 2138,
+     "preemptions": 23
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.67,
+    "hbm_hit_M": 25.25,
+    "cpu_hit_M": 28.26,
+    "hbm_hit_share": 0.427,
+    "pcie_load_TB": 3.73,
+    "pcie_store_TB": 0.74,
+    "async_stall_s": 1708,
+    "preemptions": 22
+   },
+   "v8": {
+    "computed_M": 3.44,
+    "hbm_hit_M": 31.02,
+    "cpu_hit_M": 24.65,
+    "hbm_hit_share": 0.525,
+    "pcie_load_TB": 3.25,
+    "pcie_store_TB": 0.45,
+    "async_stall_s": 1580,
+    "preemptions": 21,
+    "gated_share": 0.54,
+    "pause_p95_s": 1290.83,
+    "pause_max_s": 1919.7
+   },
+   "run": "v8h_llama8b_suite_mixed_s61"
+  }
+ },
+ "Dense suite_mixed s61 r006 (low load)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.19,
+    "hbm_hit_M": 28.76,
+    "cpu_hit_M": 25.57,
+    "hbm_hit_share": 0.483,
+    "pcie_load_TB": 3.36,
+    "pcie_store_TB": 0.69,
+    "async_stall_s": 3366,
+    "preemptions": 12
+   },
+   "v8": {
+    "computed_M": 3.42,
+    "hbm_hit_M": 34.19,
+    "cpu_hit_M": 21.72,
+    "hbm_hit_share": 0.576,
+    "pcie_load_TB": 2.86,
+    "pcie_store_TB": 0.45,
+    "async_stall_s": 1312,
+    "preemptions": 28,
+    "gated_share": 0.45,
+    "pause_p95_s": 1074.21,
+    "pause_max_s": 2148.69
+   },
+   "run": "v8h_llama8b_suite_mixed_s61_r006",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.1,
+     "hbm_hit_M": 42.09,
+     "cpu_hit_M": 13.01,
+     "hbm_hit_share": 0.711,
+     "pcie_load_TB": 1.71,
+     "pcie_store_TB": 0.54,
+     "async_stall_s": 3400,
+     "preemptions": 11
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.86,
+     "hbm_hit_M": 30.88,
+     "cpu_hit_M": 24.66,
+     "hbm_hit_share": 0.52,
+     "pcie_load_TB": 3.25,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 850,
+     "preemptions": 21,
+     "gated_share": 0.57,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 3.68,
+     "hbm_hit_M": 30.95,
+     "cpu_hit_M": 24.53,
+     "hbm_hit_share": 0.523,
+     "pcie_load_TB": 3.23,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 3746,
+     "preemptions": 19
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 tight-KV": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 27.22,
+    "hbm_hit_M": 25.32,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.482,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 21
+   },
+   "v8": {
+    "computed_M": 21.04,
+    "hbm_hit_M": 24.02,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.533,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 13,
+    "gated_share": 0.46,
+    "pause_p95_s": 1631.98,
+    "pause_max_s": 1984.42
+   },
+   "run": "v8h_llama8b_suite_mixed_s61_nooff",
+   "baselines": {
+    "mars_engine_only": {
+     "computed_M": 33.26,
+     "hbm_hit_M": 21.63,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.394,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 2549
+    },
+    "pr65283_n16": {
+     "computed_M": 11.87,
+     "hbm_hit_M": 47.02,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.798,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 43
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 15.92,
+     "hbm_hit_M": 16.09,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.503,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 12,
+     "gated_share": 0.52,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 21.7,
+     "hbm_hit_M": 22.07,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.504,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 2
+    }
+   }
+  }
+ },
+ "Dense tree s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 4.66,
+    "hbm_hit_M": 1.75,
+    "cpu_hit_M": 0.41,
+    "hbm_hit_share": 0.257,
+    "pcie_load_TB": 0.05,
+    "pcie_store_TB": 0.61,
+    "async_stall_s": 1729,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 4.56,
+    "hbm_hit_M": 1.91,
+    "cpu_hit_M": 0.22,
+    "hbm_hit_share": 0.286,
+    "pcie_load_TB": 0.03,
+    "pcie_store_TB": 0.6,
+    "async_stall_s": 272,
+    "preemptions": 0,
+    "gated_share": 0.07,
+    "pause_p95_s": 187.33,
+    "pause_max_s": 260.74
+   },
+   "run": "v8r_llama8b_tree_lock_s61",
+   "baselines": {
+    "autellix_nopreempt": {
+     "computed_M": 4.72,
+     "hbm_hit_M": 1.74,
+     "cpu_hit_M": 0.39,
+     "hbm_hit_share": 0.253,
+     "pcie_load_TB": 0.05,
+     "pcie_store_TB": 0.62,
+     "async_stall_s": 438,
+     "preemptions": 0
+    },
+    "autellix_q16": {
+     "computed_M": 4.76,
+     "hbm_hit_M": 1.68,
+     "cpu_hit_M": 0.44,
+     "hbm_hit_share": 0.245,
+     "pcie_load_TB": 0.08,
+     "pcie_store_TB": 0.63,
+     "async_stall_s": 1856,
+     "preemptions": 154
+    },
+    "pr65283_n16": {
+     "computed_M": 4.41,
+     "hbm_hit_M": 2.03,
+     "cpu_hit_M": 0.05,
+     "hbm_hit_share": 0.313,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.58,
+     "async_stall_s": 18,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.58,
+     "hbm_hit_M": 1.97,
+     "cpu_hit_M": 0.18,
+     "hbm_hit_share": 0.293,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.6,
+     "async_stall_s": 134,
+     "preemptions": 0,
+     "gated_share": 0.14,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 4.72,
+     "hbm_hit_M": 1.91,
+     "cpu_hit_M": 0.19,
+     "hbm_hit_share": 0.28,
+     "pcie_load_TB": 0.03,
+     "pcie_store_TB": 0.62,
+     "async_stall_s": 252,
+     "preemptions": 3
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.7,
+    "hbm_hit_M": 1.78,
+    "cpu_hit_M": 0.29,
+    "hbm_hit_share": 0.262,
+    "pcie_load_TB": 0.04,
+    "pcie_store_TB": 0.62,
+    "async_stall_s": 655,
+    "preemptions": 1
+   },
+   "v8": {
+    "computed_M": 4.44,
+    "hbm_hit_M": 2.01,
+    "cpu_hit_M": 0.06,
+    "hbm_hit_share": 0.309,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.59,
+    "async_stall_s": 38,
+    "preemptions": 0,
+    "gated_share": 0.46,
+    "pause_p95_s": 527.68,
+    "pause_max_s": 799.76
+   },
+   "run": "v8h_llama8b_tree_lock_s61"
+  }
+ },
+ "Dense mixed s22": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 2.42,
+    "hbm_hit_M": 0.36,
+    "cpu_hit_M": 0.53,
+    "hbm_hit_share": 0.108,
+    "pcie_load_TB": 0.07,
+    "pcie_store_TB": 0.32,
+    "async_stall_s": 5,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 2.41,
+    "hbm_hit_M": 0.69,
+    "cpu_hit_M": 0.27,
+    "hbm_hit_share": 0.204,
+    "pcie_load_TB": 0.04,
+    "pcie_store_TB": 0.32,
+    "async_stall_s": 4,
+    "preemptions": 2,
+    "gated_share": 0.12,
+    "pause_p95_s": 135.23,
+    "pause_max_s": 242.01
+   },
+   "run": "v8r_llama8b_mixed_s22",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 2.41,
+     "hbm_hit_M": 0.9,
+     "cpu_hit_M": 0.04,
+     "hbm_hit_share": 0.269,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.32,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 2.42,
+     "hbm_hit_M": 0.83,
+     "cpu_hit_M": 0.16,
+     "hbm_hit_share": 0.244,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.32,
+     "async_stall_s": 0,
+     "preemptions": 1,
+     "gated_share": 0.09,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 2.43,
+     "hbm_hit_M": 0.39,
+     "cpu_hit_M": 0.58,
+     "hbm_hit_share": 0.114,
+     "pcie_load_TB": 0.08,
+     "pcie_store_TB": 0.32,
+     "async_stall_s": 2,
+     "preemptions": 1
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 2.42,
+    "hbm_hit_M": 0.44,
+    "cpu_hit_M": 0.52,
+    "hbm_hit_share": 0.129,
+    "pcie_load_TB": 0.07,
+    "pcie_store_TB": 0.32,
+    "async_stall_s": 2,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 2.41,
+    "hbm_hit_M": 0.86,
+    "cpu_hit_M": 0.02,
+    "hbm_hit_share": 0.263,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.32,
+    "async_stall_s": 0,
+    "preemptions": 0,
+    "gated_share": 0.78,
+    "pause_p95_s": 396.06,
+    "pause_max_s": 482.18
+   },
+   "run": "v8h_llama8b_mixed_s22"
+  }
+ },
+ "Dense mixed s22 tight-KV": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 2.95,
+    "hbm_hit_M": 0.41,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.123,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 6
+   },
+   "v8": {
+    "computed_M": 2.47,
+    "hbm_hit_M": 0.8,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.245,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 1,
+    "gated_share": 0.35,
+    "pause_p95_s": 213.58,
+    "pause_max_s": 247.39
+   },
+   "run": "v8r_llama8b_mixed_s22_nooff_full",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 2.45,
+     "hbm_hit_M": 0.83,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.252,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 2.49,
+     "hbm_hit_M": 0.82,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.248,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 1,
+     "gated_share": 0.27,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 2.95,
+     "hbm_hit_M": 0.44,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.131,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 6
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 2.93,
+    "hbm_hit_M": 0.4,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.121,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 6
+   },
+   "v8": {
+    "computed_M": 2.42,
+    "hbm_hit_M": 0.83,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.255,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 0,
+    "gated_share": 0.74,
+    "pause_p95_s": 376.98,
+    "pause_max_s": 476.28
+   },
+   "run": "v8h_llama8b_mixed_s22_nooff"
+  }
+ },
+ "Dense dr s44 tight-KV": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 10.07,
+    "hbm_hit_M": 1.19,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.105,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 4
+   },
+   "v8": {
+    "computed_M": 8.17,
+    "hbm_hit_M": 3.11,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.275,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 3,
+    "gated_share": 0.52,
+    "pause_p95_s": 446.95,
+    "pause_max_s": 494.44
+   },
+   "run": "v8r_llama8b_drlock_s44_nooff",
+   "baselines": {
+    "mars_engine_only": {
+     "computed_M": 10.05,
+     "hbm_hit_M": 1.22,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.108,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 721
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 10.09,
+    "hbm_hit_M": 1.18,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.105,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 3
+   },
+   "v8": {
+    "computed_M": 7.63,
+    "hbm_hit_M": 3.64,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.323,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 1,
+    "gated_share": 0.65,
+    "pause_p95_s": 600.72,
+    "pause_max_s": 844.88
+   },
+   "run": "v8h_llama8b_drlock_s44_nooff"
+  }
+ },
+ "Dense dr s33": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 17.03,
+    "hbm_hit_M": 1.35,
+    "cpu_hit_M": 1.06,
+    "hbm_hit_share": 0.07,
+    "pcie_load_TB": 0.15,
+    "pcie_store_TB": 2.23,
+    "async_stall_s": 641,
+    "preemptions": 11
+   },
+   "v8": {
+    "computed_M": 13.25,
+    "hbm_hit_M": 3.51,
+    "cpu_hit_M": 2.67,
+    "hbm_hit_share": 0.181,
+    "pcie_load_TB": 0.36,
+    "pcie_store_TB": 1.74,
+    "async_stall_s": 2804,
+    "preemptions": 10,
+    "gated_share": 0.67,
+    "pause_p95_s": 1225.47,
+    "pause_max_s": 1397.08
+   },
+   "run": "v8r_llama8b_drlock_s33",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 13.16,
+     "hbm_hit_M": 4.95,
+     "cpu_hit_M": 1.35,
+     "hbm_hit_share": 0.254,
+     "pcie_load_TB": 0.19,
+     "pcie_store_TB": 1.73,
+     "async_stall_s": 131,
+     "preemptions": 8
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 13.1,
+     "hbm_hit_M": 3.76,
+     "cpu_hit_M": 2.51,
+     "hbm_hit_share": 0.194,
+     "pcie_load_TB": 0.33,
+     "pcie_store_TB": 1.73,
+     "async_stall_s": 259,
+     "preemptions": 8,
+     "gated_share": 0.39,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 13.32,
+     "hbm_hit_M": 2.21,
+     "cpu_hit_M": 3.92,
+     "hbm_hit_share": 0.114,
+     "pcie_load_TB": 0.52,
+     "pcie_store_TB": 1.75,
+     "async_stall_s": 3992,
+     "preemptions": 10
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 17.1,
+    "hbm_hit_M": 1.3,
+    "cpu_hit_M": 1.07,
+    "hbm_hit_share": 0.067,
+    "pcie_load_TB": 0.15,
+    "pcie_store_TB": 2.24,
+    "async_stall_s": 342,
+    "preemptions": 9
+   },
+   "v8": {
+    "computed_M": 12.91,
+    "hbm_hit_M": 4.95,
+    "cpu_hit_M": 1.6,
+    "hbm_hit_share": 0.254,
+    "pcie_load_TB": 0.22,
+    "pcie_store_TB": 1.7,
+    "async_stall_s": 482,
+    "preemptions": 9,
+    "gated_share": 0.68,
+    "pause_p95_s": 1273.11,
+    "pause_max_s": 1990.82
+   },
+   "run": "v8h_llama8b_drlock_s33",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 13.01,
+     "hbm_hit_M": 5.24,
+     "cpu_hit_M": 1.24,
+     "hbm_hit_share": 0.269,
+     "pcie_load_TB": 0.16,
+     "pcie_store_TB": 1.71,
+     "async_stall_s": 43,
+     "preemptions": 1
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 13.75,
+     "hbm_hit_M": 3.67,
+     "cpu_hit_M": 2.03,
+     "hbm_hit_share": 0.189,
+     "pcie_load_TB": 0.27,
+     "pcie_store_TB": 1.81,
+     "async_stall_s": 435,
+     "preemptions": 7,
+     "gated_share": 0.58,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense pipeline s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 3.63,
+    "hbm_hit_M": 1.38,
+    "cpu_hit_M": 0.1,
+    "hbm_hit_share": 0.27,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.48,
+    "async_stall_s": 352,
+    "preemptions": 19
+   },
+   "v8": {
+    "computed_M": 3.65,
+    "hbm_hit_M": 1.5,
+    "cpu_hit_M": 0.11,
+    "hbm_hit_share": 0.285,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.48,
+    "async_stall_s": 695,
+    "preemptions": 36,
+    "gated_share": 0.01,
+    "pause_p95_s": 14.45,
+    "pause_max_s": 15.91
+   },
+   "run": "v8r_llama8b_pipeline_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.64,
+     "hbm_hit_M": 1.54,
+     "cpu_hit_M": 0.04,
+     "hbm_hit_share": 0.296,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 44,
+     "preemptions": 6
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.65,
+     "hbm_hit_M": 1.49,
+     "cpu_hit_M": 0.12,
+     "hbm_hit_share": 0.283,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 115,
+     "preemptions": 23,
+     "gated_share": 0.01,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 3.63,
+     "hbm_hit_M": 1.52,
+     "cpu_hit_M": 0.08,
+     "hbm_hit_share": 0.291,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 273,
+     "preemptions": 24
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.65,
+    "hbm_hit_M": 1.65,
+    "cpu_hit_M": 0.12,
+    "hbm_hit_share": 0.305,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.48,
+    "async_stall_s": 277,
+    "preemptions": 27
+   },
+   "v8": {
+    "computed_M": 3.67,
+    "hbm_hit_M": 1.49,
+    "cpu_hit_M": 0.12,
+    "hbm_hit_share": 0.282,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.49,
+    "async_stall_s": 1119,
+    "preemptions": 39,
+    "gated_share": 0.04,
+    "pause_p95_s": 14.66,
+    "pause_max_s": 138.98
+   },
+   "run": "v8h_llama8b_pipeline_s61"
+  }
+ },
+ "Dense swe_loop s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 2.96,
+    "hbm_hit_M": 48.07,
+    "cpu_hit_M": 29.73,
+    "hbm_hit_share": 0.595,
+    "pcie_load_TB": 3.92,
+    "pcie_store_TB": 0.39,
+    "async_stall_s": 360,
+    "preemptions": 19
+   },
+   "v8": {
+    "computed_M": 2.01,
+    "hbm_hit_M": 55.64,
+    "cpu_hit_M": 23.4,
+    "hbm_hit_share": 0.687,
+    "pcie_load_TB": 3.08,
+    "pcie_store_TB": 0.27,
+    "async_stall_s": 130,
+    "preemptions": 11,
+    "gated_share": 0.06,
+    "pause_p95_s": 78.31,
+    "pause_max_s": 168.2
+   },
+   "run": "v8r_llama8b_swe_loop_s61",
+   "baselines": {
+    "autellix_nopreempt": {
+     "computed_M": 19.52,
+     "hbm_hit_M": 41.47,
+     "cpu_hit_M": 21.3,
+     "hbm_hit_share": 0.504,
+     "pcie_load_TB": 2.8,
+     "pcie_store_TB": 2.57,
+     "async_stall_s": 961,
+     "preemptions": 11
+    },
+    "pr65283_n16": {
+     "computed_M": 2.93,
+     "hbm_hit_M": 51.08,
+     "cpu_hit_M": 26.95,
+     "hbm_hit_share": 0.631,
+     "pcie_load_TB": 3.55,
+     "pcie_store_TB": 0.39,
+     "async_stall_s": 612,
+     "preemptions": 6
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 2.11,
+     "hbm_hit_M": 52.68,
+     "cpu_hit_M": 26.07,
+     "hbm_hit_share": 0.651,
+     "pcie_load_TB": 3.46,
+     "pcie_store_TB": 0.28,
+     "async_stall_s": 114,
+     "preemptions": 23,
+     "gated_share": 0.23,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 2.45,
+     "hbm_hit_M": 50.37,
+     "cpu_hit_M": 29.31,
+     "hbm_hit_share": 0.613,
+     "pcie_load_TB": 3.88,
+     "pcie_store_TB": 0.33,
+     "async_stall_s": 575,
+     "preemptions": 26
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.44,
+    "hbm_hit_M": 47.86,
+    "cpu_hit_M": 31.54,
+    "hbm_hit_share": 0.578,
+    "pcie_load_TB": 4.16,
+    "pcie_store_TB": 0.47,
+    "async_stall_s": 272,
+    "preemptions": 16
+   },
+   "v8": {
+    "computed_M": 1.97,
+    "hbm_hit_M": 50.6,
+    "cpu_hit_M": 28.32,
+    "hbm_hit_share": 0.626,
+    "pcie_load_TB": 3.75,
+    "pcie_store_TB": 0.26,
+    "async_stall_s": 149,
+    "preemptions": 13,
+    "gated_share": 0.26,
+    "pause_p95_s": 441.92,
+    "pause_max_s": 631.71
+   },
+   "run": "v8h_llama8b_swe_loop_s61"
+  }
+ },
+ "Dense longctx s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 3.0,
+    "hbm_hit_M": 17.93,
+    "cpu_hit_M": 7.99,
+    "hbm_hit_share": 0.62,
+    "pcie_load_TB": 1.06,
+    "pcie_store_TB": 0.44,
+    "async_stall_s": 1,
+    "preemptions": 4
+   },
+   "v8": {
+    "computed_M": 2.9,
+    "hbm_hit_M": 18.0,
+    "cpu_hit_M": 7.57,
+    "hbm_hit_share": 0.632,
+    "pcie_load_TB": 0.99,
+    "pcie_store_TB": 0.42,
+    "async_stall_s": 23,
+    "preemptions": 1,
+    "gated_share": 0.0,
+    "pause_p95_s": 2.67,
+    "pause_max_s": 3.15
+   },
+   "run": "v8r_llama8b_longctx_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.12,
+     "hbm_hit_M": 21.03,
+     "cpu_hit_M": 4.69,
+     "hbm_hit_share": 0.729,
+     "pcie_load_TB": 0.62,
+     "pcie_store_TB": 0.42,
+     "async_stall_s": 1,
+     "preemptions": 1
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 2.97,
+     "hbm_hit_M": 21.91,
+     "cpu_hit_M": 3.83,
+     "hbm_hit_share": 0.763,
+     "pcie_load_TB": 0.5,
+     "pcie_store_TB": 0.41,
+     "async_stall_s": 26,
+     "preemptions": 0,
+     "gated_share": 0.0,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 3.1,
+     "hbm_hit_M": 20.67,
+     "cpu_hit_M": 5.63,
+     "hbm_hit_share": 0.703,
+     "pcie_load_TB": 0.75,
+     "pcie_store_TB": 0.45,
+     "async_stall_s": 0,
+     "preemptions": 3
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.06,
+    "hbm_hit_M": 12.43,
+    "cpu_hit_M": 13.26,
+    "hbm_hit_share": 0.418,
+    "pcie_load_TB": 1.79,
+    "pcie_store_TB": 0.58,
+    "async_stall_s": 0,
+    "preemptions": 14
+   },
+   "v8": {
+    "computed_M": 2.9,
+    "hbm_hit_M": 20.15,
+    "cpu_hit_M": 5.83,
+    "hbm_hit_share": 0.698,
+    "pcie_load_TB": 0.77,
+    "pcie_store_TB": 0.41,
+    "async_stall_s": 0,
+    "preemptions": 1,
+    "gated_share": 0.0,
+    "pause_p95_s": 6.61,
+    "pause_max_s": 7.13
+   },
+   "run": "v8h_llama8b_longctx_s61"
+  }
+ },
+ "MoE suite_mixed s62 tight-KV": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 29.94,
+    "hbm_hit_M": 36.52,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.55,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 27
+   },
+   "v8": {
+    "computed_M": 19.02,
+    "hbm_hit_M": 47.57,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.714,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 14,
+    "gated_share": 0.45,
+    "pause_p95_s": 2549.38,
+    "pause_max_s": 2938.55
+   },
+   "run": "v8h_suite_mixed_s62_nooff",
+   "baselines": {
+    "mars_engine_only": {
+     "computed_M": 33.23,
+     "hbm_hit_M": 30.25,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.477,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 1602
+    },
+    "pr65283_n16": {
+     "computed_M": 8.01,
+     "hbm_hit_M": 58.39,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.879,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 22.31,
+     "hbm_hit_M": 44.01,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.664,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 24,
+     "gated_share": 0.61,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 27.23,
+     "hbm_hit_M": 37.61,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.58,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 21
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 r014 (high load)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 7.1,
+    "hbm_hit_M": 23.52,
+    "cpu_hit_M": 28.58,
+    "hbm_hit_share": 0.397,
+    "pcie_load_TB": 3.75,
+    "pcie_store_TB": 0.93,
+    "async_stall_s": 3561,
+    "preemptions": 11
+   },
+   "v8": {
+    "computed_M": 3.2,
+    "hbm_hit_M": 34.24,
+    "cpu_hit_M": 21.67,
+    "hbm_hit_share": 0.579,
+    "pcie_load_TB": 2.86,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 692,
+    "preemptions": 17,
+    "gated_share": 0.55,
+    "pause_p95_s": 1292.44,
+    "pause_max_s": 2060.0
+   },
+   "run": "v8h_llama8b_suite_mixed_s61_r014",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.42,
+     "hbm_hit_M": 39.55,
+     "cpu_hit_M": 15.6,
+     "hbm_hit_share": 0.664,
+     "pcie_load_TB": 2.06,
+     "pcie_store_TB": 0.59,
+     "async_stall_s": 9268,
+     "preemptions": 11
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.15,
+     "hbm_hit_M": 27.73,
+     "cpu_hit_M": 27.34,
+     "hbm_hit_share": 0.468,
+     "pcie_load_TB": 3.59,
+     "pcie_store_TB": 0.55,
+     "async_stall_s": 931,
+     "preemptions": 12,
+     "gated_share": 0.64,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 7.42,
+     "hbm_hit_M": 29.03,
+     "cpu_hit_M": 22.81,
+     "hbm_hit_share": 0.49,
+     "pcie_load_TB": 3.01,
+     "pcie_store_TB": 0.94,
+     "async_stall_s": 4829,
+     "preemptions": 21
+    }
+   }
+  }
+ },
+ "Dense dr s44 (offload)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 8.12,
+    "hbm_hit_M": 1.17,
+    "cpu_hit_M": 2.0,
+    "hbm_hit_share": 0.103,
+    "pcie_load_TB": 0.27,
+    "pcie_store_TB": 1.06,
+    "async_stall_s": 445,
+    "preemptions": 8
+   },
+   "v8": {
+    "computed_M": 7.0,
+    "hbm_hit_M": 3.36,
+    "cpu_hit_M": 0.92,
+    "hbm_hit_share": 0.298,
+    "pcie_load_TB": 0.13,
+    "pcie_store_TB": 0.92,
+    "async_stall_s": 522,
+    "preemptions": 6,
+    "gated_share": 0.62,
+    "pause_p95_s": 480.73,
+    "pause_max_s": 913.43
+   },
+   "run": "v8h_llama8b_drlock_s44",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 7.03,
+     "hbm_hit_M": 3.39,
+     "cpu_hit_M": 0.89,
+     "hbm_hit_share": 0.3,
+     "pcie_load_TB": 0.12,
+     "pcie_store_TB": 0.92,
+     "async_stall_s": 21,
+     "preemptions": 3
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 7.04,
+     "hbm_hit_M": 2.97,
+     "cpu_hit_M": 1.25,
+     "hbm_hit_share": 0.264,
+     "pcie_load_TB": 0.17,
+     "pcie_store_TB": 0.92,
+     "async_stall_s": 54,
+     "preemptions": 5,
+     "gated_share": 0.4,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense dr_multiwave s61": {
+  "sprint2": {
+   "fcfs": {
+    "computed_M": 23.52,
+    "hbm_hit_M": 7.4,
+    "cpu_hit_M": 3.38,
+    "hbm_hit_share": 0.216,
+    "pcie_load_TB": 0.46,
+    "pcie_store_TB": 3.09,
+    "async_stall_s": 455,
+    "preemptions": 27
+   },
+   "v8": {
+    "computed_M": 16.12,
+    "hbm_hit_M": 9.6,
+    "cpu_hit_M": 8.69,
+    "hbm_hit_share": 0.279,
+    "pcie_load_TB": 1.17,
+    "pcie_store_TB": 2.11,
+    "async_stall_s": 2106,
+    "preemptions": 45,
+    "gated_share": 0.42,
+    "pause_p95_s": 1304.7,
+    "pause_max_s": 1377.96
+   },
+   "run": "v8r_llama8b_dr_multiwave_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 15.89,
+     "hbm_hit_M": 15.21,
+     "cpu_hit_M": 3.29,
+     "hbm_hit_share": 0.442,
+     "pcie_load_TB": 0.43,
+     "pcie_store_TB": 2.09,
+     "async_stall_s": 43,
+     "preemptions": 2
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 16.04,
+     "hbm_hit_M": 11.56,
+     "cpu_hit_M": 6.79,
+     "hbm_hit_share": 0.336,
+     "pcie_load_TB": 0.9,
+     "pcie_store_TB": 2.11,
+     "async_stall_s": 296,
+     "preemptions": 19,
+     "gated_share": 0.49,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 15.5,
+     "hbm_hit_M": 9.64,
+     "cpu_hit_M": 9.28,
+     "hbm_hit_share": 0.28,
+     "pcie_load_TB": 1.24,
+     "pcie_store_TB": 2.03,
+     "async_stall_s": 2063,
+     "preemptions": 35
+    }
+   }
+  },
+  "horizon": {
+   "fcfs": {
+    "computed_M": 23.58,
+    "hbm_hit_M": 6.97,
+    "cpu_hit_M": 3.83,
+    "hbm_hit_share": 0.203,
+    "pcie_load_TB": 0.51,
+    "pcie_store_TB": 3.09,
+    "async_stall_s": 653,
+    "preemptions": 29
+   },
+   "v8": {
+    "computed_M": 16.05,
+    "hbm_hit_M": 11.17,
+    "cpu_hit_M": 7.16,
+    "hbm_hit_share": 0.325,
+    "pcie_load_TB": 0.95,
+    "pcie_store_TB": 2.1,
+    "async_stall_s": 718,
+    "preemptions": 21,
+    "gated_share": 0.6,
+    "pause_p95_s": 2137.69,
+    "pause_max_s": 2318.22
+   },
+   "run": "v8h_llama8b_dr_multiwave_s61"
+  }
+ },
+ "MoE suite_mixed s62 r015 (low load)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 6.0,
+    "hbm_hit_M": 34.0,
+    "cpu_hit_M": 26.45,
+    "hbm_hit_share": 0.512,
+    "pcie_load_TB": 2.61,
+    "pcie_store_TB": 0.58,
+    "async_stall_s": 587,
+    "preemptions": 11
+   },
+   "v8": {
+    "computed_M": 5.15,
+    "hbm_hit_M": 50.16,
+    "cpu_hit_M": 11.21,
+    "hbm_hit_share": 0.754,
+    "pcie_load_TB": 1.1,
+    "pcie_store_TB": 0.5,
+    "async_stall_s": 148,
+    "preemptions": 2,
+    "gated_share": 0.57,
+    "pause_p95_s": 1352.23,
+    "pause_max_s": 1430.07
+   },
+   "run": "v8h_suite_mixed_s62_r015",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 5.2,
+     "hbm_hit_M": 59.05,
+     "cpu_hit_M": 2.17,
+     "hbm_hit_share": 0.889,
+     "pcie_load_TB": 0.21,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 132,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 5.13,
+     "hbm_hit_M": 43.67,
+     "cpu_hit_M": 17.51,
+     "hbm_hit_share": 0.659,
+     "pcie_load_TB": 1.72,
+     "pcie_store_TB": 0.5,
+     "async_stall_s": 392,
+     "preemptions": 3,
+     "gated_share": 0.48,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "MoE suite_mixed s62 r045 (high load)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 7.25,
+    "hbm_hit_M": 32.83,
+    "cpu_hit_M": 26.07,
+    "hbm_hit_share": 0.496,
+    "pcie_load_TB": 2.58,
+    "pcie_store_TB": 0.71,
+    "async_stall_s": 993,
+    "preemptions": 18
+   },
+   "v8": {
+    "computed_M": 5.18,
+    "hbm_hit_M": 48.55,
+    "cpu_hit_M": 12.63,
+    "hbm_hit_share": 0.732,
+    "pcie_load_TB": 1.24,
+    "pcie_store_TB": 0.5,
+    "async_stall_s": 599,
+    "preemptions": 4,
+    "gated_share": 0.68,
+    "pause_p95_s": 1430.14,
+    "pause_max_s": 1649.65
+   },
+   "run": "v8h_suite_mixed_s62_r045",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 5.33,
+     "hbm_hit_M": 52.14,
+     "cpu_hit_M": 9.13,
+     "hbm_hit_share": 0.783,
+     "pcie_load_TB": 0.9,
+     "pcie_store_TB": 0.52,
+     "async_stall_s": 770,
+     "preemptions": 1
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 5.19,
+     "hbm_hit_M": 42.91,
+     "cpu_hit_M": 18.26,
+     "hbm_hit_share": 0.647,
+     "pcie_load_TB": 1.8,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 1560,
+     "preemptions": 9,
+     "gated_share": 0.64,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s62": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.09,
+    "hbm_hit_M": 25.82,
+    "cpu_hit_M": 31.26,
+    "hbm_hit_share": 0.415,
+    "pcie_load_TB": 4.12,
+    "pcie_store_TB": 0.67,
+    "async_stall_s": 1847,
+    "preemptions": 27
+   },
+   "v8": {
+    "computed_M": 3.45,
+    "hbm_hit_M": 32.79,
+    "cpu_hit_M": 25.6,
+    "hbm_hit_share": 0.53,
+    "pcie_load_TB": 3.39,
+    "pcie_store_TB": 0.46,
+    "async_stall_s": 1565,
+    "preemptions": 18,
+    "gated_share": 0.37,
+    "pause_p95_s": 1340.93,
+    "pause_max_s": 1416.65
+   },
+   "run": "v8h_llama8b_suite_mixed_s62",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.35,
+     "hbm_hit_M": 46.69,
+     "cpu_hit_M": 11.88,
+     "hbm_hit_share": 0.754,
+     "pcie_load_TB": 1.56,
+     "pcie_store_TB": 0.45,
+     "async_stall_s": 8684,
+     "preemptions": 4
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.19,
+     "hbm_hit_M": 36.19,
+     "cpu_hit_M": 22.28,
+     "hbm_hit_share": 0.587,
+     "pcie_load_TB": 2.93,
+     "pcie_store_TB": 0.43,
+     "async_stall_s": 408,
+     "preemptions": 11,
+     "gated_share": 0.53,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 3.63,
+     "hbm_hit_M": 28.45,
+     "cpu_hit_M": 29.89,
+     "hbm_hit_share": 0.459,
+     "pcie_load_TB": 3.96,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 2792,
+     "preemptions": 22
+    }
+   }
+  }
+ },
+ "Dense swe_loop s62": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.54,
+    "hbm_hit_M": 65.38,
+    "cpu_hit_M": 36.0,
+    "hbm_hit_share": 0.623,
+    "pcie_load_TB": 4.73,
+    "pcie_store_TB": 0.47,
+    "async_stall_s": 361,
+    "preemptions": 12
+   },
+   "v8": {
+    "computed_M": 2.34,
+    "hbm_hit_M": 67.47,
+    "cpu_hit_M": 35.19,
+    "hbm_hit_share": 0.643,
+    "pcie_load_TB": 4.63,
+    "pcie_store_TB": 0.31,
+    "async_stall_s": 317,
+    "preemptions": 17,
+    "gated_share": 0.3,
+    "pause_p95_s": 1191.44,
+    "pause_max_s": 1272.35
+   },
+   "run": "v8h_llama8b_swe_loop_s62",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.41,
+     "hbm_hit_M": 74.99,
+     "cpu_hit_M": 26.73,
+     "hbm_hit_share": 0.713,
+     "pcie_load_TB": 3.51,
+     "pcie_store_TB": 0.45,
+     "async_stall_s": 389,
+     "preemptions": 6
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 2.79,
+     "hbm_hit_M": 69.98,
+     "cpu_hit_M": 32.07,
+     "hbm_hit_share": 0.668,
+     "pcie_load_TB": 4.23,
+     "pcie_store_TB": 0.37,
+     "async_stall_s": 164,
+     "preemptions": 19,
+     "gated_share": 0.42,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense pipeline s62": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.35,
+    "hbm_hit_M": 1.6,
+    "cpu_hit_M": 0.08,
+    "hbm_hit_share": 0.318,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.45,
+    "async_stall_s": 189,
+    "preemptions": 15
+   },
+   "v8": {
+    "computed_M": 3.35,
+    "hbm_hit_M": 1.37,
+    "cpu_hit_M": 0.11,
+    "hbm_hit_share": 0.284,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.44,
+    "async_stall_s": 680,
+    "preemptions": 35,
+    "gated_share": 0.03,
+    "pause_p95_s": 45.67,
+    "pause_max_s": 48.41
+   },
+   "run": "v8h_llama8b_pipeline_s62",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.36,
+     "hbm_hit_M": 1.64,
+     "cpu_hit_M": 0.06,
+     "hbm_hit_share": 0.323,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.45,
+     "async_stall_s": 33,
+     "preemptions": 9
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.34,
+     "hbm_hit_M": 1.62,
+     "cpu_hit_M": 0.07,
+     "hbm_hit_share": 0.322,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.45,
+     "async_stall_s": 63,
+     "preemptions": 22,
+     "gated_share": 0.0,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense dr s55": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.87,
+    "hbm_hit_M": 2.48,
+    "cpu_hit_M": 0.33,
+    "hbm_hit_share": 0.372,
+    "pcie_load_TB": 0.04,
+    "pcie_store_TB": 0.51,
+    "async_stall_s": 5,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 3.87,
+    "hbm_hit_M": 2.62,
+    "cpu_hit_M": 0.2,
+    "hbm_hit_share": 0.392,
+    "pcie_load_TB": 0.03,
+    "pcie_store_TB": 0.51,
+    "async_stall_s": 0,
+    "preemptions": 0,
+    "gated_share": 0.16,
+    "pause_p95_s": 50.41,
+    "pause_max_s": 64.38
+   },
+   "run": "v8h_llama8b_drlock_s55",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.86,
+     "hbm_hit_M": 2.6,
+     "cpu_hit_M": 0.21,
+     "hbm_hit_share": 0.389,
+     "pcie_load_TB": 0.03,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.87,
+     "hbm_hit_M": 2.52,
+     "cpu_hit_M": 0.28,
+     "hbm_hit_share": 0.378,
+     "pcie_load_TB": 0.04,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 0,
+     "preemptions": 1,
+     "gated_share": 0.19,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense dr s33 tight-KV": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 18.08,
+    "hbm_hit_M": 1.38,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.071,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 8
+   },
+   "v8": {
+    "computed_M": 14.4,
+    "hbm_hit_M": 4.88,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.253,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 10,
+    "gated_share": 0.67,
+    "pause_p95_s": 1679.59,
+    "pause_max_s": 2124.62
+   },
+   "run": "v8h_llama8b_drlock_s33_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 13.95,
+     "hbm_hit_M": 5.52,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.283,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 5
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 15.04,
+     "hbm_hit_M": 4.42,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.227,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 4,
+     "gated_share": 0.53,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense dr s55 tight-KV": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.37,
+    "hbm_hit_M": 2.3,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.345,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 4.15,
+    "hbm_hit_M": 2.52,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.377,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 0,
+    "gated_share": 0.2,
+    "pause_p95_s": 54.47,
+    "pause_max_s": 92.06
+   },
+   "run": "v8h_llama8b_drlock_s55_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.01,
+     "hbm_hit_M": 2.65,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.398,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.06,
+     "hbm_hit_M": 2.6,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.391,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0,
+     "gated_share": 0.17,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 tight-KV r006 (v8c, v8_kv)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 28.9,
+    "hbm_hit_M": 27.7,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.489,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 16
+   },
+   "v8": {
+    "computed_M": 19.98,
+    "hbm_hit_M": 25.78,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.563,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 22,
+    "gated_share": 0.43,
+    "pause_p95_s": 1876.97,
+    "pause_max_s": 2162.07
+   },
+   "run": "v8c_llama8b_suite_mixed_s61_nooff_r006",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 10.68,
+     "hbm_hit_M": 48.21,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.819,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 43
+    },
+    "v8_kv": {
+     "computed_M": 21.8,
+     "hbm_hit_M": 28.52,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.567,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 14,
+     "gated_share": 0.49,
+     "pause_p95_s": 1934.27,
+     "pause_max_s": 3139.82
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 off20": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 22.65,
+    "hbm_hit_M": 23.92,
+    "cpu_hit_M": 6.65,
+    "hbm_hit_share": 0.45,
+    "pcie_load_TB": 0.88,
+    "pcie_store_TB": 3.1,
+    "async_stall_s": 577,
+    "preemptions": 22
+   },
+   "v8": {
+    "computed_M": 15.82,
+    "hbm_hit_M": 30.55,
+    "cpu_hit_M": 10.15,
+    "hbm_hit_share": 0.541,
+    "pcie_load_TB": 1.34,
+    "pcie_store_TB": 2.13,
+    "async_stall_s": 562,
+    "preemptions": 12,
+    "gated_share": 0.45,
+    "pause_p95_s": 2051.23,
+    "pause_max_s": 2167.87
+   },
+   "run": "v8h_llama8b_suite_mixed_s61_off20",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 8.89,
+     "hbm_hit_M": 44.62,
+     "cpu_hit_M": 5.92,
+     "hbm_hit_share": 0.751,
+     "pcie_load_TB": 0.79,
+     "pcie_store_TB": 1.59,
+     "async_stall_s": 680,
+     "preemptions": 18
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 off100": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.48,
+    "hbm_hit_M": 24.01,
+    "cpu_hit_M": 30.59,
+    "hbm_hit_share": 0.406,
+    "pcie_load_TB": 4.02,
+    "pcie_store_TB": 0.59,
+    "async_stall_s": 3254,
+    "preemptions": 16
+   },
+   "v8": {
+    "computed_M": 3.22,
+    "hbm_hit_M": 32.82,
+    "cpu_hit_M": 23.21,
+    "hbm_hit_share": 0.554,
+    "pcie_load_TB": 3.06,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 1308,
+    "preemptions": 16,
+    "gated_share": 0.49,
+    "pause_p95_s": 1151.17,
+    "pause_max_s": 1965.15
+   },
+   "run": "v8h_llama8b_suite_mixed_s61_off100",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.81,
+     "hbm_hit_M": 38.98,
+     "cpu_hit_M": 16.35,
+     "hbm_hit_share": 0.659,
+     "pcie_load_TB": 2.16,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 15311,
+     "preemptions": 12
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 cadence/budget (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.14,
+    "hbm_hit_M": 25.63,
+    "cpu_hit_M": 28.38,
+    "hbm_hit_share": 0.433,
+    "pcie_load_TB": 3.73,
+    "pcie_store_TB": 0.68,
+    "async_stall_s": 2204,
+    "preemptions": 14
+   },
+   "v8": {
+    "computed_M": 3.37,
+    "hbm_hit_M": 33.91,
+    "cpu_hit_M": 21.99,
+    "hbm_hit_share": 0.572,
+    "pcie_load_TB": 2.9,
+    "pcie_store_TB": 0.45,
+    "async_stall_s": 775,
+    "preemptions": 18,
+    "gated_share": 0.56,
+    "pause_p95_s": 1277.28,
+    "pause_max_s": 2068.36
+   },
+   "run": "v8b_llama8b_suite_mixed_s61_cad",
+   "baselines": {
+    "cadence_n16": {
+     "computed_M": 5.52,
+     "hbm_hit_M": 25.68,
+     "cpu_hit_M": 27.81,
+     "hbm_hit_share": 0.435,
+     "pcie_load_TB": 3.66,
+     "pcie_store_TB": 0.72,
+     "async_stall_s": 1706,
+     "preemptions": 20
+    },
+    "v8_budget": {
+     "computed_M": 4.34,
+     "hbm_hit_M": 27.23,
+     "cpu_hit_M": 27.74,
+     "hbm_hit_share": 0.459,
+     "pcie_load_TB": 3.65,
+     "pcie_store_TB": 0.57,
+     "async_stall_s": 4128,
+     "preemptions": 11,
+     "gated_share": 0.03,
+     "pause_p95_s": 17.04,
+     "pause_max_s": 30.71
+    }
+   }
+  }
+ },
+ "Dense pipeline s61 control (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.65,
+    "hbm_hit_M": 1.46,
+    "cpu_hit_M": 0.12,
+    "hbm_hit_share": 0.279,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.48,
+    "async_stall_s": 250,
+    "preemptions": 21
+   },
+   "v8": {
+    "computed_M": 3.64,
+    "hbm_hit_M": 1.49,
+    "cpu_hit_M": 0.09,
+    "hbm_hit_share": 0.285,
+    "pcie_load_TB": 0.02,
+    "pcie_store_TB": 0.48,
+    "async_stall_s": 420,
+    "preemptions": 38,
+    "gated_share": 0.05,
+    "pause_p95_s": 83.18,
+    "pause_max_s": 104.21
+   },
+   "run": "v8b_llama8b_pipeline_s61_ctrl",
+   "baselines": {
+    "fcfs_rep": {
+     "computed_M": 3.64,
+     "hbm_hit_M": 1.46,
+     "cpu_hit_M": 0.1,
+     "hbm_hit_share": 0.281,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 230,
+     "preemptions": 28
+    },
+    "v8_sprint2": {
+     "computed_M": 3.65,
+     "hbm_hit_M": 1.46,
+     "cpu_hit_M": 0.09,
+     "hbm_hit_share": 0.281,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.48,
+     "async_stall_s": 361,
+     "preemptions": 17,
+     "gated_share": 0.01,
+     "pause_p95_s": 11.41,
+     "pause_max_s": 20.34
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s63": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.4,
+    "hbm_hit_M": 19.44,
+    "cpu_hit_M": 22.12,
+    "hbm_hit_share": 0.423,
+    "pcie_load_TB": 2.91,
+    "pcie_store_TB": 0.58,
+    "async_stall_s": 1326,
+    "preemptions": 17
+   },
+   "v8": {
+    "computed_M": 3.22,
+    "hbm_hit_M": 24.04,
+    "cpu_hit_M": 18.89,
+    "hbm_hit_share": 0.521,
+    "pcie_load_TB": 2.49,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 486,
+    "preemptions": 12,
+    "gated_share": 0.47,
+    "pause_p95_s": 1034.85,
+    "pause_max_s": 1712.85
+   },
+   "run": "v8h_llama8b_suite_mixed_s63",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 3.49,
+     "hbm_hit_M": 32.39,
+     "cpu_hit_M": 9.66,
+     "hbm_hit_share": 0.711,
+     "pcie_load_TB": 1.28,
+     "pcie_store_TB": 0.47,
+     "async_stall_s": 9158,
+     "preemptions": 11
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 2.99,
+     "hbm_hit_M": 28.13,
+     "cpu_hit_M": 14.37,
+     "hbm_hit_share": 0.618,
+     "pcie_load_TB": 1.9,
+     "pcie_store_TB": 0.4,
+     "async_stall_s": 194,
+     "preemptions": 21,
+     "gated_share": 0.62,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 3.47,
+     "hbm_hit_M": 19.77,
+     "cpu_hit_M": 22.37,
+     "hbm_hit_share": 0.434,
+     "pcie_load_TB": 2.96,
+     "pcie_store_TB": 0.45,
+     "async_stall_s": 846,
+     "preemptions": 18
+    }
+   }
+  }
+ },
+ "Dense tree s62": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.62,
+    "hbm_hit_M": 1.6,
+    "cpu_hit_M": 0.42,
+    "hbm_hit_share": 0.24,
+    "pcie_load_TB": 0.06,
+    "pcie_store_TB": 0.61,
+    "async_stall_s": 781,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 4.34,
+    "hbm_hit_M": 1.86,
+    "cpu_hit_M": 0.07,
+    "hbm_hit_share": 0.296,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.57,
+    "async_stall_s": 56,
+    "preemptions": 0,
+    "gated_share": 0.67,
+    "pause_p95_s": 615.73,
+    "pause_max_s": 869.73
+   },
+   "run": "v8h_llama8b_tree_lock_s62",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.27,
+     "hbm_hit_M": 1.87,
+     "cpu_hit_M": 0.06,
+     "hbm_hit_share": 0.301,
+     "pcie_load_TB": 0.01,
+     "pcie_store_TB": 0.57,
+     "async_stall_s": 31,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.44,
+     "hbm_hit_M": 1.91,
+     "cpu_hit_M": 0.13,
+     "hbm_hit_share": 0.295,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.59,
+     "async_stall_s": 39,
+     "preemptions": 0,
+     "gated_share": 0.27,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense tree s63": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.62,
+    "hbm_hit_M": 1.76,
+    "cpu_hit_M": 0.43,
+    "hbm_hit_share": 0.259,
+    "pcie_load_TB": 0.06,
+    "pcie_store_TB": 0.61,
+    "async_stall_s": 1089,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 4.46,
+    "hbm_hit_M": 2.05,
+    "cpu_hit_M": 0.06,
+    "hbm_hit_share": 0.313,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.59,
+    "async_stall_s": 62,
+    "preemptions": 0,
+    "gated_share": 0.52,
+    "pause_p95_s": 555.97,
+    "pause_max_s": 721.46
+   },
+   "run": "v8h_llama8b_tree_lock_s63",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.33,
+     "hbm_hit_M": 1.92,
+     "cpu_hit_M": 0.13,
+     "hbm_hit_share": 0.301,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.57,
+     "async_stall_s": 168,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 4.55,
+     "hbm_hit_M": 1.95,
+     "cpu_hit_M": 0.22,
+     "hbm_hit_share": 0.29,
+     "pcie_load_TB": 0.03,
+     "pcie_store_TB": 0.6,
+     "async_stall_s": 214,
+     "preemptions": 1,
+     "gated_share": 0.14,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "MoE suite_mixed s61": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 7.34,
+    "hbm_hit_M": 39.37,
+    "cpu_hit_M": 22.24,
+    "hbm_hit_share": 0.571,
+    "pcie_load_TB": 2.19,
+    "pcie_store_TB": 0.72,
+    "async_stall_s": 668,
+    "preemptions": 4
+   },
+   "v8": {
+    "computed_M": 5.52,
+    "hbm_hit_M": 54.55,
+    "cpu_hit_M": 8.46,
+    "hbm_hit_share": 0.796,
+    "pcie_load_TB": 0.84,
+    "pcie_store_TB": 0.54,
+    "async_stall_s": 430,
+    "preemptions": 2,
+    "gated_share": 0.47,
+    "pause_p95_s": 1310.53,
+    "pause_max_s": 1810.03
+   },
+   "run": "v8h_suite_mixed_s61",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 6.17,
+     "hbm_hit_M": 57.63,
+     "cpu_hit_M": 5.3,
+     "hbm_hit_share": 0.834,
+     "pcie_load_TB": 0.52,
+     "pcie_store_TB": 0.6,
+     "async_stall_s": 451,
+     "preemptions": 2
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 5.87,
+     "hbm_hit_M": 43.67,
+     "cpu_hit_M": 19.51,
+     "hbm_hit_share": 0.633,
+     "pcie_load_TB": 1.92,
+     "pcie_store_TB": 0.57,
+     "async_stall_s": 799,
+     "preemptions": 10,
+     "gated_share": 0.54,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "MoE suite_mixed s63": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 6.4,
+    "hbm_hit_M": 25.19,
+    "cpu_hit_M": 12.69,
+    "hbm_hit_share": 0.569,
+    "pcie_load_TB": 1.25,
+    "pcie_store_TB": 0.62,
+    "async_stall_s": 608,
+    "preemptions": 9
+   },
+   "v8": {
+    "computed_M": 5.26,
+    "hbm_hit_M": 34.8,
+    "cpu_hit_M": 4.21,
+    "hbm_hit_share": 0.786,
+    "pcie_load_TB": 0.42,
+    "pcie_store_TB": 0.51,
+    "async_stall_s": 458,
+    "preemptions": 5,
+    "gated_share": 0.49,
+    "pause_p95_s": 960.49,
+    "pause_max_s": 1267.63
+   },
+   "run": "v8h_suite_mixed_s63",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 5.52,
+     "hbm_hit_M": 35.67,
+     "cpu_hit_M": 2.98,
+     "hbm_hit_share": 0.808,
+     "pcie_load_TB": 0.29,
+     "pcie_store_TB": 0.54,
+     "async_stall_s": 973,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 5.31,
+     "hbm_hit_M": 28.81,
+     "cpu_hit_M": 10.21,
+     "hbm_hit_share": 0.65,
+     "pcie_load_TB": 1.01,
+     "pcie_store_TB": 0.52,
+     "async_stall_s": 684,
+     "preemptions": 7,
+     "gated_share": 0.51,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "MoE dr s33": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 21.27,
+    "hbm_hit_M": 1.59,
+    "cpu_hit_M": 3.34,
+    "hbm_hit_share": 0.061,
+    "pcie_load_TB": 0.33,
+    "pcie_store_TB": 2.09,
+    "async_stall_s": 704,
+    "preemptions": 3
+   },
+   "v8": {
+    "computed_M": 17.03,
+    "hbm_hit_M": 6.0,
+    "cpu_hit_M": 3.12,
+    "hbm_hit_share": 0.229,
+    "pcie_load_TB": 0.31,
+    "pcie_store_TB": 1.67,
+    "async_stall_s": 4810,
+    "preemptions": 9,
+    "gated_share": 0.91,
+    "pause_p95_s": 1313.27,
+    "pause_max_s": 1547.38
+   },
+   "run": "v8h_drlock_s33",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 17.29,
+     "hbm_hit_M": 7.48,
+     "cpu_hit_M": 1.42,
+     "hbm_hit_share": 0.286,
+     "pcie_load_TB": 0.14,
+     "pcie_store_TB": 1.7,
+     "async_stall_s": 116,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 16.99,
+     "hbm_hit_M": 6.29,
+     "cpu_hit_M": 2.92,
+     "hbm_hit_share": 0.24,
+     "pcie_load_TB": 0.29,
+     "pcie_store_TB": 1.67,
+     "async_stall_s": 606,
+     "preemptions": 2,
+     "gated_share": 0.82,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 tight-KV r010 (v8d: v8_diag, v8_kv2)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 29.82,
+    "hbm_hit_M": 23.58,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.442,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 15
+   },
+   "v8": {
+    "computed_M": 18.89,
+    "hbm_hit_M": 27.07,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.589,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 24,
+    "gated_share": 0.27,
+    "pause_p95_s": 1783.03,
+    "pause_max_s": 2164.47,
+    "diag_admitted": 579,
+    "diag_lost_share": 0.317
+   },
+   "run": "v8d_llama8b_suite_mixed_s61_nooff_r010",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 12.64,
+     "hbm_hit_M": 43.95,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.777,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 45
+    },
+    "v8_kv2": {
+     "computed_M": 18.88,
+     "hbm_hit_M": 21.76,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.535,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 74,
+     "gated_share": 0.48,
+     "pause_p95_s": 1834.09,
+     "pause_max_s": 2810.93,
+     "diag_admitted": 648,
+     "diag_lost_share": 0.321,
+     "kv2_holds": 1604
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 tight-KV r010 (v8c)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 29.24,
+    "hbm_hit_M": 24.18,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.453,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 19
+   },
+   "v8": {
+    "computed_M": 16.04,
+    "hbm_hit_M": 25.75,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.616,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 10,
+    "gated_share": 0.55,
+    "pause_p95_s": 1927.22,
+    "pause_max_s": 2376.23
+   },
+   "run": "v8c_llama8b_suite_mixed_s61_nooff_r010",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 12.53,
+     "hbm_hit_M": 46.0,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.786,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 60
+    },
+    "v8_kv": {
+     "computed_M": 17.08,
+     "hbm_hit_M": 25.07,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.595,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 21,
+     "gated_share": 0.49,
+     "pause_p95_s": 1846.87,
+     "pause_max_s": 2071.07
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s62 tight-KV r006 (v8c)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 30.75,
+    "hbm_hit_M": 27.4,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.471,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 21
+   },
+   "v8": {
+    "computed_M": 21.3,
+    "hbm_hit_M": 26.68,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.556,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 8,
+    "gated_share": 0.3,
+    "pause_p95_s": 1287.38,
+    "pause_max_s": 1468.01
+   },
+   "run": "v8c_llama8b_suite_mixed_s62_nooff_r006",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 13.72,
+     "hbm_hit_M": 45.15,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.767,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 53
+    },
+    "v8_kv": {
+     "computed_M": 14.39,
+     "hbm_hit_M": 36.57,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.718,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 18,
+     "gated_share": 0.28,
+     "pause_p95_s": 1134.12,
+     "pause_max_s": 1275.96
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 off20 (v8c)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 23.3,
+    "hbm_hit_M": 23.31,
+    "cpu_hit_M": 6.83,
+    "hbm_hit_share": 0.436,
+    "pcie_load_TB": 0.92,
+    "pcie_store_TB": 3.2,
+    "async_stall_s": 1667,
+    "preemptions": 14
+   },
+   "v8": {
+    "computed_M": 12.46,
+    "hbm_hit_M": 26.56,
+    "cpu_hit_M": 8.01,
+    "hbm_hit_share": 0.565,
+    "pcie_load_TB": 1.06,
+    "pcie_store_TB": 1.66,
+    "async_stall_s": 835,
+    "preemptions": 16,
+    "gated_share": 0.46,
+    "pause_p95_s": 1892.51,
+    "pause_max_s": 2407.36
+   },
+   "run": "v8c_llama8b_suite_mixed_s61_off20_kv",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 8.52,
+     "hbm_hit_M": 44.76,
+     "cpu_hit_M": 6.03,
+     "hbm_hit_share": 0.755,
+     "pcie_load_TB": 0.8,
+     "pcie_store_TB": 1.27,
+     "async_stall_s": 1735,
+     "preemptions": 20
+    },
+    "v8_kv": {
+     "computed_M": 13.82,
+     "hbm_hit_M": 33.51,
+     "cpu_hit_M": 9.67,
+     "hbm_hit_share": 0.588,
+     "pcie_load_TB": 1.28,
+     "pcie_store_TB": 1.89,
+     "async_stall_s": 553,
+     "preemptions": 16,
+     "gated_share": 0.36,
+     "pause_p95_s": 1688.29,
+     "pause_max_s": 2116.58
+    }
+   }
+  }
+ },
+ "Dense dr s33 tight-KV (v8c)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 18.03,
+    "hbm_hit_M": 1.45,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.074,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 17
+   },
+   "v8": {
+    "computed_M": 14.17,
+    "hbm_hit_M": 5.27,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.271,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 3,
+    "gated_share": 0.92,
+    "pause_p95_s": 1415.52,
+    "pause_max_s": 2114.41
+   },
+   "run": "v8c_llama8b_drlock_s33_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 14.4,
+     "hbm_hit_M": 4.98,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.257,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 4
+    },
+    "v8_kv": {
+     "computed_M": 14.11,
+     "hbm_hit_M": 5.32,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.274,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 5,
+     "gated_share": 0.9,
+     "pause_p95_s": 1617.83,
+     "pause_max_s": 2168.41
+    }
+   }
+  }
+ },
+ "Dense swe_loop s61 tight-KV (v8c)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 33.14,
+    "hbm_hit_M": 35.41,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.517,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 12
+   },
+   "v8": {
+    "computed_M": 19.3,
+    "hbm_hit_M": 28.27,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.594,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 14,
+    "gated_share": 0.2,
+    "pause_p95_s": 737.66,
+    "pause_max_s": 793.17
+   },
+   "run": "v8c_llama8b_swe_loop_s61_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 19.16,
+     "hbm_hit_M": 52.56,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.733,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 110
+    },
+    "v8_kv": {
+     "computed_M": 21.68,
+     "hbm_hit_M": 32.57,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.6,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 9,
+     "gated_share": 0.33,
+     "pause_p95_s": 1846.79,
+     "pause_max_s": 1916.17
+    }
+   }
+  }
+ },
+ "Dense swe_loop s61 control (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 3.12,
+    "hbm_hit_M": 48.26,
+    "cpu_hit_M": 29.4,
+    "hbm_hit_share": 0.597,
+    "pcie_load_TB": 3.87,
+    "pcie_store_TB": 0.41,
+    "async_stall_s": 211,
+    "preemptions": 16
+   },
+   "v8": {
+    "computed_M": 2.11,
+    "hbm_hit_M": 51.27,
+    "cpu_hit_M": 28.86,
+    "hbm_hit_share": 0.623,
+    "pcie_load_TB": 3.82,
+    "pcie_store_TB": 0.29,
+    "async_stall_s": 259,
+    "preemptions": 18,
+    "gated_share": 0.15,
+    "pause_p95_s": 305.13,
+    "pause_max_s": 400.57
+   },
+   "run": "v8b_llama8b_swe_loop_s61_ctrl",
+   "baselines": {
+    "fcfs_rep": {
+     "computed_M": 3.05,
+     "hbm_hit_M": 46.1,
+     "cpu_hit_M": 31.79,
+     "hbm_hit_share": 0.57,
+     "pcie_load_TB": 4.19,
+     "pcie_store_TB": 0.4,
+     "async_stall_s": 282,
+     "preemptions": 17
+    },
+    "v8_sprint2": {
+     "computed_M": 2.06,
+     "hbm_hit_M": 51.83,
+     "cpu_hit_M": 26.92,
+     "hbm_hit_share": 0.641,
+     "pcie_load_TB": 3.55,
+     "pcie_store_TB": 0.28,
+     "async_stall_s": 170,
+     "preemptions": 18,
+     "gated_share": 0.16,
+     "pause_p95_s": 276.3,
+     "pause_max_s": 289.04
+    }
+   }
+  }
+ },
+ "Dense tree s61 budget (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 4.64,
+    "hbm_hit_M": 1.75,
+    "cpu_hit_M": 0.36,
+    "hbm_hit_share": 0.259,
+    "pcie_load_TB": 0.05,
+    "pcie_store_TB": 0.61,
+    "async_stall_s": 877,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 4.49,
+    "hbm_hit_M": 2.06,
+    "cpu_hit_M": 0.06,
+    "hbm_hit_share": 0.312,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.59,
+    "async_stall_s": 39,
+    "preemptions": 0,
+    "gated_share": 0.28,
+    "pause_p95_s": 453.43,
+    "pause_max_s": 781.09
+   },
+   "run": "v8b_llama8b_tree_lock_s61_budget",
+   "baselines": {
+    "v8_budget": {
+     "computed_M": 4.7,
+     "hbm_hit_M": 1.93,
+     "cpu_hit_M": 0.22,
+     "hbm_hit_share": 0.281,
+     "pcie_load_TB": 0.03,
+     "pcie_store_TB": 0.62,
+     "async_stall_s": 221,
+     "preemptions": 2,
+     "gated_share": 0.07,
+     "pause_p95_s": 21.91,
+     "pause_max_s": 26.34
+    }
+   }
+  }
+ },
+ "MoE suite_mixed s62 budget/cadence (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 7.13,
+    "hbm_hit_M": 33.1,
+    "cpu_hit_M": 26.17,
+    "hbm_hit_share": 0.499,
+    "pcie_load_TB": 2.58,
+    "pcie_store_TB": 0.7,
+    "async_stall_s": 828,
+    "preemptions": 7
+   },
+   "v8": {
+    "computed_M": 5.15,
+    "hbm_hit_M": 49.59,
+    "cpu_hit_M": 11.52,
+    "hbm_hit_share": 0.748,
+    "pcie_load_TB": 1.14,
+    "pcie_store_TB": 0.5,
+    "async_stall_s": 411,
+    "preemptions": 5,
+    "gated_share": 0.76,
+    "pause_p95_s": 1356.19,
+    "pause_max_s": 1692.76
+   },
+   "run": "v8b_suite_mixed_s62_budget_cad",
+   "baselines": {
+    "cadence_n16": {
+     "computed_M": 7.12,
+     "hbm_hit_M": 33.07,
+     "cpu_hit_M": 26.16,
+     "hbm_hit_share": 0.498,
+     "pcie_load_TB": 2.58,
+     "pcie_store_TB": 0.69,
+     "async_stall_s": 843,
+     "preemptions": 10
+    },
+    "v8_budget": {
+     "computed_M": 5.22,
+     "hbm_hit_M": 33.9,
+     "cpu_hit_M": 27.1,
+     "hbm_hit_share": 0.512,
+     "pcie_load_TB": 2.67,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 674,
+     "preemptions": 13,
+     "gated_share": 0.06,
+     "pause_p95_s": 22.7,
+     "pause_max_s": 57.03
+    }
+   }
+  }
+ },
+ "MoE dr s44 budget (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 12.02,
+    "hbm_hit_M": 1.66,
+    "cpu_hit_M": 3.08,
+    "hbm_hit_share": 0.099,
+    "pcie_load_TB": 0.3,
+    "pcie_store_TB": 1.18,
+    "async_stall_s": 258,
+    "preemptions": 8
+   },
+   "v8": {
+    "computed_M": 10.35,
+    "hbm_hit_M": 4.81,
+    "cpu_hit_M": 1.59,
+    "hbm_hit_share": 0.287,
+    "pcie_load_TB": 0.16,
+    "pcie_store_TB": 1.02,
+    "async_stall_s": 700,
+    "preemptions": 0,
+    "gated_share": 0.73,
+    "pause_p95_s": 667.32,
+    "pause_max_s": 912.6
+   },
+   "run": "v8b_drlock_s44_budget",
+   "baselines": {
+    "v8_budget": {
+     "computed_M": 10.31,
+     "hbm_hit_M": 2.82,
+     "cpu_hit_M": 3.62,
+     "hbm_hit_share": 0.168,
+     "pcie_load_TB": 0.36,
+     "pcie_store_TB": 1.01,
+     "async_stall_s": 693,
+     "preemptions": 0,
+     "gated_share": 0.1,
+     "pause_p95_s": 21.99,
+     "pause_max_s": 25.16
+    }
+   }
+  }
+ },
+ "MoE tree s61 budget (v8b)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.73,
+    "hbm_hit_M": 2.15,
+    "cpu_hit_M": 0.25,
+    "hbm_hit_share": 0.265,
+    "pcie_load_TB": 0.03,
+    "pcie_store_TB": 0.56,
+    "async_stall_s": 114,
+    "preemptions": 0
+   },
+   "v8": {
+    "computed_M": 5.55,
+    "hbm_hit_M": 2.24,
+    "cpu_hit_M": 0.08,
+    "hbm_hit_share": 0.285,
+    "pcie_load_TB": 0.01,
+    "pcie_store_TB": 0.54,
+    "async_stall_s": 26,
+    "preemptions": 0,
+    "gated_share": 0.58,
+    "pause_p95_s": 365.51,
+    "pause_max_s": 657.15
+   },
+   "run": "v8b_tree_lock_s61_budget",
+   "baselines": {
+    "v8_budget": {
+     "computed_M": 5.76,
+     "hbm_hit_M": 2.18,
+     "cpu_hit_M": 0.24,
+     "hbm_hit_share": 0.267,
+     "pcie_load_TB": 0.02,
+     "pcie_store_TB": 0.56,
+     "async_stall_s": 184,
+     "preemptions": 0,
+     "gated_share": 0.1,
+     "pause_p95_s": 14.19,
+     "pause_max_s": 16.36
+    }
+   }
+  }
+ },
+ "MoE dr s33 tight-KV": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 24.36,
+    "hbm_hit_M": 1.85,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.07,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 2
+   },
+   "v8": {
+    "computed_M": 17.99,
+    "hbm_hit_M": 8.21,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.313,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 2,
+    "gated_share": 0.92,
+    "pause_p95_s": 1446.96,
+    "pause_max_s": 2092.21
+   },
+   "run": "v8h_drlock_s33_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 18.44,
+     "hbm_hit_M": 7.7,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.295,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 18.11,
+     "hbm_hit_M": 8.09,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.309,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 0,
+     "gated_share": 0.89,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "MoE dr s55": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 9.96,
+    "hbm_hit_M": 3.83,
+    "cpu_hit_M": 2.2,
+    "hbm_hit_share": 0.24,
+    "pcie_load_TB": 0.22,
+    "pcie_store_TB": 0.98,
+    "async_stall_s": 251,
+    "preemptions": 1
+   },
+   "v8": {
+    "computed_M": 9.65,
+    "hbm_hit_M": 5.23,
+    "cpu_hit_M": 1.09,
+    "hbm_hit_share": 0.327,
+    "pcie_load_TB": 0.11,
+    "pcie_store_TB": 0.95,
+    "async_stall_s": 2202,
+    "preemptions": 0,
+    "gated_share": 0.34,
+    "pause_p95_s": 296.84,
+    "pause_max_s": 336.19
+   },
+   "run": "v8h_drlock_s55",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 9.61,
+     "hbm_hit_M": 5.84,
+     "cpu_hit_M": 0.51,
+     "hbm_hit_share": 0.366,
+     "pcie_load_TB": 0.05,
+     "pcie_store_TB": 0.94,
+     "async_stall_s": 9,
+     "preemptions": 0
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 9.65,
+     "hbm_hit_M": 5.43,
+     "cpu_hit_M": 0.88,
+     "hbm_hit_share": 0.34,
+     "pcie_load_TB": 0.09,
+     "pcie_store_TB": 0.95,
+     "async_stall_s": 83,
+     "preemptions": 0,
+     "gated_share": 0.31,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ },
+ "MoE suite_mixed s62 tight-KV (v8c: v8, v8_kv)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 29.69,
+    "hbm_hit_M": 36.89,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.554,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 22
+   },
+   "v8": {
+    "computed_M": 14.26,
+    "hbm_hit_M": 50.72,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.781,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 15,
+    "gated_share": 0.61,
+    "pause_p95_s": 2269.99,
+    "pause_max_s": 2387.04
+   },
+   "run": "v8c_suite_mixed_s62_nooff",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 8.85,
+     "hbm_hit_M": 57.61,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.867,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 2
+    },
+    "v8_kv": {
+     "computed_M": 20.23,
+     "hbm_hit_M": 46.07,
+     "cpu_hit_M": 0.0,
+     "hbm_hit_share": 0.695,
+     "pcie_load_TB": 0.0,
+     "pcie_store_TB": 0.0,
+     "async_stall_s": 0,
+     "preemptions": 14,
+     "gated_share": 0.7,
+     "pause_p95_s": 2497.92,
+     "pause_max_s": 3035.86
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 off50 check (v8d: v8_diag, v8_kv2)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.11,
+    "hbm_hit_M": 26.07,
+    "cpu_hit_M": 28.07,
+    "hbm_hit_share": 0.44,
+    "pcie_load_TB": 3.7,
+    "pcie_store_TB": 0.67,
+    "async_stall_s": 2687,
+    "preemptions": 20
+   },
+   "v8": {
+    "computed_M": 3.48,
+    "hbm_hit_M": 33.36,
+    "cpu_hit_M": 22.55,
+    "hbm_hit_share": 0.562,
+    "pcie_load_TB": 2.99,
+    "pcie_store_TB": 0.46,
+    "async_stall_s": 664,
+    "preemptions": 24,
+    "gated_share": 0.56,
+    "pause_p95_s": 1450.64,
+    "pause_max_s": 2242.92,
+    "diag_admitted": 692,
+    "diag_lost_share": 0.127
+   },
+   "run": "v8d_llama8b_suite_mixed_s61_off50_check",
+   "baselines": {
+    "v8_kv2": {
+     "computed_M": 3.5,
+     "hbm_hit_M": 29.91,
+     "cpu_hit_M": 25.71,
+     "hbm_hit_share": 0.506,
+     "pcie_load_TB": 3.4,
+     "pcie_store_TB": 0.46,
+     "async_stall_s": 1462,
+     "preemptions": 23,
+     "gated_share": 0.59,
+     "pause_p95_s": 1471.43,
+     "pause_max_s": 2119.42,
+     "diag_admitted": 675,
+     "diag_lost_share": 0.158,
+     "kv2_holds": 0
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 all baselines (v8d)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 5.36,
+    "hbm_hit_M": 25.33,
+    "cpu_hit_M": 28.67,
+    "hbm_hit_share": 0.427,
+    "pcie_load_TB": 3.77,
+    "pcie_store_TB": 0.7,
+    "async_stall_s": 807,
+    "preemptions": 10
+   },
+   "v8": {
+    "computed_M": 3.27,
+    "hbm_hit_M": 34.4,
+    "cpu_hit_M": 21.35,
+    "hbm_hit_share": 0.583,
+    "pcie_load_TB": 2.8,
+    "pcie_store_TB": 0.43,
+    "async_stall_s": 605,
+    "preemptions": 10,
+    "gated_share": 0.41,
+    "pause_p95_s": 1294.98,
+    "pause_max_s": 2068.31
+   },
+   "run": "v8d_llama8b_suite_mixed_s61_allbase",
+   "baselines": {
+    "pr65283_n16": {
+     "computed_M": 4.59,
+     "hbm_hit_M": 39.13,
+     "cpu_hit_M": 15.66,
+     "hbm_hit_share": 0.659,
+     "pcie_load_TB": 2.07,
+     "pcie_store_TB": 0.61,
+     "async_stall_s": 4159,
+     "preemptions": 12
+    },
+    "req_gate_ord_resid": {
+     "computed_M": 3.88,
+     "hbm_hit_M": 30.58,
+     "cpu_hit_M": 24.66,
+     "hbm_hit_share": 0.517,
+     "pcie_load_TB": 3.25,
+     "pcie_store_TB": 0.51,
+     "async_stall_s": 697,
+     "preemptions": 15,
+     "gated_share": 0.65,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    },
+    "v8_ord": {
+     "computed_M": 4.25,
+     "hbm_hit_M": 28.27,
+     "cpu_hit_M": 26.6,
+     "hbm_hit_share": 0.478,
+     "pcie_load_TB": 3.5,
+     "pcie_store_TB": 0.56,
+     "async_stall_s": 2281,
+     "preemptions": 16
+    }
+   }
+  }
+ },
+ "Dense suite_mixed s61 tight-KV r006 (v8d)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 24.69,
+    "hbm_hit_M": 24.9,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.502,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 15
+   },
+   "v8": {
+    "computed_M": 23.35,
+    "hbm_hit_M": 28.81,
+    "cpu_hit_M": 0.0,
+    "hbm_hit_share": 0.552,
+    "pcie_load_TB": 0.0,
+    "pcie_store_TB": 0.0,
+    "async_stall_s": 0,
+    "preemptions": 18,
+    "gated_share": 0.56,
+    "pause_p95_s": 1977.34,
+    "pause_max_s": 2194.53,
+    "diag_admitted": 581,
+    "diag_lost_share": 0.406
+   },
+   "run": "v8d_llama8b_suite_mixed_s61_nooff_r006"
+  }
+ },
+ "Dense dr_multiwave s61 (v8d)": {
+  "horizon": {
+   "fcfs": {
+    "computed_M": 23.74,
+    "hbm_hit_M": 7.19,
+    "cpu_hit_M": 3.55,
+    "hbm_hit_share": 0.209,
+    "pcie_load_TB": 0.47,
+    "pcie_store_TB": 3.11,
+    "async_stall_s": 459,
+    "preemptions": 18
+   },
+   "v8": {
+    "computed_M": 15.79,
+    "hbm_hit_M": 11.01,
+    "cpu_hit_M": 7.57,
+    "hbm_hit_share": 0.32,
+    "pcie_load_TB": 1.01,
+    "pcie_store_TB": 2.07,
+    "async_stall_s": 897,
+    "preemptions": 22,
+    "gated_share": 0.54,
+    "pause_p95_s": 2101.79,
+    "pause_max_s": 2262.38
+   },
+   "run": "v8d_llama8b_dr_multiwave_s61",
+   "baselines": {
+    "req_gate_ord_resid": {
+     "computed_M": 15.8,
+     "hbm_hit_M": 11.74,
+     "cpu_hit_M": 6.76,
+     "hbm_hit_share": 0.342,
+     "pcie_load_TB": 0.9,
+     "pcie_store_TB": 2.07,
+     "async_stall_s": 428,
+     "preemptions": 18,
+     "gated_share": 0.53,
+     "pause_p95_s": null,
+     "pause_max_s": null
+    }
+   }
+  }
+ }
+}
