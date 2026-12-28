@@ -1,0 +1,5 @@
+arm=horizon_mr_u+v8_fix2 router=horizon_mr_u discipline=srpt engine=v8_fix2 model=llama8b R=4 TP=1 gpus=0,1,2,3 groups=0 1 2 3
+engine_env=PYTHONPATH=/data3/lhy/branching/code_v12_1/engine_hook AIOLOS_STATS_EVERY_S=30 AIOLOS_GATE_RULE=sprint2 AIOLOS_RANK_MARGIN=2.0 AIOLOS_PAUSE_BUDGET=0 AIOLOS_PROTECT_PROGRESS=0 AIOLOS_ORDER_WAITING=1 AIOLOS_GATE_OFF=0 AIOLOS_V8=1 AIOLOS_V8_RULE=horizon AIOLOS_V8_KV=0 AIOLOS_KV_DIAG=0 AIOLOS_ALL_WAITING=1 AIOLOS_V7_RESID=0 AIOLOS_CADENCE_N=8 AIOLOS_V8_ESTIMATOR=km AIOLOS_V8_N_MIN=5 AIOLOS_V8_ALPHA=2.0 AIOLOS_V8_WINDOW=4096 AIOLOS_V8_REFIT_S=1.0 AIOLOS_V8_AGG=max AIOLOS_V8_UNITS=program AIOLOS_V8_COLD=0 AIOLOS_V8_UNIFIED=0 AIOLOS_V12_CV=1 AIOLOS_RESTORE_S_PER_TOK=6.5536e-06
+engine_args=--scheduler-cls prio_gate.PrioGateScheduler --kv-offloading-size 32 --kv-offloading-backend native
+client=--send-rank --rank-mode v8 --send-finished --lock-trajectory --uniform-max-tokens 4096
+router_extra= restore_s=6.5536e-06 code=/data3/lhy/branching/code_v12_1

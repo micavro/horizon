@@ -1,0 +1,128 @@
+{
+ "arm": "rr+fcfs",
+ "replicas": [
+  {
+   "replica": 0,
+   "prompt_tokens": 333041.0,
+   "prefix_hits": 137472.0,
+   "local_compute": 194657.0,
+   "gpu_hit": 137472.0,
+   "cpu_hit": 912.0,
+   "computed": 194657.0,
+   "generation_tokens": 6759.0,
+   "preemptions": 0.0,
+   "queries": 333041.0
+  },
+  {
+   "replica": 1,
+   "prompt_tokens": 329505.0,
+   "prefix_hits": 122400.0,
+   "local_compute": 205873.0,
+   "gpu_hit": 122400.0,
+   "cpu_hit": 1232.0,
+   "computed": 205873.0,
+   "generation_tokens": 6403.0,
+   "preemptions": 0.0,
+   "queries": 329505.0
+  },
+  {
+   "replica": 2,
+   "prompt_tokens": 384708.0,
+   "prefix_hits": 144384.0,
+   "local_compute": 239428.0,
+   "gpu_hit": 144384.0,
+   "cpu_hit": 896.0,
+   "computed": 239428.0,
+   "generation_tokens": 10951.0,
+   "preemptions": 0.0,
+   "queries": 384708.0
+  },
+  {
+   "replica": 3,
+   "prompt_tokens": 340461.0,
+   "prefix_hits": 151472.0,
+   "local_compute": 188109.0,
+   "gpu_hit": 151472.0,
+   "cpu_hit": 880.0,
+   "computed": 188109.0,
+   "generation_tokens": 15337.0,
+   "preemptions": 0.0,
+   "queries": 340461.0
+  }
+ ],
+ "cluster": {
+  "prompt_tokens": 1387715.0,
+  "prefix_hits": 555728.0,
+  "local_compute": 828067.0,
+  "gpu_hit": 555728.0,
+  "cpu_hit": 3920.0,
+  "computed": 828067.0,
+  "generation_tokens": 39450.0,
+  "preemptions": 0.0,
+  "queries": 1387715.0,
+  "hit_ratio": 0.4033,
+  "prefix_query_hit_ratio": 0.4005
+ },
+ "load_balance": {
+  "computed_share": [
+   0.2351,
+   0.2486,
+   0.2891,
+   0.2272
+  ],
+  "computed_max_over_mean": 1.1566,
+  "generation_max_over_mean": 1.5551
+ },
+ "client_tokens": {
+  "calls": 508,
+  "prompt_tokens": 1387715,
+  "cached_tokens": 559648,
+  "computed_tokens": 828067,
+  "hit_ratio": 0.4033
+ },
+ "jct": {
+  "n": 16,
+  "mean": 90.28,
+  "p50": 18.76,
+  "p95": 254.98,
+  "p99": 254.98
+ },
+ "router": {
+  "calls": 508,
+  "completed": 508,
+  "errors": 0,
+  "cancelled": 0,
+  "cold": 2,
+  "stay": 91,
+  "migrations": 357,
+  "spills": 32,
+  "colocated_branches": 12,
+  "pingpong": 74,
+  "new_tokens_dropped": 0,
+  "per_replica": [
+   127,
+   127,
+   127,
+   127
+  ],
+  "hit_mae_tokens": 51.14,
+  "hit_mae_ratio": 0.0509,
+  "overhead_ms_p50": 0.863,
+  "overhead_ms_p99": 2.157,
+  "tokens_per_char": 0.2437,
+  "decision_kinds": {
+   "cold": 2,
+   "migrate": 357,
+   "new": 14,
+   "colocate": 12,
+   "spill": 32,
+   "stay": 91
+  },
+  "hit_mae_tokens_from_log": 51.11,
+  "migration_rate": 0.7028,
+  "pingpong_per_migration": 0.2073,
+  "policy": {
+   "policy": "rr"
+  }
+ }
+}

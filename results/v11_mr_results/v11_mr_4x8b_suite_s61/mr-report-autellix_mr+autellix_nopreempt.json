@@ -1,0 +1,130 @@
+{
+ "arm": "autellix_mr+autellix_nopreempt",
+ "replicas": [
+  {
+   "replica": 0,
+   "prompt_tokens": 27508304.0,
+   "prefix_hits": 20596256.0,
+   "local_compute": 2171792.0,
+   "gpu_hit": 20596256.0,
+   "cpu_hit": 4740256.0,
+   "computed": 2171792.0,
+   "generation_tokens": 171521.0,
+   "preemptions": 5.0,
+   "queries": 27508304.0
+  },
+  {
+   "replica": 1,
+   "prompt_tokens": 28216098.0,
+   "prefix_hits": 19454464.0,
+   "local_compute": 2463186.0,
+   "gpu_hit": 19454464.0,
+   "cpu_hit": 6298448.0,
+   "computed": 2463186.0,
+   "generation_tokens": 222255.0,
+   "preemptions": 3.0,
+   "queries": 28216098.0
+  },
+  {
+   "replica": 2,
+   "prompt_tokens": 28085149.0,
+   "prefix_hits": 18780272.0,
+   "local_compute": 2169277.0,
+   "gpu_hit": 18780272.0,
+   "cpu_hit": 7135600.0,
+   "computed": 2169277.0,
+   "generation_tokens": 240978.0,
+   "preemptions": 9.0,
+   "queries": 28085149.0
+  },
+  {
+   "replica": 3,
+   "prompt_tokens": 21273464.0,
+   "prefix_hits": 17339120.0,
+   "local_compute": 2114328.0,
+   "gpu_hit": 17339120.0,
+   "cpu_hit": 1820016.0,
+   "computed": 2114328.0,
+   "generation_tokens": 215317.0,
+   "preemptions": 1.0,
+   "queries": 21273464.0
+  }
+ ],
+ "cluster": {
+  "prompt_tokens": 105083015.0,
+  "prefix_hits": 76170112.0,
+  "local_compute": 8918583.0,
+  "gpu_hit": 76170112.0,
+  "cpu_hit": 19994320.0,
+  "computed": 8918583.0,
+  "generation_tokens": 850071.0,
+  "preemptions": 18.0,
+  "queries": 105083015.0,
+  "hit_ratio": 0.9151,
+  "prefix_query_hit_ratio": 0.7249
+ },
+ "load_balance": {
+  "computed_share": [
+   0.2435,
+   0.2762,
+   0.2432,
+   0.2371
+  ],
+  "computed_max_over_mean": 1.1047,
+  "generation_max_over_mean": 1.1339
+ },
+ "client_tokens": {
+  "calls": 10458,
+  "prompt_tokens": 105083015,
+  "cached_tokens": 96164432,
+  "computed_tokens": 8918583,
+  "hit_ratio": 0.9151
+ },
+ "jct": {
+  "n": 200,
+  "mean": 210.85,
+  "p50": 45.91,
+  "p95": 776.66,
+  "p99": 919.3
+ },
+ "router": {
+  "calls": 10458,
+  "completed": 10458,
+  "errors": 0,
+  "cancelled": 0,
+  "cold": 4,
+  "stay": 8068,
+  "migrations": 1620,
+  "spills": 282,
+  "colocated_branches": 288,
+  "pingpong": 414,
+  "new_tokens_dropped": 0,
+  "per_replica": [
+   2693,
+   2621,
+   2618,
+   2526
+  ],
+  "hit_mae_tokens": 431.76,
+  "hit_mae_ratio": 0.0823,
+  "overhead_ms_p50": 3.088,
+  "overhead_ms_p99": 26.369,
+  "tokens_per_char": 0.2451,
+  "decision_kinds": {
+   "cold": 4,
+   "migrate": 1620,
+   "stay": 8068,
+   "new": 196,
+   "colocate": 288,
+   "spill": 282
+  },
+  "hit_mae_tokens_from_log": 431.75,
+  "migration_rate": 0.1549,
+  "pingpong_per_migration": 0.2556,
+  "policy": {
+   "policy": "autellix_mr",
+   "long_tokens": 2048,
+   "source": "Agentix NSDI26 Alg. 2"
+  }
+ }
+}

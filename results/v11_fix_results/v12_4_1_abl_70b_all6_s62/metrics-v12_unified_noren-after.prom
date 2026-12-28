@@ -1,0 +1,787 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 12299.0
+python_gc_objects_collected_total{generation="1"} 1908.0
+python_gc_objects_collected_total{generation="2"} 1708.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 2815.0
+python_gc_collections_total{generation="1"} 256.0
+python_gc_collections_total{generation="2"} 15.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="10",patchlevel="12",version="3.10.12"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 3.5897393152e+10
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 1.5996928e+09
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79832555349e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 427.17
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 72.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 65535.0
+# HELP vllm:kv_offload_total_bytes_total Number of bytes offloaded by KV connector
+# TYPE vllm:kv_offload_total_bytes_total counter
+vllm:kv_offload_total_bytes_total{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 1.853882368e+10
+vllm:kv_offload_total_bytes_total{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 1.8577358848e+12
+# HELP vllm:kv_offload_total_bytes_created Number of bytes offloaded by KV connector
+# TYPE vllm:kv_offload_total_bytes_created gauge
+vllm:kv_offload_total_bytes_created{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 1.798325731549898e+09
+vllm:kv_offload_total_bytes_created{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 1.798325731550026e+09
+# HELP vllm:kv_offload_total_time_total Total time measured by all KV offloading operations
+# TYPE vllm:kv_offload_total_time_total counter
+vllm:kv_offload_total_time_total{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 2.0017203280925755
+vllm:kv_offload_total_time_total{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 195.82416201782166
+# HELP vllm:kv_offload_total_time_created Total time measured by all KV offloading operations
+# TYPE vllm:kv_offload_total_time_created gauge
+vllm:kv_offload_total_time_created{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 1.7983257315499244e+09
+vllm:kv_offload_total_time_created{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 1.7983257315500457e+09
+# HELP vllm:kv_offload_size Histogram of KV offload transfer size, in bytes.
+# TYPE vllm:kv_offload_size histogram
+vllm:kv_offload_size_bucket{engine="0",le="1e+06",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 24.0
+vllm:kv_offload_size_bucket{engine="0",le="5e+06",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 48.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+07",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 80.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+07",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 88.0
+vllm:kv_offload_size_bucket{engine="0",le="4e+07",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 200.0
+vllm:kv_offload_size_bucket{engine="0",le="6e+07",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 256.0
+vllm:kv_offload_size_bucket{engine="0",le="8e+07",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 272.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+08",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 272.0
+vllm:kv_offload_size_bucket{engine="0",le="1.5e+08",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 296.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+08",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 296.0
+vllm:kv_offload_size_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 320.0
+vllm:kv_offload_size_count{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 320.0
+vllm:kv_offload_size_sum{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 1.853882368e+10
+vllm:kv_offload_size_bucket{engine="0",le="1e+06",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 1000.0
+vllm:kv_offload_size_bucket{engine="0",le="5e+06",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 14944.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+07",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 22720.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+07",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 26872.0
+vllm:kv_offload_size_bucket{engine="0",le="4e+07",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 38512.0
+vllm:kv_offload_size_bucket{engine="0",le="6e+07",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 40984.0
+vllm:kv_offload_size_bucket{engine="0",le="8e+07",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 41920.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+08",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 42568.0
+vllm:kv_offload_size_bucket{engine="0",le="1.5e+08",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 44928.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+08",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 46424.0
+vllm:kv_offload_size_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 48392.0
+vllm:kv_offload_size_count{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 48392.0
+vllm:kv_offload_size_sum{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 1.8577358848e+12
+# HELP vllm:kv_offload_size_created Histogram of KV offload transfer size, in bytes.
+# TYPE vllm:kv_offload_size_created gauge
+vllm:kv_offload_size_created{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="CPU_to_GPU"} 1.798325731549787e+09
+vllm:kv_offload_size_created{engine="0",model_name="llama-3.3-70b-instruct",transfer_type="GPU_to_CPU"} 1.798325731549958e+09
+# HELP vllm:kv_offload_cpu_cache_usage_perc Fraction of CPU KV-cache space currently pinned by active transfers (0.0 = idle, 1.0 = saturated). Sustained high values indicate transfers (stores or promotions) may be dropped due to insufficient capacity.
+# TYPE vllm:kv_offload_cpu_cache_usage_perc gauge
+vllm:kv_offload_cpu_cache_usage_perc{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:kv_offload_cpu_cache_write_usage_perc Fraction of CPU KV-cache space currently pinned by in-flight stores that have not yet completed (0.0 = idle, 1.0 = saturated).
+# TYPE vllm:kv_offload_cpu_cache_write_usage_perc gauge
+vllm:kv_offload_cpu_cache_write_usage_perc{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:kv_offload_cpu_cache_read_usage_perc Fraction of CPU KV-cache space currently pinned by in-flight loads that have not yet completed (0.0 = idle, 1.0 = saturated).
+# TYPE vllm:kv_offload_cpu_cache_read_usage_perc gauge
+vllm:kv_offload_cpu_cache_read_usage_perc{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:kv_offload_cpu_allocation_size Histogram of the number of CPU chunks requested by each KV offload prepare_store call.
+# TYPE vllm:kv_offload_cpu_allocation_size histogram
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 125.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="4.0",model_name="llama-3.3-70b-instruct"} 892.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="16.0",model_name="llama-3.3-70b-instruct"} 2884.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="64.0",model_name="llama-3.3-70b-instruct"} 4871.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="256.0",model_name="llama-3.3-70b-instruct"} 5688.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="1024.0",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="4096.0",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="16384.0",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="65536.0",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="262144.0",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_count{engine="0",model_name="llama-3.3-70b-instruct"} 6049.0
+vllm:kv_offload_cpu_allocation_size_sum{engine="0",model_name="llama-3.3-70b-instruct"} 354335.0
+# HELP vllm:kv_offload_cpu_allocation_size_created Histogram of the number of CPU chunks requested by each KV offload prepare_store call.
+# TYPE vllm:kv_offload_cpu_allocation_size_created gauge
+vllm:kv_offload_cpu_allocation_size_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257373171985e+09
+# HELP vllm:kv_offload_load_bytes_total Total bytes loaded from offload storage to GPU.
+# TYPE vllm:kv_offload_load_bytes_total counter
+vllm:kv_offload_load_bytes_total{engine="0",model_name="llama-3.3-70b-instruct"} 1.853882368e+10
+# HELP vllm:kv_offload_load_bytes_created Total bytes loaded from offload storage to GPU.
+# TYPE vllm:kv_offload_load_bytes_created gauge
+vllm:kv_offload_load_bytes_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983259388226416e+09
+# HELP vllm:kv_offload_load_time_total Total load time from offload storage to GPU, in seconds.
+# TYPE vllm:kv_offload_load_time_total counter
+vllm:kv_offload_load_time_total{engine="0",model_name="llama-3.3-70b-instruct"} 2.0017203280925755
+# HELP vllm:kv_offload_load_time_created Total load time from offload storage to GPU, in seconds.
+# TYPE vllm:kv_offload_load_time_created gauge
+vllm:kv_offload_load_time_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983259388227446e+09
+# HELP vllm:kv_offload_load_size Histogram of KV offload load operation size, in bytes.
+# TYPE vllm:kv_offload_load_size histogram
+vllm:kv_offload_load_size_bucket{engine="0",le="1e+06",model_name="llama-3.3-70b-instruct"} 24.0
+vllm:kv_offload_load_size_bucket{engine="0",le="5e+06",model_name="llama-3.3-70b-instruct"} 48.0
+vllm:kv_offload_load_size_bucket{engine="0",le="1e+07",model_name="llama-3.3-70b-instruct"} 80.0
+vllm:kv_offload_load_size_bucket{engine="0",le="2e+07",model_name="llama-3.3-70b-instruct"} 88.0
+vllm:kv_offload_load_size_bucket{engine="0",le="4e+07",model_name="llama-3.3-70b-instruct"} 200.0
+vllm:kv_offload_load_size_bucket{engine="0",le="6e+07",model_name="llama-3.3-70b-instruct"} 256.0
+vllm:kv_offload_load_size_bucket{engine="0",le="8e+07",model_name="llama-3.3-70b-instruct"} 272.0
+vllm:kv_offload_load_size_bucket{engine="0",le="1e+08",model_name="llama-3.3-70b-instruct"} 272.0
+vllm:kv_offload_load_size_bucket{engine="0",le="1.5e+08",model_name="llama-3.3-70b-instruct"} 296.0
+vllm:kv_offload_load_size_bucket{engine="0",le="2e+08",model_name="llama-3.3-70b-instruct"} 296.0
+vllm:kv_offload_load_size_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 320.0
+vllm:kv_offload_load_size_count{engine="0",model_name="llama-3.3-70b-instruct"} 320.0
+vllm:kv_offload_load_size_sum{engine="0",model_name="llama-3.3-70b-instruct"} 1.853882368e+10
+# HELP vllm:kv_offload_load_size_created Histogram of KV offload load operation size, in bytes.
+# TYPE vllm:kv_offload_load_size_created gauge
+vllm:kv_offload_load_size_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983259388228736e+09
+# HELP vllm:kv_offload_store_bytes_total Total bytes stored from GPU to offload storage.
+# TYPE vllm:kv_offload_store_bytes_total counter
+vllm:kv_offload_store_bytes_total{engine="0",model_name="llama-3.3-70b-instruct"} 1.8577358848e+12
+# HELP vllm:kv_offload_store_bytes_created Total bytes stored from GPU to offload storage.
+# TYPE vllm:kv_offload_store_bytes_created gauge
+vllm:kv_offload_store_bytes_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257374127445e+09
+# HELP vllm:kv_offload_store_time_total Total store time from GPU to offload storage, in seconds.
+# TYPE vllm:kv_offload_store_time_total counter
+vllm:kv_offload_store_time_total{engine="0",model_name="llama-3.3-70b-instruct"} 195.82416201782166
+# HELP vllm:kv_offload_store_time_created Total store time from GPU to offload storage, in seconds.
+# TYPE vllm:kv_offload_store_time_created gauge
+vllm:kv_offload_store_time_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257374128299e+09
+# HELP vllm:kv_offload_store_size Histogram of KV offload store operation size, in bytes.
+# TYPE vllm:kv_offload_store_size histogram
+vllm:kv_offload_store_size_bucket{engine="0",le="1e+06",model_name="llama-3.3-70b-instruct"} 1000.0
+vllm:kv_offload_store_size_bucket{engine="0",le="5e+06",model_name="llama-3.3-70b-instruct"} 14944.0
+vllm:kv_offload_store_size_bucket{engine="0",le="1e+07",model_name="llama-3.3-70b-instruct"} 22720.0
+vllm:kv_offload_store_size_bucket{engine="0",le="2e+07",model_name="llama-3.3-70b-instruct"} 26872.0
+vllm:kv_offload_store_size_bucket{engine="0",le="4e+07",model_name="llama-3.3-70b-instruct"} 38512.0
+vllm:kv_offload_store_size_bucket{engine="0",le="6e+07",model_name="llama-3.3-70b-instruct"} 40984.0
+vllm:kv_offload_store_size_bucket{engine="0",le="8e+07",model_name="llama-3.3-70b-instruct"} 41920.0
+vllm:kv_offload_store_size_bucket{engine="0",le="1e+08",model_name="llama-3.3-70b-instruct"} 42568.0
+vllm:kv_offload_store_size_bucket{engine="0",le="1.5e+08",model_name="llama-3.3-70b-instruct"} 44928.0
+vllm:kv_offload_store_size_bucket{engine="0",le="2e+08",model_name="llama-3.3-70b-instruct"} 46424.0
+vllm:kv_offload_store_size_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 48392.0
+vllm:kv_offload_store_size_count{engine="0",model_name="llama-3.3-70b-instruct"} 48392.0
+vllm:kv_offload_store_size_sum{engine="0",model_name="llama-3.3-70b-instruct"} 1.8577358848e+12
+# HELP vllm:kv_offload_store_size_created Histogram of KV offload store operation size, in bytes.
+# TYPE vllm:kv_offload_store_size_created gauge
+vllm:kv_offload_store_size_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257374129386e+09
+# HELP vllm:kv_offload_lookup_sync_delay_seconds Histogram of the time spent in a single offload lookup call, in seconds.
+# TYPE vllm:kv_offload_lookup_sync_delay_seconds histogram
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="1e-05",model_name="llama-3.3-70b-instruct"} 854.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="5e-05",model_name="llama-3.3-70b-instruct"} 5752.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.0001",model_name="llama-3.3-70b-instruct"} 5783.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.0005",model_name="llama-3.3-70b-instruct"} 5798.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.001",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.005",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.01",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.05",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.1",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5800.0
+vllm:kv_offload_lookup_sync_delay_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 0.0940291362348944
+# HELP vllm:kv_offload_lookup_sync_delay_seconds_created Histogram of the time spent in a single offload lookup call, in seconds.
+# TYPE vllm:kv_offload_lookup_sync_delay_seconds_created gauge
+vllm:kv_offload_lookup_sync_delay_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257373169544e+09
+# HELP vllm:kv_offload_lookup_async_delay_seconds Histogram of time between a request's offload lookup first deferring and the following lookup resolving, or request finish, in seconds.
+# TYPE vllm:kv_offload_lookup_async_delay_seconds histogram
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.0001",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.0005",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.001",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.005",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.01",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.05",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.1",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 6.0
+vllm:kv_offload_lookup_async_delay_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 6.0
+vllm:kv_offload_lookup_async_delay_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 592.8886069180444
+# HELP vllm:kv_offload_lookup_async_delay_seconds_created Histogram of time between a request's offload lookup first deferring and the following lookup resolving, or request finish, in seconds.
+# TYPE vllm:kv_offload_lookup_async_delay_seconds_created gauge
+vllm:kv_offload_lookup_async_delay_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983260607142453e+09
+# HELP vllm:kv_offload_allocation_failure_total Number of KV offload store allocation attempts that failed.
+# TYPE vllm:kv_offload_allocation_failure_total counter
+# HELP vllm:estimated_flops_per_gpu_total Estimated number of floating point operations per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_flops_per_gpu_total counter
+vllm:estimated_flops_per_gpu_total{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:estimated_flops_per_gpu_created Estimated number of floating point operations per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_flops_per_gpu_created gauge
+vllm:estimated_flops_per_gpu_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315504568e+09
+# HELP vllm:estimated_read_bytes_per_gpu_total Estimated number of bytes read from memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_read_bytes_per_gpu_total counter
+vllm:estimated_read_bytes_per_gpu_total{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:estimated_read_bytes_per_gpu_created Estimated number of bytes read from memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_read_bytes_per_gpu_created gauge
+vllm:estimated_read_bytes_per_gpu_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315505009e+09
+# HELP vllm:estimated_write_bytes_per_gpu_total Estimated number of bytes written to memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_write_bytes_per_gpu_total counter
+vllm:estimated_write_bytes_per_gpu_total{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:estimated_write_bytes_per_gpu_created Estimated number of bytes written to memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_write_bytes_per_gpu_created gauge
+vllm:estimated_write_bytes_per_gpu_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.798325731550648e+09
+# HELP vllm:num_requests_running Number of requests in model execution batches.
+# TYPE vllm:num_requests_running gauge
+vllm:num_requests_running{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:num_requests_waiting Number of requests waiting to be processed.
+# TYPE vllm:num_requests_waiting gauge
+vllm:num_requests_waiting{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:num_requests_waiting_by_reason Number of waiting requests by reason. Reason labels: 'capacity' = waiting for scheduling capacity; 'deferred' = deferred by transient constraints (LoRA budget, KV transfer, blocked status). Sum of all reasons equals vllm:num_requests_waiting.
+# TYPE vllm:num_requests_waiting_by_reason gauge
+vllm:num_requests_waiting_by_reason{engine="0",model_name="llama-3.3-70b-instruct",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="llama-3.3-70b-instruct",reason="deferred"} 0.0
+# HELP vllm:engine_sleep_state Engine sleep state; awake = 0 means engine is sleeping; awake = 1 means engine is awake; weights_offloaded = 1 means sleep level 1; discard_all = 1 means sleep level 2.
+# TYPE vllm:engine_sleep_state gauge
+vllm:engine_sleep_state{engine="0",model_name="llama-3.3-70b-instruct",sleep_state="awake"} 1.0
+vllm:engine_sleep_state{engine="0",model_name="llama-3.3-70b-instruct",sleep_state="weights_offloaded"} 0.0
+vllm:engine_sleep_state{engine="0",model_name="llama-3.3-70b-instruct",sleep_state="discard_all"} 0.0
+# HELP vllm:kv_cache_usage_perc KV-cache usage. 1 means 100 percent usage.
+# TYPE vllm:kv_cache_usage_perc gauge
+vllm:kv_cache_usage_perc{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:prefix_cache_queries_total Prefix cache queries, in terms of number of queried tokens.
+# TYPE vllm:prefix_cache_queries_total counter
+vllm:prefix_cache_queries_total{engine="0",model_name="llama-3.3-70b-instruct"} 5.1623624e+07
+# HELP vllm:prefix_cache_queries_created Prefix cache queries, in terms of number of queried tokens.
+# TYPE vllm:prefix_cache_queries_created gauge
+vllm:prefix_cache_queries_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315510557e+09
+# HELP vllm:prefix_cache_hits_total Prefix cache hits, in terms of number of cached tokens.
+# TYPE vllm:prefix_cache_hits_total counter
+vllm:prefix_cache_hits_total{engine="0",model_name="llama-3.3-70b-instruct"} 4.6059216e+07
+# HELP vllm:prefix_cache_hits_created Prefix cache hits, in terms of number of cached tokens.
+# TYPE vllm:prefix_cache_hits_created gauge
+vllm:prefix_cache_hits_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315510936e+09
+# HELP vllm:external_prefix_cache_queries_total External prefix cache queries from KV connector cross-instance cache sharing, in terms of number of queried tokens.
+# TYPE vllm:external_prefix_cache_queries_total counter
+vllm:external_prefix_cache_queries_total{engine="0",model_name="llama-3.3-70b-instruct"} 5.564408e+06
+# HELP vllm:external_prefix_cache_queries_created External prefix cache queries from KV connector cross-instance cache sharing, in terms of number of queried tokens.
+# TYPE vllm:external_prefix_cache_queries_created gauge
+vllm:external_prefix_cache_queries_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.798325731551129e+09
+# HELP vllm:external_prefix_cache_hits_total External prefix cache hits from KV connector cross-instance cache sharing, in terms of number of cached tokens.
+# TYPE vllm:external_prefix_cache_hits_total counter
+vllm:external_prefix_cache_hits_total{engine="0",model_name="llama-3.3-70b-instruct"} 56576.0
+# HELP vllm:external_prefix_cache_hits_created External prefix cache hits from KV connector cross-instance cache sharing, in terms of number of cached tokens.
+# TYPE vllm:external_prefix_cache_hits_created gauge
+vllm:external_prefix_cache_hits_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315511642e+09
+# HELP vllm:mm_cache_queries_total Multi-modal cache queries, in terms of number of queried items.
+# TYPE vllm:mm_cache_queries_total counter
+vllm:mm_cache_queries_total{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:mm_cache_queries_created Multi-modal cache queries, in terms of number of queried items.
+# TYPE vllm:mm_cache_queries_created gauge
+vllm:mm_cache_queries_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315512009e+09
+# HELP vllm:mm_cache_hits_total Multi-modal cache hits, in terms of number of cached items.
+# TYPE vllm:mm_cache_hits_total counter
+vllm:mm_cache_hits_total{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:mm_cache_hits_created Multi-modal cache hits, in terms of number of cached items.
+# TYPE vllm:mm_cache_hits_created gauge
+vllm:mm_cache_hits_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.798325731551235e+09
+# HELP vllm:num_preemptions_total Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_total counter
+vllm:num_preemptions_total{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:num_preemptions_created Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_created gauge
+vllm:num_preemptions_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315512745e+09
+# HELP vllm:prompt_tokens_total Number of prefill tokens processed.
+# TYPE vllm:prompt_tokens_total counter
+vllm:prompt_tokens_total{engine="0",model_name="llama-3.3-70b-instruct"} 5.1619576e+07
+# HELP vllm:prompt_tokens_created Number of prefill tokens processed.
+# TYPE vllm:prompt_tokens_created gauge
+vllm:prompt_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315513084e+09
+# HELP vllm:prompt_tokens_by_source_total Number of prompt tokens by source.
+# TYPE vllm:prompt_tokens_by_source_total counter
+vllm:prompt_tokens_by_source_total{engine="0",model_name="llama-3.3-70b-instruct",source="local_compute"} 5.504744e+06
+vllm:prompt_tokens_by_source_total{engine="0",model_name="llama-3.3-70b-instruct",source="local_cache_hit"} 4.6058256e+07
+vllm:prompt_tokens_by_source_total{engine="0",model_name="llama-3.3-70b-instruct",source="external_kv_transfer"} 56576.0
+# HELP vllm:prompt_tokens_by_source_created Number of prompt tokens by source.
+# TYPE vllm:prompt_tokens_by_source_created gauge
+vllm:prompt_tokens_by_source_created{engine="0",model_name="llama-3.3-70b-instruct",source="local_compute"} 1.798325731551353e+09
+vllm:prompt_tokens_by_source_created{engine="0",model_name="llama-3.3-70b-instruct",source="local_cache_hit"} 1.7983257315513737e+09
+vllm:prompt_tokens_by_source_created{engine="0",model_name="llama-3.3-70b-instruct",source="external_kv_transfer"} 1.7983257315513968e+09
+# HELP vllm:prompt_tokens_cached_total Number of cached prompt tokens (local + external).
+# TYPE vllm:prompt_tokens_cached_total counter
+vllm:prompt_tokens_cached_total{engine="0",model_name="llama-3.3-70b-instruct"} 4.6114832e+07
+# HELP vllm:prompt_tokens_cached_created Number of cached prompt tokens (local + external).
+# TYPE vllm:prompt_tokens_cached_created gauge
+vllm:prompt_tokens_cached_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315514328e+09
+# HELP vllm:generation_tokens_total Number of generation tokens processed.
+# TYPE vllm:generation_tokens_total counter
+vllm:generation_tokens_total{engine="0",model_name="llama-3.3-70b-instruct"} 416945.0
+# HELP vllm:generation_tokens_created Number of generation tokens processed.
+# TYPE vllm:generation_tokens_created gauge
+vllm:generation_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315514677e+09
+# HELP vllm:request_success_total Count of successfully processed requests.
+# TYPE vllm:request_success_total counter
+vllm:request_success_total{engine="0",finished_reason="stop",model_name="llama-3.3-70b-instruct"} 5784.0
+vllm:request_success_total{engine="0",finished_reason="length",model_name="llama-3.3-70b-instruct"} 2.0
+vllm:request_success_total{engine="0",finished_reason="abort",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_success_total{engine="0",finished_reason="error",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_success_total{engine="0",finished_reason="repetition",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:request_success_created Count of successfully processed requests.
+# TYPE vllm:request_success_created gauge
+vllm:request_success_created{engine="0",finished_reason="stop",model_name="llama-3.3-70b-instruct"} 1.7983257315515277e+09
+vllm:request_success_created{engine="0",finished_reason="length",model_name="llama-3.3-70b-instruct"} 1.79832573155155e+09
+vllm:request_success_created{engine="0",finished_reason="abort",model_name="llama-3.3-70b-instruct"} 1.7983257315515785e+09
+vllm:request_success_created{engine="0",finished_reason="error",model_name="llama-3.3-70b-instruct"} 1.798325731551598e+09
+vllm:request_success_created{engine="0",finished_reason="repetition",model_name="llama-3.3-70b-instruct"} 1.7983257315516198e+09
+# HELP vllm:request_prompt_tokens Number of prefill tokens processed.
+# TYPE vllm:request_prompt_tokens histogram
+vllm:request_prompt_tokens_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="100.0",model_name="llama-3.3-70b-instruct"} 49.0
+vllm:request_prompt_tokens_bucket{engine="0",le="200.0",model_name="llama-3.3-70b-instruct"} 131.0
+vllm:request_prompt_tokens_bucket{engine="0",le="500.0",model_name="llama-3.3-70b-instruct"} 430.0
+vllm:request_prompt_tokens_bucket{engine="0",le="1000.0",model_name="llama-3.3-70b-instruct"} 827.0
+vllm:request_prompt_tokens_bucket{engine="0",le="2000.0",model_name="llama-3.3-70b-instruct"} 1470.0
+vllm:request_prompt_tokens_bucket{engine="0",le="5000.0",model_name="llama-3.3-70b-instruct"} 2650.0
+vllm:request_prompt_tokens_bucket{engine="0",le="10000.0",model_name="llama-3.3-70b-instruct"} 3227.0
+vllm:request_prompt_tokens_bucket{engine="0",le="20000.0",model_name="llama-3.3-70b-instruct"} 5479.0
+vllm:request_prompt_tokens_bucket{engine="0",le="50000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prompt_tokens_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prompt_tokens_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prompt_tokens_sum{engine="0",model_name="llama-3.3-70b-instruct"} 5.1604361e+07
+# HELP vllm:request_prompt_tokens_created Number of prefill tokens processed.
+# TYPE vllm:request_prompt_tokens_created gauge
+vllm:request_prompt_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.798325731551703e+09
+# HELP vllm:request_generation_tokens Number of generation tokens processed.
+# TYPE vllm:request_generation_tokens histogram
+vllm:request_generation_tokens_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:request_generation_tokens_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:request_generation_tokens_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 232.0
+vllm:request_generation_tokens_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 1111.0
+vllm:request_generation_tokens_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 2411.0
+vllm:request_generation_tokens_bucket{engine="0",le="100.0",model_name="llama-3.3-70b-instruct"} 4911.0
+vllm:request_generation_tokens_bucket{engine="0",le="200.0",model_name="llama-3.3-70b-instruct"} 5635.0
+vllm:request_generation_tokens_bucket{engine="0",le="500.0",model_name="llama-3.3-70b-instruct"} 5741.0
+vllm:request_generation_tokens_bucket{engine="0",le="1000.0",model_name="llama-3.3-70b-instruct"} 5775.0
+vllm:request_generation_tokens_bucket{engine="0",le="2000.0",model_name="llama-3.3-70b-instruct"} 5782.0
+vllm:request_generation_tokens_bucket{engine="0",le="5000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_generation_tokens_bucket{engine="0",le="10000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_generation_tokens_bucket{engine="0",le="20000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_generation_tokens_bucket{engine="0",le="50000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_generation_tokens_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_generation_tokens_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_generation_tokens_sum{engine="0",model_name="llama-3.3-70b-instruct"} 416731.0
+# HELP vllm:request_generation_tokens_created Number of generation tokens processed.
+# TYPE vllm:request_generation_tokens_created gauge
+vllm:request_generation_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315518076e+09
+# HELP vllm:iteration_tokens_total Histogram of number of tokens per engine_step.
+# TYPE vllm:iteration_tokens_total histogram
+vllm:iteration_tokens_total_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5490.0
+vllm:iteration_tokens_total_bucket{engine="0",le="8.0",model_name="llama-3.3-70b-instruct"} 26534.0
+vllm:iteration_tokens_total_bucket{engine="0",le="16.0",model_name="llama-3.3-70b-instruct"} 37163.0
+vllm:iteration_tokens_total_bucket{engine="0",le="32.0",model_name="llama-3.3-70b-instruct"} 42395.0
+vllm:iteration_tokens_total_bucket{engine="0",le="64.0",model_name="llama-3.3-70b-instruct"} 43462.0
+vllm:iteration_tokens_total_bucket{engine="0",le="128.0",model_name="llama-3.3-70b-instruct"} 44055.0
+vllm:iteration_tokens_total_bucket{engine="0",le="256.0",model_name="llama-3.3-70b-instruct"} 44812.0
+vllm:iteration_tokens_total_bucket{engine="0",le="512.0",model_name="llama-3.3-70b-instruct"} 45163.0
+vllm:iteration_tokens_total_bucket{engine="0",le="1024.0",model_name="llama-3.3-70b-instruct"} 46141.0
+vllm:iteration_tokens_total_bucket{engine="0",le="2048.0",model_name="llama-3.3-70b-instruct"} 46463.0
+vllm:iteration_tokens_total_bucket{engine="0",le="4096.0",model_name="llama-3.3-70b-instruct"} 46652.0
+vllm:iteration_tokens_total_bucket{engine="0",le="8192.0",model_name="llama-3.3-70b-instruct"} 46959.0
+vllm:iteration_tokens_total_bucket{engine="0",le="16384.0",model_name="llama-3.3-70b-instruct"} 47102.0
+vllm:iteration_tokens_total_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 47106.0
+vllm:iteration_tokens_total_count{engine="0",model_name="llama-3.3-70b-instruct"} 47106.0
+vllm:iteration_tokens_total_sum{engine="0",model_name="llama-3.3-70b-instruct"} 5.921689e+06
+# HELP vllm:iteration_tokens_total_created Histogram of number of tokens per engine_step.
+# TYPE vllm:iteration_tokens_total_created gauge
+vllm:iteration_tokens_total_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315519056e+09
+# HELP vllm:request_max_num_generation_tokens Histogram of maximum number of requested generation tokens.
+# TYPE vllm:request_max_num_generation_tokens histogram
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 232.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 1111.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 2411.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="100.0",model_name="llama-3.3-70b-instruct"} 4911.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="200.0",model_name="llama-3.3-70b-instruct"} 5635.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="500.0",model_name="llama-3.3-70b-instruct"} 5741.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="1000.0",model_name="llama-3.3-70b-instruct"} 5775.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="2000.0",model_name="llama-3.3-70b-instruct"} 5782.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="5000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="10000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="20000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="50000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_max_num_generation_tokens_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_max_num_generation_tokens_sum{engine="0",model_name="llama-3.3-70b-instruct"} 416731.0
+# HELP vllm:request_max_num_generation_tokens_created Histogram of maximum number of requested generation tokens.
+# TYPE vllm:request_max_num_generation_tokens_created gauge
+vllm:request_max_num_generation_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315520027e+09
+# HELP vllm:request_params_n Histogram of the n request parameter.
+# TYPE vllm:request_params_n histogram
+vllm:request_params_n_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_n_sum{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+# HELP vllm:request_params_n_created Histogram of the n request parameter.
+# TYPE vllm:request_params_n_created gauge
+vllm:request_params_n_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315520954e+09
+# HELP vllm:request_params_max_tokens Histogram of the max_tokens request parameter.
+# TYPE vllm:request_params_max_tokens histogram
+vllm:request_params_max_tokens_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="100.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="200.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="500.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="1000.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="2000.0",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="5000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_max_tokens_bucket{engine="0",le="10000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_max_tokens_bucket{engine="0",le="20000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_max_tokens_bucket{engine="0",le="50000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_max_tokens_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_max_tokens_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_params_max_tokens_sum{engine="0",model_name="llama-3.3-70b-instruct"} 2.3699456e+07
+# HELP vllm:request_params_max_tokens_created Histogram of the max_tokens request parameter.
+# TYPE vllm:request_params_max_tokens_created gauge
+vllm:request_params_max_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315521753e+09
+# HELP vllm:time_to_first_token_seconds Histogram of time to first token in seconds.
+# TYPE vllm:time_to_first_token_seconds histogram
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.001",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.005",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.01",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.02",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.04",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.06",model_name="llama-3.3-70b-instruct"} 2.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.08",model_name="llama-3.3-70b-instruct"} 74.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.1",model_name="llama-3.3-70b-instruct"} 264.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.25",model_name="llama-3.3-70b-instruct"} 2526.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 4239.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.75",model_name="llama-3.3-70b-instruct"} 4582.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 4729.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 5252.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 5441.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="7.5",model_name="llama-3.3-70b-instruct"} 5489.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5512.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5583.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5624.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="80.0",model_name="llama-3.3-70b-instruct"} 5661.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="160.0",model_name="llama-3.3-70b-instruct"} 5692.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="640.0",model_name="llama-3.3-70b-instruct"} 5772.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="2560.0",model_name="llama-3.3-70b-instruct"} 5793.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5793.0
+vllm:time_to_first_token_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5793.0
+vllm:time_to_first_token_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 55544.50506043434
+# HELP vllm:time_to_first_token_seconds_created Histogram of time to first token in seconds.
+# TYPE vllm:time_to_first_token_seconds_created gauge
+vllm:time_to_first_token_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315523534e+09
+# HELP vllm:inter_token_latency_seconds Histogram of inter-token latency in seconds.
+# TYPE vllm:inter_token_latency_seconds histogram
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.01",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.025",model_name="llama-3.3-70b-instruct"} 90830.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.05",model_name="llama-3.3-70b-instruct"} 363613.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.075",model_name="llama-3.3-70b-instruct"} 373151.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.1",model_name="llama-3.3-70b-instruct"} 380672.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.15",model_name="llama-3.3-70b-instruct"} 389306.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.2",model_name="llama-3.3-70b-instruct"} 397267.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 401292.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.4",model_name="llama-3.3-70b-instruct"} 402965.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 404209.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.75",model_name="llama-3.3-70b-instruct"} 406107.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 409746.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="7.5",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="80.0",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 411152.0
+vllm:inter_token_latency_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 21796.12642229558
+# HELP vllm:inter_token_latency_seconds_created Histogram of inter-token latency in seconds.
+# TYPE vllm:inter_token_latency_seconds_created gauge
+vllm:inter_token_latency_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315524867e+09
+# HELP vllm:request_time_per_output_token_seconds Histogram of time_per_output_token_seconds per request.
+# TYPE vllm:request_time_per_output_token_seconds histogram
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.01",model_name="llama-3.3-70b-instruct"} 0.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.025",model_name="llama-3.3-70b-instruct"} 379.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.05",model_name="llama-3.3-70b-instruct"} 4122.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.075",model_name="llama-3.3-70b-instruct"} 5099.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.1",model_name="llama-3.3-70b-instruct"} 5425.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.15",model_name="llama-3.3-70b-instruct"} 5663.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.2",model_name="llama-3.3-70b-instruct"} 5724.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 5764.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.4",model_name="llama-3.3-70b-instruct"} 5779.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 5780.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.75",model_name="llama-3.3-70b-instruct"} 5784.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5785.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="7.5",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="80.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_time_per_output_token_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 287.8090119262583
+# HELP vllm:request_time_per_output_token_seconds_created Histogram of time_per_output_token_seconds per request.
+# TYPE vllm:request_time_per_output_token_seconds_created gauge
+vllm:request_time_per_output_token_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.798325731552607e+09
+# HELP vllm:e2e_request_latency_seconds Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds histogram
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 11.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 175.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.8",model_name="llama-3.3-70b-instruct"} 521.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 793.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1.5",model_name="llama-3.3-70b-instruct"} 1378.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 2071.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 2762.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 4398.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5194.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="15.0",model_name="llama-3.3-70b-instruct"} 5398.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5474.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="30.0",model_name="llama-3.3-70b-instruct"} 5547.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5578.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 5602.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="60.0",model_name="llama-3.3-70b-instruct"} 5616.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="120.0",model_name="llama-3.3-70b-instruct"} 5660.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="240.0",model_name="llama-3.3-70b-instruct"} 5709.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="480.0",model_name="llama-3.3-70b-instruct"} 5758.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="960.0",model_name="llama-3.3-70b-instruct"} 5773.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1920.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="7680.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:e2e_request_latency_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:e2e_request_latency_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 77323.51666259766
+# HELP vllm:e2e_request_latency_seconds_created Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds_created gauge
+vllm:e2e_request_latency_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315527296e+09
+# HELP vllm:request_queue_time_seconds Histogram of time spent in WAITING phase for request.
+# TYPE vllm:request_queue_time_seconds histogram
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 5245.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 5270.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.8",model_name="llama-3.3-70b-instruct"} 5298.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5325.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1.5",model_name="llama-3.3-70b-instruct"} 5366.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 5391.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 5408.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 5474.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5532.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="15.0",model_name="llama-3.3-70b-instruct"} 5571.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5585.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="30.0",model_name="llama-3.3-70b-instruct"} 5610.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5621.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 5626.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="60.0",model_name="llama-3.3-70b-instruct"} 5640.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="120.0",model_name="llama-3.3-70b-instruct"} 5671.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="240.0",model_name="llama-3.3-70b-instruct"} 5714.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="480.0",model_name="llama-3.3-70b-instruct"} 5758.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="960.0",model_name="llama-3.3-70b-instruct"} 5774.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1920.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="7680.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_queue_time_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_queue_time_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 52011.11549664056
+# HELP vllm:request_queue_time_seconds_created Histogram of time spent in WAITING phase for request.
+# TYPE vllm:request_queue_time_seconds_created gauge
+vllm:request_queue_time_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315528433e+09
+# HELP vllm:request_inference_time_seconds Histogram of time spent in RUNNING phase for request.
+# TYPE vllm:request_inference_time_seconds histogram
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 34.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 253.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.8",model_name="llama-3.3-70b-instruct"} 648.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 927.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1.5",model_name="llama-3.3-70b-instruct"} 1577.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 2305.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 2977.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 4561.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5429.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="15.0",model_name="llama-3.3-70b-instruct"} 5629.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5671.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="30.0",model_name="llama-3.3-70b-instruct"} 5703.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5731.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 5750.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="60.0",model_name="llama-3.3-70b-instruct"} 5762.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="120.0",model_name="llama-3.3-70b-instruct"} 5782.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="240.0",model_name="llama-3.3-70b-instruct"} 5785.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="480.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="960.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1920.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="7680.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_inference_time_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_inference_time_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 24415.52559951227
+# HELP vllm:request_inference_time_seconds_created Histogram of time spent in RUNNING phase for request.
+# TYPE vllm:request_inference_time_seconds_created gauge
+vllm:request_inference_time_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315529568e+09
+# HELP vllm:request_prefill_time_seconds Histogram of time spent in PREFILL phase for request.
+# TYPE vllm:request_prefill_time_seconds histogram
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 4254.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 4648.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.8",model_name="llama-3.3-70b-instruct"} 4910.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5101.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1.5",model_name="llama-3.3-70b-instruct"} 5288.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 5535.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 5643.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 5776.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5778.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="15.0",model_name="llama-3.3-70b-instruct"} 5779.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5782.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="30.0",model_name="llama-3.3-70b-instruct"} 5784.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5785.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 5785.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="60.0",model_name="llama-3.3-70b-instruct"} 5785.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="120.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="240.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="480.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="960.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1920.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="7680.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_time_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 2629.671955884667
+# HELP vllm:request_prefill_time_seconds_created Histogram of time spent in PREFILL phase for request.
+# TYPE vllm:request_prefill_time_seconds_created gauge
+vllm:request_prefill_time_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315530694e+09
+# HELP vllm:request_decode_time_seconds Histogram of time spent in DECODE phase for request.
+# TYPE vllm:request_decode_time_seconds histogram
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.3",model_name="llama-3.3-70b-instruct"} 169.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.5",model_name="llama-3.3-70b-instruct"} 479.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.8",model_name="llama-3.3-70b-instruct"} 998.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 1267.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1.5",model_name="llama-3.3-70b-instruct"} 1918.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 2675.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="2.5",model_name="llama-3.3-70b-instruct"} 3316.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 4779.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5502.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="15.0",model_name="llama-3.3-70b-instruct"} 5647.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5681.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="30.0",model_name="llama-3.3-70b-instruct"} 5710.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="40.0",model_name="llama-3.3-70b-instruct"} 5737.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 5754.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="60.0",model_name="llama-3.3-70b-instruct"} 5765.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="120.0",model_name="llama-3.3-70b-instruct"} 5782.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="240.0",model_name="llama-3.3-70b-instruct"} 5785.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="480.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="960.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1920.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="7680.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_decode_time_seconds_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_decode_time_seconds_sum{engine="0",model_name="llama-3.3-70b-instruct"} 21785.853643627604
+# HELP vllm:request_decode_time_seconds_created Histogram of time spent in DECODE phase for request.
+# TYPE vllm:request_decode_time_seconds_created gauge
+vllm:request_decode_time_seconds_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315531878e+09
+# HELP vllm:request_num_preemptions Histogram of the number of times a request was preempted.
+# TYPE vllm:request_num_preemptions histogram
+vllm:request_num_preemptions_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="3.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="4.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_num_preemptions_sum{engine="0",model_name="llama-3.3-70b-instruct"} 0.0
+# HELP vllm:request_num_preemptions_created Histogram of the number of times a request was preempted.
+# TYPE vllm:request_num_preemptions_created gauge
+vllm:request_num_preemptions_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315533419e+09
+# HELP vllm:request_prefill_kv_computed_tokens Histogram of new KV tokens computed during prefill (excluding cached tokens).
+# TYPE vllm:request_prefill_kv_computed_tokens histogram
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="1.0",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="2.0",model_name="llama-3.3-70b-instruct"} 1.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="5.0",model_name="llama-3.3-70b-instruct"} 13.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="10.0",model_name="llama-3.3-70b-instruct"} 24.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="20.0",model_name="llama-3.3-70b-instruct"} 73.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="50.0",model_name="llama-3.3-70b-instruct"} 1329.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="100.0",model_name="llama-3.3-70b-instruct"} 2042.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="200.0",model_name="llama-3.3-70b-instruct"} 2891.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="500.0",model_name="llama-3.3-70b-instruct"} 3430.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="1000.0",model_name="llama-3.3-70b-instruct"} 4774.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="2000.0",model_name="llama-3.3-70b-instruct"} 5098.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="5000.0",model_name="llama-3.3-70b-instruct"} 5484.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="10000.0",model_name="llama-3.3-70b-instruct"} 5738.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="20000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="50000.0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="+Inf",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_kv_computed_tokens_count{engine="0",model_name="llama-3.3-70b-instruct"} 5786.0
+vllm:request_prefill_kv_computed_tokens_sum{engine="0",model_name="llama-3.3-70b-instruct"} 5.495449e+06
+# HELP vllm:request_prefill_kv_computed_tokens_created Histogram of new KV tokens computed during prefill (excluding cached tokens).
+# TYPE vllm:request_prefill_kv_computed_tokens_created gauge
+vllm:request_prefill_kv_computed_tokens_created{engine="0",model_name="llama-3.3-70b-instruct"} 1.7983257315534236e+09
+# HELP vllm:cache_config_info Information of the LLMEngine CacheConfig
+# TYPE vllm:cache_config_info gauge
+vllm:cache_config_info{_block_size_resolved="True",block_size="16",cache_dtype="auto",enable_mamba_fine_grained_prefix_cache="False",enable_prefix_caching="True",engine="0",gpu_memory_utilization="0.88",is_attention_free="False",kv_cache_dtype_skip_layers="[]",kv_cache_layout="None",kv_cache_max_concurrency="6.86767578125",kv_cache_memory_bytes="None",kv_cache_size_tokens="450080",kv_offloading_backend="native",kv_offloading_size="200.0",kv_sharing_fast_prefill="False",mamba_block_size="None",mamba_cache_dtype="auto",mamba_cache_mode="none",mamba_page_size_padded="None",mamba_ssm_cache_dtype="auto",num_cpu_blocks="None",num_gpu_blocks="28130",num_gpu_blocks_override="None",prefix_cache_retention_interval="0",prefix_caching_hash_algo="sha256",prefix_match_unit="None",replayssm_buffer_len="16",skip_page_size_padded="None",sliding_window="None",use_kda_recoverssm="False",use_replayssm="False",user_specified_block_size="False",user_specified_mamba_block_size="False"} 1.0
+# HELP http_requests_total Total number of requests by method, status and handler.
+# TYPE http_requests_total counter
+http_requests_total{handler="/v1/chat/completions",method="POST",status="2xx"} 5799.0
+# HELP http_requests_created Total number of requests by method, status and handler.
+# TYPE http_requests_created gauge
+http_requests_created{handler="/v1/chat/completions",method="POST",status="2xx"} 1.7983257395624955e+09
+# HELP http_request_size_bytes Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes summary
+http_request_size_bytes_count{handler="/v1/chat/completions"} 5799.0
+http_request_size_bytes_sum{handler="/v1/chat/completions"} 2.35262713e+08
+# HELP http_request_size_bytes_created Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes_created gauge
+http_request_size_bytes_created{handler="/v1/chat/completions"} 1.798325739562605e+09
+# HELP http_response_size_bytes Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes summary
+http_response_size_bytes_count{handler="/v1/chat/completions"} 5799.0
+http_response_size_bytes_sum{handler="/v1/chat/completions"} 6.367336e+06
+# HELP http_response_size_bytes_created Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes_created gauge
+http_response_size_bytes_created{handler="/v1/chat/completions"} 1.7983257395627038e+09
+# HELP http_request_duration_highr_seconds Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds histogram
+http_request_duration_highr_seconds_bucket{le="0.01"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.025"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.05"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.075"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.1"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.25"} 1.0
+http_request_duration_highr_seconds_bucket{le="0.5"} 174.0
+http_request_duration_highr_seconds_bucket{le="0.75"} 462.0
+http_request_duration_highr_seconds_bucket{le="1.0"} 783.0
+http_request_duration_highr_seconds_bucket{le="1.5"} 1377.0
+http_request_duration_highr_seconds_bucket{le="2.0"} 2068.0
+http_request_duration_highr_seconds_bucket{le="2.5"} 2757.0
+http_request_duration_highr_seconds_bucket{le="3.0"} 3305.0
+http_request_duration_highr_seconds_bucket{le="3.5"} 3639.0
+http_request_duration_highr_seconds_bucket{le="4.0"} 3954.0
+http_request_duration_highr_seconds_bucket{le="4.5"} 4200.0
+http_request_duration_highr_seconds_bucket{le="5.0"} 4401.0
+http_request_duration_highr_seconds_bucket{le="7.5"} 4938.0
+http_request_duration_highr_seconds_bucket{le="10.0"} 5203.0
+http_request_duration_highr_seconds_bucket{le="30.0"} 5556.0
+http_request_duration_highr_seconds_bucket{le="60.0"} 5625.0
+http_request_duration_highr_seconds_bucket{le="+Inf"} 5799.0
+http_request_duration_highr_seconds_count 5799.0
+http_request_duration_highr_seconds_sum 77871.67236385192
+# HELP http_request_duration_highr_seconds_created Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds_created gauge
+http_request_duration_highr_seconds_created 1.798325731688864e+09
+# HELP http_request_duration_seconds Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="0.1",method="POST"} 0.0
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="0.5",method="POST"} 174.0
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="1.0",method="POST"} 783.0
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="+Inf",method="POST"} 5799.0
+http_request_duration_seconds_count{handler="/v1/chat/completions",method="POST"} 5799.0
+http_request_duration_seconds_sum{handler="/v1/chat/completions",method="POST"} 77871.67236385192
+# HELP http_request_duration_seconds_created Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{handler="/v1/chat/completions",method="POST"} 1.7983257395628185e+09

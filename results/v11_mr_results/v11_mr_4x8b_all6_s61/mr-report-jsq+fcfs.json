@@ -1,0 +1,128 @@
+{
+ "arm": "jsq+fcfs",
+ "replicas": [
+  {
+   "replica": 0,
+   "prompt_tokens": 28847984.0,
+   "prefix_hits": 12102720.0,
+   "local_compute": 9997184.0,
+   "gpu_hit": 12102720.0,
+   "cpu_hit": 6748080.0,
+   "computed": 9997184.0,
+   "generation_tokens": 272414.0,
+   "preemptions": 19.0,
+   "queries": 28847984.0
+  },
+  {
+   "replica": 1,
+   "prompt_tokens": 28233861.0,
+   "prefix_hits": 11880752.0,
+   "local_compute": 9646933.0,
+   "gpu_hit": 11880752.0,
+   "cpu_hit": 6706176.0,
+   "computed": 9646933.0,
+   "generation_tokens": 270975.0,
+   "preemptions": 17.0,
+   "queries": 28233861.0
+  },
+  {
+   "replica": 2,
+   "prompt_tokens": 29000146.0,
+   "prefix_hits": 12069056.0,
+   "local_compute": 9870642.0,
+   "gpu_hit": 12069056.0,
+   "cpu_hit": 7060448.0,
+   "computed": 9870642.0,
+   "generation_tokens": 276467.0,
+   "preemptions": 23.0,
+   "queries": 29000146.0
+  },
+  {
+   "replica": 3,
+   "prompt_tokens": 28054000.0,
+   "prefix_hits": 10990096.0,
+   "local_compute": 9594784.0,
+   "gpu_hit": 10990096.0,
+   "cpu_hit": 7469120.0,
+   "computed": 9594784.0,
+   "generation_tokens": 270929.0,
+   "preemptions": 20.0,
+   "queries": 28054000.0
+  }
+ ],
+ "cluster": {
+  "prompt_tokens": 114135991.0,
+  "prefix_hits": 47042624.0,
+  "local_compute": 39109543.0,
+  "gpu_hit": 47042624.0,
+  "cpu_hit": 27983824.0,
+  "computed": 39109543.0,
+  "generation_tokens": 1090785.0,
+  "preemptions": 79.0,
+  "queries": 114135991.0,
+  "hit_ratio": 0.6573,
+  "prefix_query_hit_ratio": 0.4122
+ },
+ "load_balance": {
+  "computed_share": [
+   0.2556,
+   0.2467,
+   0.2524,
+   0.2453
+  ],
+  "computed_max_over_mean": 1.0225,
+  "generation_max_over_mean": 1.0138
+ },
+ "client_tokens": {
+  "calls": 11343,
+  "prompt_tokens": 114081208,
+  "cached_tokens": 75024624,
+  "computed_tokens": 39056584,
+  "hit_ratio": 0.6576
+ },
+ "jct": {
+  "n": 144,
+  "mean": 816.48,
+  "p50": 914.68,
+  "p95": 1580.12,
+  "p99": 1809.99
+ },
+ "router": {
+  "calls": 11374,
+  "completed": 11343,
+  "errors": 0,
+  "cancelled": 31,
+  "cold": 6,
+  "stay": 3725,
+  "migrations": 6266,
+  "spills": 701,
+  "colocated_branches": 434,
+  "pingpong": 1173,
+  "new_tokens_dropped": 0,
+  "per_replica": [
+   2975,
+   2787,
+   2894,
+   2718
+  ],
+  "hit_mae_tokens": 2043.76,
+  "hit_mae_ratio": 0.1974,
+  "overhead_ms_p50": 2.188,
+  "overhead_ms_p99": 26.175,
+  "tokens_per_char": 0.24,
+  "decision_kinds": {
+   "cold": 6,
+   "colocate": 434,
+   "spill": 701,
+   "stay": 3735,
+   "migrate": 6287,
+   "new": 211
+  },
+  "hit_mae_tokens_from_log": 2043.75,
+  "migration_rate": 0.5509,
+  "pingpong_per_migration": 0.1872,
+  "policy": {
+   "policy": "jsq"
+  }
+ }
+}

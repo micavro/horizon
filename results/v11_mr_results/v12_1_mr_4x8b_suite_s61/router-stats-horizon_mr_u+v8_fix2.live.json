@@ -1,0 +1,71 @@
+{
+ "calls": 119,
+ "completed": 114,
+ "errors": 0,
+ "cancelled": 5,
+ "cold": 3,
+ "stay": 102,
+ "migrations": 0,
+ "spills": 0,
+ "colocated_branches": 3,
+ "pingpong": 0,
+ "new_tokens_dropped": 2,
+ "per_replica": [
+  46,
+  24,
+  31,
+  18
+ ],
+ "R": 4,
+ "discipline": "srpt",
+ "hit_mae_tokens": 41.8,
+ "hit_mae_ratio": 0.0504,
+ "hit_n": 114,
+ "tokens_per_char": 0.2944,
+ "overhead_ms_p50": 1.303,
+ "overhead_ms_p99": 2.644,
+ "inflight": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "capacity_tokens": [
+  152192.0,
+  152192.0,
+  152192.0,
+  152192.0
+ ],
+ "tips": 12,
+ "policy": {
+  "policy": "horizon_mr_u",
+  "constants": "none (calibration + online learners)",
+  "model": "v12 unified E1+E3 (engine_hook/v8_core.py)"
+ },
+ "backends": [
+  "http://127.0.0.1:8000",
+  "http://127.0.0.1:8001",
+  "http://127.0.0.1:8002",
+  "http://127.0.0.1:8003"
+ ],
+ "metrics_polls_ok": [
+  22,
+  22,
+  22,
+  22
+ ],
+ "metrics_polls_failed": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "calib": {
+  "a": 6.472230284799849e-05,
+  "b": 2.6438866706567143e-09,
+  "beta0": 0.01248,
+  "beta1": 0.000234,
+  "beta2": 1.05e-07,
+  "s_restore": 6.5536e-06
+ }
+}

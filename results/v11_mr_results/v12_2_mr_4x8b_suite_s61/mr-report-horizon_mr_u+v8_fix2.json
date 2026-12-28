@@ -1,0 +1,130 @@
+{
+ "arm": "horizon_mr_u+v8_fix2",
+ "replicas": [
+  {
+   "replica": 0,
+   "prompt_tokens": 25120408.0,
+   "prefix_hits": 20262848.0,
+   "local_compute": 2690104.0,
+   "gpu_hit": 20262848.0,
+   "cpu_hit": 2167456.0,
+   "computed": 2690104.0,
+   "generation_tokens": 205673.0,
+   "preemptions": 1.0,
+   "queries": 25120408.0
+  },
+  {
+   "replica": 1,
+   "prompt_tokens": 25268690.0,
+   "prefix_hits": 20353696.0,
+   "local_compute": 2485282.0,
+   "gpu_hit": 20353696.0,
+   "cpu_hit": 2429712.0,
+   "computed": 2485282.0,
+   "generation_tokens": 229570.0,
+   "preemptions": 6.0,
+   "queries": 25268690.0
+  },
+  {
+   "replica": 2,
+   "prompt_tokens": 23644906.0,
+   "prefix_hits": 17507664.0,
+   "local_compute": 2688714.0,
+   "gpu_hit": 17507664.0,
+   "cpu_hit": 3448528.0,
+   "computed": 2688714.0,
+   "generation_tokens": 195625.0,
+   "preemptions": 2.0,
+   "queries": 23644906.0
+  },
+  {
+   "replica": 3,
+   "prompt_tokens": 30920880.0,
+   "prefix_hits": 25930464.0,
+   "local_compute": 2838384.0,
+   "gpu_hit": 25930464.0,
+   "cpu_hit": 2152032.0,
+   "computed": 2838384.0,
+   "generation_tokens": 193377.0,
+   "preemptions": 4.0,
+   "queries": 30920880.0
+  }
+ ],
+ "cluster": {
+  "prompt_tokens": 104954884.0,
+  "prefix_hits": 84054672.0,
+  "local_compute": 10702484.0,
+  "gpu_hit": 84054672.0,
+  "cpu_hit": 10197728.0,
+  "computed": 10702484.0,
+  "generation_tokens": 824245.0,
+  "preemptions": 13.0,
+  "queries": 104954884.0,
+  "hit_ratio": 0.898,
+  "prefix_query_hit_ratio": 0.8009
+ },
+ "load_balance": {
+  "computed_share": [
+   0.2514,
+   0.2322,
+   0.2512,
+   0.2652
+  ],
+  "computed_max_over_mean": 1.0608,
+  "generation_max_over_mean": 1.1141
+ },
+ "client_tokens": {
+  "calls": 10458,
+  "prompt_tokens": 104954884,
+  "cached_tokens": 94252400,
+  "computed_tokens": 10702484,
+  "hit_ratio": 0.898
+ },
+ "jct": {
+  "n": 200,
+  "mean": 210.88,
+  "p50": 25.97,
+  "p95": 784.11,
+  "p99": 963.91
+ },
+ "router": {
+  "calls": 10458,
+  "completed": 10458,
+  "errors": 0,
+  "cancelled": 0,
+  "cold": 4,
+  "stay": 7798,
+  "migrations": 1890,
+  "spills": 199,
+  "colocated_branches": 371,
+  "pingpong": 535,
+  "new_tokens_dropped": 1764,
+  "per_replica": [
+   2473,
+   3311,
+   2202,
+   2472
+  ],
+  "hit_mae_tokens": 468.78,
+  "hit_mae_ratio": 0.0896,
+  "overhead_ms_p50": 7.67,
+  "overhead_ms_p99": 29.804,
+  "tokens_per_char": 0.2454,
+  "decision_kinds": {
+   "cold": 4,
+   "stay": 7798,
+   "new": 196,
+   "migrate": 1890,
+   "colocate": 371,
+   "spill": 199
+  },
+  "hit_mae_tokens_from_log": 468.77,
+  "migration_rate": 0.1807,
+  "pingpong_per_migration": 0.2831,
+  "policy": {
+   "policy": "horizon_mr_u",
+   "constants": "none (calibration + online learners)",
+   "model": "v12 unified E1+E3 (engine_hook/v8_core.py)"
+  }
+ }
+}

@@ -1,0 +1,787 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 11806.0
+python_gc_objects_collected_total{generation="1"} 3158.0
+python_gc_objects_collected_total{generation="2"} 639.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 3840.0
+python_gc_collections_total{generation="1"} 349.0
+python_gc_collections_total{generation="2"} 21.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="10",patchlevel="12",version="3.10.12"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 2.667587584e+10
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 1.586061312e+09
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79821077201e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 491.26
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 54.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 65535.0
+# HELP vllm:kv_offload_total_bytes_total Number of bytes offloaded by KV connector
+# TYPE vllm:kv_offload_total_bytes_total counter
+vllm:kv_offload_total_bytes_total{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 2.441924837376e+12
+vllm:kv_offload_total_bytes_total{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 4.63024422912e+11
+# HELP vllm:kv_offload_total_bytes_created Number of bytes offloaded by KV connector
+# TYPE vllm:kv_offload_total_bytes_created gauge
+vllm:kv_offload_total_bytes_created{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 1.7982109055424182e+09
+vllm:kv_offload_total_bytes_created{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 1.7982109055425053e+09
+# HELP vllm:kv_offload_total_time_total Total time measured by all KV offloading operations
+# TYPE vllm:kv_offload_total_time_total counter
+vllm:kv_offload_total_time_total{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 139.73999272752917
+vllm:kv_offload_total_time_total{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 29.96480523195493
+# HELP vllm:kv_offload_total_time_created Total time measured by all KV offloading operations
+# TYPE vllm:kv_offload_total_time_created gauge
+vllm:kv_offload_total_time_created{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 1.7982109055424337e+09
+vllm:kv_offload_total_time_created{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 1.798210905542518e+09
+# HELP vllm:kv_offload_size Histogram of KV offload transfer size, in bytes.
+# TYPE vllm:kv_offload_size histogram
+vllm:kv_offload_size_bucket{engine="0",le="1e+06",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 128.0
+vllm:kv_offload_size_bucket{engine="0",le="5e+06",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 298.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+07",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 464.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+07",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 746.0
+vllm:kv_offload_size_bucket{engine="0",le="4e+07",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 1044.0
+vllm:kv_offload_size_bucket{engine="0",le="6e+07",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 1494.0
+vllm:kv_offload_size_bucket{engine="0",le="8e+07",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 1762.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+08",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 2048.0
+vllm:kv_offload_size_bucket{engine="0",le="1.5e+08",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 2678.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+08",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 3140.0
+vllm:kv_offload_size_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 7084.0
+vllm:kv_offload_size_count{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 7084.0
+vllm:kv_offload_size_sum{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 2.441924837376e+12
+vllm:kv_offload_size_bucket{engine="0",le="1e+06",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 152.0
+vllm:kv_offload_size_bucket{engine="0",le="5e+06",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 5050.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+07",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 7586.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+07",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 8982.0
+vllm:kv_offload_size_bucket{engine="0",le="4e+07",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 10442.0
+vllm:kv_offload_size_bucket{engine="0",le="6e+07",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 12582.0
+vllm:kv_offload_size_bucket{engine="0",le="8e+07",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 12906.0
+vllm:kv_offload_size_bucket{engine="0",le="1e+08",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 12978.0
+vllm:kv_offload_size_bucket{engine="0",le="1.5e+08",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 13394.0
+vllm:kv_offload_size_bucket{engine="0",le="2e+08",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 13612.0
+vllm:kv_offload_size_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 14060.0
+vllm:kv_offload_size_count{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 14060.0
+vllm:kv_offload_size_sum{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 4.63024422912e+11
+# HELP vllm:kv_offload_size_created Histogram of KV offload transfer size, in bytes.
+# TYPE vllm:kv_offload_size_created gauge
+vllm:kv_offload_size_created{engine="0",model_name="qwen3-30b-a3b",transfer_type="CPU_to_GPU"} 1.798210905542331e+09
+vllm:kv_offload_size_created{engine="0",model_name="qwen3-30b-a3b",transfer_type="GPU_to_CPU"} 1.7982109055424526e+09
+# HELP vllm:kv_offload_cpu_cache_usage_perc Fraction of CPU KV-cache space currently pinned by active transfers (0.0 = idle, 1.0 = saturated). Sustained high values indicate transfers (stores or promotions) may be dropped due to insufficient capacity.
+# TYPE vllm:kv_offload_cpu_cache_usage_perc gauge
+vllm:kv_offload_cpu_cache_usage_perc{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:kv_offload_cpu_cache_write_usage_perc Fraction of CPU KV-cache space currently pinned by in-flight stores that have not yet completed (0.0 = idle, 1.0 = saturated).
+# TYPE vllm:kv_offload_cpu_cache_write_usage_perc gauge
+vllm:kv_offload_cpu_cache_write_usage_perc{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:kv_offload_cpu_cache_read_usage_perc Fraction of CPU KV-cache space currently pinned by in-flight loads that have not yet completed (0.0 = idle, 1.0 = saturated).
+# TYPE vllm:kv_offload_cpu_cache_read_usage_perc gauge
+vllm:kv_offload_cpu_cache_read_usage_perc{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:kv_offload_cpu_allocation_size Histogram of the number of CPU chunks requested by each KV offload prepare_store call.
+# TYPE vllm:kv_offload_cpu_allocation_size histogram
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 76.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="4.0",model_name="qwen3-30b-a3b"} 1138.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="16.0",model_name="qwen3-30b-a3b"} 4068.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="64.0",model_name="qwen3-30b-a3b"} 5976.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="256.0",model_name="qwen3-30b-a3b"} 6806.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="1024.0",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="4096.0",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="16384.0",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="65536.0",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="262144.0",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_count{engine="0",model_name="qwen3-30b-a3b"} 7030.0
+vllm:kv_offload_cpu_allocation_size_sum{engine="0",model_name="qwen3-30b-a3b"} 294383.0
+# HELP vllm:kv_offload_cpu_allocation_size_created Histogram of the number of CPU chunks requested by each KV offload prepare_store call.
+# TYPE vllm:kv_offload_cpu_allocation_size_created gauge
+vllm:kv_offload_cpu_allocation_size_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109093120844e+09
+# HELP vllm:kv_offload_load_bytes_total Total bytes loaded from offload storage to GPU.
+# TYPE vllm:kv_offload_load_bytes_total counter
+vllm:kv_offload_load_bytes_total{engine="0",model_name="qwen3-30b-a3b"} 2.441924837376e+12
+# HELP vllm:kv_offload_load_bytes_created Total bytes loaded from offload storage to GPU.
+# TYPE vllm:kv_offload_load_bytes_created gauge
+vllm:kv_offload_load_bytes_created{engine="0",model_name="qwen3-30b-a3b"} 1.798211009029685e+09
+# HELP vllm:kv_offload_load_time_total Total load time from offload storage to GPU, in seconds.
+# TYPE vllm:kv_offload_load_time_total counter
+vllm:kv_offload_load_time_total{engine="0",model_name="qwen3-30b-a3b"} 139.73999272752917
+# HELP vllm:kv_offload_load_time_created Total load time from offload storage to GPU, in seconds.
+# TYPE vllm:kv_offload_load_time_created gauge
+vllm:kv_offload_load_time_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982110090297604e+09
+# HELP vllm:kv_offload_load_size Histogram of KV offload load operation size, in bytes.
+# TYPE vllm:kv_offload_load_size histogram
+vllm:kv_offload_load_size_bucket{engine="0",le="1e+06",model_name="qwen3-30b-a3b"} 128.0
+vllm:kv_offload_load_size_bucket{engine="0",le="5e+06",model_name="qwen3-30b-a3b"} 298.0
+vllm:kv_offload_load_size_bucket{engine="0",le="1e+07",model_name="qwen3-30b-a3b"} 464.0
+vllm:kv_offload_load_size_bucket{engine="0",le="2e+07",model_name="qwen3-30b-a3b"} 746.0
+vllm:kv_offload_load_size_bucket{engine="0",le="4e+07",model_name="qwen3-30b-a3b"} 1044.0
+vllm:kv_offload_load_size_bucket{engine="0",le="6e+07",model_name="qwen3-30b-a3b"} 1494.0
+vllm:kv_offload_load_size_bucket{engine="0",le="8e+07",model_name="qwen3-30b-a3b"} 1762.0
+vllm:kv_offload_load_size_bucket{engine="0",le="1e+08",model_name="qwen3-30b-a3b"} 2048.0
+vllm:kv_offload_load_size_bucket{engine="0",le="1.5e+08",model_name="qwen3-30b-a3b"} 2678.0
+vllm:kv_offload_load_size_bucket{engine="0",le="2e+08",model_name="qwen3-30b-a3b"} 3140.0
+vllm:kv_offload_load_size_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 7084.0
+vllm:kv_offload_load_size_count{engine="0",model_name="qwen3-30b-a3b"} 7084.0
+vllm:kv_offload_load_size_sum{engine="0",model_name="qwen3-30b-a3b"} 2.441924837376e+12
+# HELP vllm:kv_offload_load_size_created Histogram of KV offload load operation size, in bytes.
+# TYPE vllm:kv_offload_load_size_created gauge
+vllm:kv_offload_load_size_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982110090298748e+09
+# HELP vllm:kv_offload_store_bytes_total Total bytes stored from GPU to offload storage.
+# TYPE vllm:kv_offload_store_bytes_total counter
+vllm:kv_offload_store_bytes_total{engine="0",model_name="qwen3-30b-a3b"} 4.63024422912e+11
+# HELP vllm:kv_offload_store_bytes_created Total bytes stored from GPU to offload storage.
+# TYPE vllm:kv_offload_store_bytes_created gauge
+vllm:kv_offload_store_bytes_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109093621743e+09
+# HELP vllm:kv_offload_store_time_total Total store time from GPU to offload storage, in seconds.
+# TYPE vllm:kv_offload_store_time_total counter
+vllm:kv_offload_store_time_total{engine="0",model_name="qwen3-30b-a3b"} 29.96480523195493
+# HELP vllm:kv_offload_store_time_created Total store time from GPU to offload storage, in seconds.
+# TYPE vllm:kv_offload_store_time_created gauge
+vllm:kv_offload_store_time_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109093622482e+09
+# HELP vllm:kv_offload_store_size Histogram of KV offload store operation size, in bytes.
+# TYPE vllm:kv_offload_store_size histogram
+vllm:kv_offload_store_size_bucket{engine="0",le="1e+06",model_name="qwen3-30b-a3b"} 152.0
+vllm:kv_offload_store_size_bucket{engine="0",le="5e+06",model_name="qwen3-30b-a3b"} 5050.0
+vllm:kv_offload_store_size_bucket{engine="0",le="1e+07",model_name="qwen3-30b-a3b"} 7586.0
+vllm:kv_offload_store_size_bucket{engine="0",le="2e+07",model_name="qwen3-30b-a3b"} 8982.0
+vllm:kv_offload_store_size_bucket{engine="0",le="4e+07",model_name="qwen3-30b-a3b"} 10442.0
+vllm:kv_offload_store_size_bucket{engine="0",le="6e+07",model_name="qwen3-30b-a3b"} 12582.0
+vllm:kv_offload_store_size_bucket{engine="0",le="8e+07",model_name="qwen3-30b-a3b"} 12906.0
+vllm:kv_offload_store_size_bucket{engine="0",le="1e+08",model_name="qwen3-30b-a3b"} 12978.0
+vllm:kv_offload_store_size_bucket{engine="0",le="1.5e+08",model_name="qwen3-30b-a3b"} 13394.0
+vllm:kv_offload_store_size_bucket{engine="0",le="2e+08",model_name="qwen3-30b-a3b"} 13612.0
+vllm:kv_offload_store_size_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 14060.0
+vllm:kv_offload_store_size_count{engine="0",model_name="qwen3-30b-a3b"} 14060.0
+vllm:kv_offload_store_size_sum{engine="0",model_name="qwen3-30b-a3b"} 4.63024422912e+11
+# HELP vllm:kv_offload_store_size_created Histogram of KV offload store operation size, in bytes.
+# TYPE vllm:kv_offload_store_size_created gauge
+vllm:kv_offload_store_size_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109093623512e+09
+# HELP vllm:kv_offload_lookup_sync_delay_seconds Histogram of the time spent in a single offload lookup call, in seconds.
+# TYPE vllm:kv_offload_lookup_sync_delay_seconds histogram
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="1e-05",model_name="qwen3-30b-a3b"} 1027.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="5e-05",model_name="qwen3-30b-a3b"} 4376.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.0001",model_name="qwen3-30b-a3b"} 5137.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.0005",model_name="qwen3-30b-a3b"} 9703.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.001",model_name="qwen3-30b-a3b"} 15716.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.005",model_name="qwen3-30b-a3b"} 19270.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.01",model_name="qwen3-30b-a3b"} 19298.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.05",model_name="qwen3-30b-a3b"} 19300.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.1",model_name="qwen3-30b-a3b"} 19300.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 19300.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 19300.0
+vllm:kv_offload_lookup_sync_delay_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 19300.0
+vllm:kv_offload_lookup_sync_delay_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 19300.0
+vllm:kv_offload_lookup_sync_delay_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 10.58548792032525
+# HELP vllm:kv_offload_lookup_sync_delay_seconds_created Histogram of the time spent in a single offload lookup call, in seconds.
+# TYPE vllm:kv_offload_lookup_sync_delay_seconds_created gauge
+vllm:kv_offload_lookup_sync_delay_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109093118818e+09
+# HELP vllm:kv_offload_lookup_async_delay_seconds Histogram of time between a request's offload lookup first deferring and the following lookup resolving, or request finish, in seconds.
+# TYPE vllm:kv_offload_lookup_async_delay_seconds histogram
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.0001",model_name="qwen3-30b-a3b"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.0005",model_name="qwen3-30b-a3b"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.001",model_name="qwen3-30b-a3b"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.005",model_name="qwen3-30b-a3b"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.01",model_name="qwen3-30b-a3b"} 0.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.05",model_name="qwen3-30b-a3b"} 1.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.1",model_name="qwen3-30b-a3b"} 2.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 98.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 170.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 355.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 420.0
+vllm:kv_offload_lookup_async_delay_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 584.0
+vllm:kv_offload_lookup_async_delay_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 584.0
+vllm:kv_offload_lookup_async_delay_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 7627.550814801129
+# HELP vllm:kv_offload_lookup_async_delay_seconds_created Histogram of time between a request's offload lookup first deferring and the following lookup resolving, or request finish, in seconds.
+# TYPE vllm:kv_offload_lookup_async_delay_seconds_created gauge
+vllm:kv_offload_lookup_async_delay_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.79821104135788e+09
+# HELP vllm:kv_offload_allocation_failure_total Number of KV offload store allocation attempts that failed.
+# TYPE vllm:kv_offload_allocation_failure_total counter
+# HELP vllm:estimated_flops_per_gpu_total Estimated number of floating point operations per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_flops_per_gpu_total counter
+vllm:estimated_flops_per_gpu_total{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:estimated_flops_per_gpu_created Estimated number of floating point operations per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_flops_per_gpu_created gauge
+vllm:estimated_flops_per_gpu_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055428197e+09
+# HELP vllm:estimated_read_bytes_per_gpu_total Estimated number of bytes read from memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_read_bytes_per_gpu_total counter
+vllm:estimated_read_bytes_per_gpu_total{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:estimated_read_bytes_per_gpu_created Estimated number of bytes read from memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_read_bytes_per_gpu_created gauge
+vllm:estimated_read_bytes_per_gpu_created{engine="0",model_name="qwen3-30b-a3b"} 1.798210905542853e+09
+# HELP vllm:estimated_write_bytes_per_gpu_total Estimated number of bytes written to memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_write_bytes_per_gpu_total counter
+vllm:estimated_write_bytes_per_gpu_total{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:estimated_write_bytes_per_gpu_created Estimated number of bytes written to memory per GPU (for Model Flops Utilization calculations).
+# TYPE vllm:estimated_write_bytes_per_gpu_created gauge
+vllm:estimated_write_bytes_per_gpu_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055428798e+09
+# HELP vllm:num_requests_running Number of requests in model execution batches.
+# TYPE vllm:num_requests_running gauge
+vllm:num_requests_running{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:num_requests_waiting Number of requests waiting to be processed.
+# TYPE vllm:num_requests_waiting gauge
+vllm:num_requests_waiting{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:num_requests_waiting_by_reason Number of waiting requests by reason. Reason labels: 'capacity' = waiting for scheduling capacity; 'deferred' = deferred by transient constraints (LoRA budget, KV transfer, blocked status). Sum of all reasons equals vllm:num_requests_waiting.
+# TYPE vllm:num_requests_waiting_by_reason gauge
+vllm:num_requests_waiting_by_reason{engine="0",model_name="qwen3-30b-a3b",reason="capacity"} 0.0
+vllm:num_requests_waiting_by_reason{engine="0",model_name="qwen3-30b-a3b",reason="deferred"} 0.0
+# HELP vllm:engine_sleep_state Engine sleep state; awake = 0 means engine is sleeping; awake = 1 means engine is awake; weights_offloaded = 1 means sleep level 1; discard_all = 1 means sleep level 2.
+# TYPE vllm:engine_sleep_state gauge
+vllm:engine_sleep_state{engine="0",model_name="qwen3-30b-a3b",sleep_state="awake"} 1.0
+vllm:engine_sleep_state{engine="0",model_name="qwen3-30b-a3b",sleep_state="weights_offloaded"} 0.0
+vllm:engine_sleep_state{engine="0",model_name="qwen3-30b-a3b",sleep_state="discard_all"} 0.0
+# HELP vllm:kv_cache_usage_perc KV-cache usage. 1 means 100 percent usage.
+# TYPE vllm:kv_cache_usage_perc gauge
+vllm:kv_cache_usage_perc{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:prefix_cache_queries_total Prefix cache queries, in terms of number of queried tokens.
+# TYPE vllm:prefix_cache_queries_total counter
+vllm:prefix_cache_queries_total{engine="0",model_name="qwen3-30b-a3b"} 7.2881509e+07
+# HELP vllm:prefix_cache_queries_created Prefix cache queries, in terms of number of queried tokens.
+# TYPE vllm:prefix_cache_queries_created gauge
+vllm:prefix_cache_queries_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055431712e+09
+# HELP vllm:prefix_cache_hits_total Prefix cache hits, in terms of number of cached tokens.
+# TYPE vllm:prefix_cache_hits_total counter
+vllm:prefix_cache_hits_total{engine="0",model_name="qwen3-30b-a3b"} 4.3296464e+07
+# HELP vllm:prefix_cache_hits_created Prefix cache hits, in terms of number of cached tokens.
+# TYPE vllm:prefix_cache_hits_created gauge
+vllm:prefix_cache_hits_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055431993e+09
+# HELP vllm:external_prefix_cache_queries_total External prefix cache queries from KV connector cross-instance cache sharing, in terms of number of queried tokens.
+# TYPE vllm:external_prefix_cache_queries_total counter
+vllm:external_prefix_cache_queries_total{engine="0",model_name="qwen3-30b-a3b"} 2.9585045e+07
+# HELP vllm:external_prefix_cache_queries_created External prefix cache queries from KV connector cross-instance cache sharing, in terms of number of queried tokens.
+# TYPE vllm:external_prefix_cache_queries_created gauge
+vllm:external_prefix_cache_queries_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055432253e+09
+# HELP vllm:external_prefix_cache_hits_total External prefix cache hits from KV connector cross-instance cache sharing, in terms of number of cached tokens.
+# TYPE vllm:external_prefix_cache_hits_total counter
+vllm:external_prefix_cache_hits_total{engine="0",model_name="qwen3-30b-a3b"} 2.4823872e+07
+# HELP vllm:external_prefix_cache_hits_created External prefix cache hits from KV connector cross-instance cache sharing, in terms of number of cached tokens.
+# TYPE vllm:external_prefix_cache_hits_created gauge
+vllm:external_prefix_cache_hits_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055432515e+09
+# HELP vllm:mm_cache_queries_total Multi-modal cache queries, in terms of number of queried items.
+# TYPE vllm:mm_cache_queries_total counter
+vllm:mm_cache_queries_total{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:mm_cache_queries_created Multi-modal cache queries, in terms of number of queried items.
+# TYPE vllm:mm_cache_queries_created gauge
+vllm:mm_cache_queries_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055432837e+09
+# HELP vllm:mm_cache_hits_total Multi-modal cache hits, in terms of number of cached items.
+# TYPE vllm:mm_cache_hits_total counter
+vllm:mm_cache_hits_total{engine="0",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:mm_cache_hits_created Multi-modal cache hits, in terms of number of cached items.
+# TYPE vllm:mm_cache_hits_created gauge
+vllm:mm_cache_hits_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055433152e+09
+# HELP vllm:num_preemptions_total Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_total counter
+vllm:num_preemptions_total{engine="0",model_name="qwen3-30b-a3b"} 1.0
+# HELP vllm:num_preemptions_created Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_created gauge
+vllm:num_preemptions_created{engine="0",model_name="qwen3-30b-a3b"} 1.79821090554334e+09
+# HELP vllm:prompt_tokens_total Number of prefill tokens processed.
+# TYPE vllm:prompt_tokens_total counter
+vllm:prompt_tokens_total{engine="0",model_name="qwen3-30b-a3b"} 7.2881509e+07
+# HELP vllm:prompt_tokens_created Number of prefill tokens processed.
+# TYPE vllm:prompt_tokens_created gauge
+vllm:prompt_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055433648e+09
+# HELP vllm:prompt_tokens_by_source_total Number of prompt tokens by source.
+# TYPE vllm:prompt_tokens_by_source_total counter
+vllm:prompt_tokens_by_source_total{engine="0",model_name="qwen3-30b-a3b",source="local_compute"} 4.761173e+06
+vllm:prompt_tokens_by_source_total{engine="0",model_name="qwen3-30b-a3b",source="local_cache_hit"} 4.3296464e+07
+vllm:prompt_tokens_by_source_total{engine="0",model_name="qwen3-30b-a3b",source="external_kv_transfer"} 2.4823872e+07
+# HELP vllm:prompt_tokens_by_source_created Number of prompt tokens by source.
+# TYPE vllm:prompt_tokens_by_source_created gauge
+vllm:prompt_tokens_by_source_created{engine="0",model_name="qwen3-30b-a3b",source="local_compute"} 1.7982109055433977e+09
+vllm:prompt_tokens_by_source_created{engine="0",model_name="qwen3-30b-a3b",source="local_cache_hit"} 1.798210905543411e+09
+vllm:prompt_tokens_by_source_created{engine="0",model_name="qwen3-30b-a3b",source="external_kv_transfer"} 1.7982109055434232e+09
+# HELP vllm:prompt_tokens_cached_total Number of cached prompt tokens (local + external).
+# TYPE vllm:prompt_tokens_cached_total counter
+vllm:prompt_tokens_cached_total{engine="0",model_name="qwen3-30b-a3b"} 6.8120336e+07
+# HELP vllm:prompt_tokens_cached_created Number of cached prompt tokens (local + external).
+# TYPE vllm:prompt_tokens_cached_created gauge
+vllm:prompt_tokens_cached_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055434527e+09
+# HELP vllm:generation_tokens_total Number of generation tokens processed.
+# TYPE vllm:generation_tokens_total counter
+vllm:generation_tokens_total{engine="0",model_name="qwen3-30b-a3b"} 472428.0
+# HELP vllm:generation_tokens_created Number of generation tokens processed.
+# TYPE vllm:generation_tokens_created gauge
+vllm:generation_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055434783e+09
+# HELP vllm:request_success_total Count of successfully processed requests.
+# TYPE vllm:request_success_total counter
+vllm:request_success_total{engine="0",finished_reason="stop",model_name="qwen3-30b-a3b"} 6943.0
+vllm:request_success_total{engine="0",finished_reason="length",model_name="qwen3-30b-a3b"} 3.0
+vllm:request_success_total{engine="0",finished_reason="abort",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_success_total{engine="0",finished_reason="error",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_success_total{engine="0",finished_reason="repetition",model_name="qwen3-30b-a3b"} 0.0
+# HELP vllm:request_success_created Count of successfully processed requests.
+# TYPE vllm:request_success_created gauge
+vllm:request_success_created{engine="0",finished_reason="stop",model_name="qwen3-30b-a3b"} 1.7982109055436015e+09
+vllm:request_success_created{engine="0",finished_reason="length",model_name="qwen3-30b-a3b"} 1.7982109055436182e+09
+vllm:request_success_created{engine="0",finished_reason="abort",model_name="qwen3-30b-a3b"} 1.7982109055436337e+09
+vllm:request_success_created{engine="0",finished_reason="error",model_name="qwen3-30b-a3b"} 1.7982109055436466e+09
+vllm:request_success_created{engine="0",finished_reason="repetition",model_name="qwen3-30b-a3b"} 1.7982109055436592e+09
+# HELP vllm:request_prompt_tokens Number of prefill tokens processed.
+# TYPE vllm:request_prompt_tokens histogram
+vllm:request_prompt_tokens_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_prompt_tokens_bucket{engine="0",le="100.0",model_name="qwen3-30b-a3b"} 31.0
+vllm:request_prompt_tokens_bucket{engine="0",le="200.0",model_name="qwen3-30b-a3b"} 174.0
+vllm:request_prompt_tokens_bucket{engine="0",le="500.0",model_name="qwen3-30b-a3b"} 652.0
+vllm:request_prompt_tokens_bucket{engine="0",le="1000.0",model_name="qwen3-30b-a3b"} 1135.0
+vllm:request_prompt_tokens_bucket{engine="0",le="2000.0",model_name="qwen3-30b-a3b"} 1806.0
+vllm:request_prompt_tokens_bucket{engine="0",le="5000.0",model_name="qwen3-30b-a3b"} 2666.0
+vllm:request_prompt_tokens_bucket{engine="0",le="10000.0",model_name="qwen3-30b-a3b"} 3359.0
+vllm:request_prompt_tokens_bucket{engine="0",le="20000.0",model_name="qwen3-30b-a3b"} 6060.0
+vllm:request_prompt_tokens_bucket{engine="0",le="50000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prompt_tokens_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prompt_tokens_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prompt_tokens_sum{engine="0",model_name="qwen3-30b-a3b"} 7.2881509e+07
+# HELP vllm:request_prompt_tokens_created Number of prefill tokens processed.
+# TYPE vllm:request_prompt_tokens_created gauge
+vllm:request_prompt_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055437303e+09
+# HELP vllm:request_generation_tokens Number of generation tokens processed.
+# TYPE vllm:request_generation_tokens histogram
+vllm:request_generation_tokens_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_generation_tokens_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 11.0
+vllm:request_generation_tokens_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 446.0
+vllm:request_generation_tokens_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 2750.0
+vllm:request_generation_tokens_bucket{engine="0",le="100.0",model_name="qwen3-30b-a3b"} 6348.0
+vllm:request_generation_tokens_bucket{engine="0",le="200.0",model_name="qwen3-30b-a3b"} 6728.0
+vllm:request_generation_tokens_bucket{engine="0",le="500.0",model_name="qwen3-30b-a3b"} 6924.0
+vllm:request_generation_tokens_bucket{engine="0",le="1000.0",model_name="qwen3-30b-a3b"} 6938.0
+vllm:request_generation_tokens_bucket{engine="0",le="2000.0",model_name="qwen3-30b-a3b"} 6941.0
+vllm:request_generation_tokens_bucket{engine="0",le="5000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_generation_tokens_bucket{engine="0",le="10000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_generation_tokens_bucket{engine="0",le="20000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_generation_tokens_bucket{engine="0",le="50000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_generation_tokens_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_generation_tokens_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_generation_tokens_sum{engine="0",model_name="qwen3-30b-a3b"} 472428.0
+# HELP vllm:request_generation_tokens_created Number of generation tokens processed.
+# TYPE vllm:request_generation_tokens_created gauge
+vllm:request_generation_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055438118e+09
+# HELP vllm:iteration_tokens_total Histogram of number of tokens per engine_step.
+# TYPE vllm:iteration_tokens_total histogram
+vllm:iteration_tokens_total_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 7534.0
+vllm:iteration_tokens_total_bucket{engine="0",le="8.0",model_name="qwen3-30b-a3b"} 15777.0
+vllm:iteration_tokens_total_bucket{engine="0",le="16.0",model_name="qwen3-30b-a3b"} 20219.0
+vllm:iteration_tokens_total_bucket{engine="0",le="32.0",model_name="qwen3-30b-a3b"} 25735.0
+vllm:iteration_tokens_total_bucket{engine="0",le="64.0",model_name="qwen3-30b-a3b"} 27995.0
+vllm:iteration_tokens_total_bucket{engine="0",le="128.0",model_name="qwen3-30b-a3b"} 28879.0
+vllm:iteration_tokens_total_bucket{engine="0",le="256.0",model_name="qwen3-30b-a3b"} 30249.0
+vllm:iteration_tokens_total_bucket{engine="0",le="512.0",model_name="qwen3-30b-a3b"} 30842.0
+vllm:iteration_tokens_total_bucket{engine="0",le="1024.0",model_name="qwen3-30b-a3b"} 31604.0
+vllm:iteration_tokens_total_bucket{engine="0",le="2048.0",model_name="qwen3-30b-a3b"} 32218.0
+vllm:iteration_tokens_total_bucket{engine="0",le="4096.0",model_name="qwen3-30b-a3b"} 32508.0
+vllm:iteration_tokens_total_bucket{engine="0",le="8192.0",model_name="qwen3-30b-a3b"} 32693.0
+vllm:iteration_tokens_total_bucket{engine="0",le="16384.0",model_name="qwen3-30b-a3b"} 32778.0
+vllm:iteration_tokens_total_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 32785.0
+vllm:iteration_tokens_total_count{engine="0",model_name="qwen3-30b-a3b"} 32785.0
+vllm:iteration_tokens_total_sum{engine="0",model_name="qwen3-30b-a3b"} 5.233601e+06
+# HELP vllm:iteration_tokens_total_created Histogram of number of tokens per engine_step.
+# TYPE vllm:iteration_tokens_total_created gauge
+vllm:iteration_tokens_total_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055438936e+09
+# HELP vllm:request_max_num_generation_tokens Histogram of maximum number of requested generation tokens.
+# TYPE vllm:request_max_num_generation_tokens histogram
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 11.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 446.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 2750.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="100.0",model_name="qwen3-30b-a3b"} 6348.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="200.0",model_name="qwen3-30b-a3b"} 6728.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="500.0",model_name="qwen3-30b-a3b"} 6924.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="1000.0",model_name="qwen3-30b-a3b"} 6938.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="2000.0",model_name="qwen3-30b-a3b"} 6941.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="5000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="10000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="20000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="50000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_max_num_generation_tokens_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_max_num_generation_tokens_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_max_num_generation_tokens_sum{engine="0",model_name="qwen3-30b-a3b"} 472428.0
+# HELP vllm:request_max_num_generation_tokens_created Histogram of maximum number of requested generation tokens.
+# TYPE vllm:request_max_num_generation_tokens_created gauge
+vllm:request_max_num_generation_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055439665e+09
+# HELP vllm:request_params_n Histogram of the n request parameter.
+# TYPE vllm:request_params_n histogram
+vllm:request_params_n_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_n_sum{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+# HELP vllm:request_params_n_created Histogram of the n request parameter.
+# TYPE vllm:request_params_n_created gauge
+vllm:request_params_n_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055440414e+09
+# HELP vllm:request_params_max_tokens Histogram of the max_tokens request parameter.
+# TYPE vllm:request_params_max_tokens histogram
+vllm:request_params_max_tokens_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="100.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="200.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="500.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="1000.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="2000.0",model_name="qwen3-30b-a3b"} 0.0
+vllm:request_params_max_tokens_bucket{engine="0",le="5000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_max_tokens_bucket{engine="0",le="10000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_max_tokens_bucket{engine="0",le="20000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_max_tokens_bucket{engine="0",le="50000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_max_tokens_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_max_tokens_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_params_max_tokens_sum{engine="0",model_name="qwen3-30b-a3b"} 2.8450816e+07
+# HELP vllm:request_params_max_tokens_created Histogram of the max_tokens request parameter.
+# TYPE vllm:request_params_max_tokens_created gauge
+vllm:request_params_max_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055441065e+09
+# HELP vllm:time_to_first_token_seconds Histogram of time to first token in seconds.
+# TYPE vllm:time_to_first_token_seconds histogram
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.001",model_name="qwen3-30b-a3b"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.005",model_name="qwen3-30b-a3b"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.01",model_name="qwen3-30b-a3b"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.02",model_name="qwen3-30b-a3b"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.04",model_name="qwen3-30b-a3b"} 0.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.06",model_name="qwen3-30b-a3b"} 13.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.08",model_name="qwen3-30b-a3b"} 46.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.1",model_name="qwen3-30b-a3b"} 100.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.25",model_name="qwen3-30b-a3b"} 396.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 1399.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="0.75",model_name="qwen3-30b-a3b"} 2459.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 3042.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 4707.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 5445.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="7.5",model_name="qwen3-30b-a3b"} 5816.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 6007.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6395.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6671.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="80.0",model_name="qwen3-30b-a3b"} 6807.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="160.0",model_name="qwen3-30b-a3b"} 6864.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="640.0",model_name="qwen3-30b-a3b"} 6918.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="2560.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:time_to_first_token_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:time_to_first_token_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:time_to_first_token_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 74445.85342860222
+# HELP vllm:time_to_first_token_seconds_created Histogram of time to first token in seconds.
+# TYPE vllm:time_to_first_token_seconds_created gauge
+vllm:time_to_first_token_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055441842e+09
+# HELP vllm:inter_token_latency_seconds Histogram of inter-token latency in seconds.
+# TYPE vllm:inter_token_latency_seconds histogram
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.01",model_name="qwen3-30b-a3b"} 4111.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.025",model_name="qwen3-30b-a3b"} 31246.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.05",model_name="qwen3-30b-a3b"} 102934.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.075",model_name="qwen3-30b-a3b"} 324382.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.1",model_name="qwen3-30b-a3b"} 325744.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.15",model_name="qwen3-30b-a3b"} 328211.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.2",model_name="qwen3-30b-a3b"} 345135.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 436466.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.4",model_name="qwen3-30b-a3b"} 452038.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 457025.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="0.75",model_name="qwen3-30b-a3b"} 463779.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 465403.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 465481.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 465481.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="7.5",model_name="qwen3-30b-a3b"} 465481.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 465481.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 465481.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 465481.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="80.0",model_name="qwen3-30b-a3b"} 465482.0
+vllm:inter_token_latency_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 465482.0
+vllm:inter_token_latency_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 465482.0
+vllm:inter_token_latency_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 54879.16260558739
+# HELP vllm:inter_token_latency_seconds_created Histogram of inter-token latency in seconds.
+# TYPE vllm:inter_token_latency_seconds_created gauge
+vllm:inter_token_latency_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055442939e+09
+# HELP vllm:request_time_per_output_token_seconds Histogram of time_per_output_token_seconds per request.
+# TYPE vllm:request_time_per_output_token_seconds histogram
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.01",model_name="qwen3-30b-a3b"} 46.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.025",model_name="qwen3-30b-a3b"} 321.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.05",model_name="qwen3-30b-a3b"} 673.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.075",model_name="qwen3-30b-a3b"} 1188.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.1",model_name="qwen3-30b-a3b"} 2578.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.15",model_name="qwen3-30b-a3b"} 4704.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.2",model_name="qwen3-30b-a3b"} 6378.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 6917.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.4",model_name="qwen3-30b-a3b"} 6944.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 6945.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="0.75",model_name="qwen3-30b-a3b"} 6945.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="7.5",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="80.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_time_per_output_token_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 857.9094648374586
+# HELP vllm:request_time_per_output_token_seconds_created Histogram of time_per_output_token_seconds per request.
+# TYPE vllm:request_time_per_output_token_seconds_created gauge
+vllm:request_time_per_output_token_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.798210905544381e+09
+# HELP vllm:e2e_request_latency_seconds Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds histogram
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 18.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 43.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="0.8",model_name="qwen3-30b-a3b"} 118.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 200.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1.5",model_name="qwen3-30b-a3b"} 325.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 453.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 591.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 1481.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 4260.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="15.0",model_name="qwen3-30b-a3b"} 5436.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 5860.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="30.0",model_name="qwen3-30b-a3b"} 6297.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6505.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 6627.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="60.0",model_name="qwen3-30b-a3b"} 6700.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="120.0",model_name="qwen3-30b-a3b"} 6813.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="240.0",model_name="qwen3-30b-a3b"} 6885.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="480.0",model_name="qwen3-30b-a3b"} 6905.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="960.0",model_name="qwen3-30b-a3b"} 6945.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="1920.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="7680.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:e2e_request_latency_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:e2e_request_latency_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:e2e_request_latency_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 129323.44825172424
+# HELP vllm:e2e_request_latency_seconds_created Histogram of e2e request latency in seconds.
+# TYPE vllm:e2e_request_latency_seconds_created gauge
+vllm:e2e_request_latency_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055444698e+09
+# HELP vllm:request_queue_time_seconds Histogram of time spent in WAITING phase for request.
+# TYPE vllm:request_queue_time_seconds histogram
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 2940.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 3269.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="0.8",model_name="qwen3-30b-a3b"} 3750.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 4035.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1.5",model_name="qwen3-30b-a3b"} 4479.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 4767.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 4972.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 5583.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 6044.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="15.0",model_name="qwen3-30b-a3b"} 6271.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6414.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="30.0",model_name="qwen3-30b-a3b"} 6591.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6674.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 6731.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="60.0",model_name="qwen3-30b-a3b"} 6768.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="120.0",model_name="qwen3-30b-a3b"} 6842.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="240.0",model_name="qwen3-30b-a3b"} 6898.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="480.0",model_name="qwen3-30b-a3b"} 6908.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="960.0",model_name="qwen3-30b-a3b"} 6945.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="1920.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="7680.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_queue_time_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_queue_time_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_queue_time_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 70250.54752830602
+# HELP vllm:request_queue_time_seconds_created Histogram of time spent in WAITING phase for request.
+# TYPE vllm:request_queue_time_seconds_created gauge
+vllm:request_queue_time_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.798210905544616e+09
+# HELP vllm:request_inference_time_seconds Histogram of time spent in RUNNING phase for request.
+# TYPE vllm:request_inference_time_seconds histogram
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 23.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 52.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="0.8",model_name="qwen3-30b-a3b"} 157.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 228.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1.5",model_name="qwen3-30b-a3b"} 372.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 504.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 692.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 2082.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 5683.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="15.0",model_name="qwen3-30b-a3b"} 6475.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6658.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="30.0",model_name="qwen3-30b-a3b"} 6797.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6836.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 6879.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="60.0",model_name="qwen3-30b-a3b"} 6904.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="120.0",model_name="qwen3-30b-a3b"} 6938.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="240.0",model_name="qwen3-30b-a3b"} 6940.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="480.0",model_name="qwen3-30b-a3b"} 6943.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="960.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="1920.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="7680.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_inference_time_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_inference_time_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_inference_time_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 57817.6328460474
+# HELP vllm:request_inference_time_seconds_created Histogram of time spent in RUNNING phase for request.
+# TYPE vllm:request_inference_time_seconds_created gauge
+vllm:request_inference_time_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055447094e+09
+# HELP vllm:request_prefill_time_seconds Histogram of time spent in PREFILL phase for request.
+# TYPE vllm:request_prefill_time_seconds histogram
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 2839.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 5399.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="0.8",model_name="qwen3-30b-a3b"} 6462.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 6655.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1.5",model_name="qwen3-30b-a3b"} 6882.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 6929.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 6939.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 6944.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 6944.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="15.0",model_name="qwen3-30b-a3b"} 6944.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6944.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="30.0",model_name="qwen3-30b-a3b"} 6945.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6945.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="60.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="120.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="240.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="480.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="960.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="1920.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="7680.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_time_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 2938.4702404600102
+# HELP vllm:request_prefill_time_seconds_created Histogram of time spent in PREFILL phase for request.
+# TYPE vllm:request_prefill_time_seconds_created gauge
+vllm:request_prefill_time_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055448005e+09
+# HELP vllm:request_decode_time_seconds Histogram of time spent in DECODE phase for request.
+# TYPE vllm:request_decode_time_seconds histogram
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.3",model_name="qwen3-30b-a3b"} 34.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.5",model_name="qwen3-30b-a3b"} 89.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="0.8",model_name="qwen3-30b-a3b"} 220.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 284.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1.5",model_name="qwen3-30b-a3b"} 432.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 608.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="2.5",model_name="qwen3-30b-a3b"} 838.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 2422.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 5823.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="15.0",model_name="qwen3-30b-a3b"} 6520.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6681.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="30.0",model_name="qwen3-30b-a3b"} 6802.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="40.0",model_name="qwen3-30b-a3b"} 6839.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 6880.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="60.0",model_name="qwen3-30b-a3b"} 6905.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="120.0",model_name="qwen3-30b-a3b"} 6938.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="240.0",model_name="qwen3-30b-a3b"} 6940.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="480.0",model_name="qwen3-30b-a3b"} 6943.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="960.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="1920.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="7680.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_decode_time_seconds_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_decode_time_seconds_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_decode_time_seconds_sum{engine="0",model_name="qwen3-30b-a3b"} 54879.16260558739
+# HELP vllm:request_decode_time_seconds_created Histogram of time spent in DECODE phase for request.
+# TYPE vllm:request_decode_time_seconds_created gauge
+vllm:request_decode_time_seconds_created{engine="0",model_name="qwen3-30b-a3b"} 1.798210905544885e+09
+# HELP vllm:request_num_preemptions Histogram of the number of times a request was preempted.
+# TYPE vllm:request_num_preemptions histogram
+vllm:request_num_preemptions_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="3.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="4.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_num_preemptions_sum{engine="0",model_name="qwen3-30b-a3b"} 1.0
+# HELP vllm:request_num_preemptions_created Histogram of the number of times a request was preempted.
+# TYPE vllm:request_num_preemptions_created gauge
+vllm:request_num_preemptions_created{engine="0",model_name="qwen3-30b-a3b"} 1.7982109055449789e+09
+# HELP vllm:request_prefill_kv_computed_tokens Histogram of new KV tokens computed during prefill (excluding cached tokens).
+# TYPE vllm:request_prefill_kv_computed_tokens histogram
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="1.0",model_name="qwen3-30b-a3b"} 2.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="2.0",model_name="qwen3-30b-a3b"} 2.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="5.0",model_name="qwen3-30b-a3b"} 9.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="10.0",model_name="qwen3-30b-a3b"} 36.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="20.0",model_name="qwen3-30b-a3b"} 65.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="50.0",model_name="qwen3-30b-a3b"} 417.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="100.0",model_name="qwen3-30b-a3b"} 2143.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="200.0",model_name="qwen3-30b-a3b"} 3789.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="500.0",model_name="qwen3-30b-a3b"} 4697.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="1000.0",model_name="qwen3-30b-a3b"} 5854.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="2000.0",model_name="qwen3-30b-a3b"} 6448.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="5000.0",model_name="qwen3-30b-a3b"} 6783.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="10000.0",model_name="qwen3-30b-a3b"} 6914.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="20000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="50000.0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_kv_computed_tokens_bucket{engine="0",le="+Inf",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_kv_computed_tokens_count{engine="0",model_name="qwen3-30b-a3b"} 6946.0
+vllm:request_prefill_kv_computed_tokens_sum{engine="0",model_name="qwen3-30b-a3b"} 4.761173e+06
+# HELP vllm:request_prefill_kv_computed_tokens_created Histogram of new KV tokens computed during prefill (excluding cached tokens).
+# TYPE vllm:request_prefill_kv_computed_tokens_created gauge
+vllm:request_prefill_kv_computed_tokens_created{engine="0",model_name="qwen3-30b-a3b"} 1.79821090554504e+09
+# HELP vllm:cache_config_info Information of the LLMEngine CacheConfig
+# TYPE vllm:cache_config_info gauge
+vllm:cache_config_info{_block_size_resolved="True",block_size="16",cache_dtype="auto",enable_mamba_fine_grained_prefix_cache="False",enable_prefix_caching="True",engine="0",gpu_memory_utilization="0.88",is_attention_free="False",kv_cache_dtype_skip_layers="[]",kv_cache_layout="None",kv_cache_max_concurrency="4.029296875",kv_cache_memory_bytes="None",kv_cache_size_tokens="264064",kv_offloading_backend="native",kv_offloading_size="100.0",kv_sharing_fast_prefill="False",mamba_block_size="None",mamba_cache_dtype="auto",mamba_cache_mode="none",mamba_page_size_padded="None",mamba_ssm_cache_dtype="auto",num_cpu_blocks="None",num_gpu_blocks="16504",num_gpu_blocks_override="None",prefix_cache_retention_interval="0",prefix_caching_hash_algo="sha256",prefix_match_unit="None",replayssm_buffer_len="16",skip_page_size_padded="None",sliding_window="None",use_kda_recoverssm="False",use_replayssm="False",user_specified_block_size="False",user_specified_mamba_block_size="False"} 1.0
+# HELP http_requests_total Total number of requests by method, status and handler.
+# TYPE http_requests_total counter
+http_requests_total{handler="/v1/chat/completions",method="POST",status="2xx"} 6946.0
+# HELP http_requests_created Total number of requests by method, status and handler.
+# TYPE http_requests_created gauge
+http_requests_created{handler="/v1/chat/completions",method="POST",status="2xx"} 1.7982109094715798e+09
+# HELP http_request_size_bytes Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes summary
+http_request_size_bytes_count{handler="/v1/chat/completions"} 6946.0
+http_request_size_bytes_sum{handler="/v1/chat/completions"} 2.95408149e+08
+# HELP http_request_size_bytes_created Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes_created gauge
+http_request_size_bytes_created{handler="/v1/chat/completions"} 1.7982109094716537e+09
+# HELP http_response_size_bytes Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes summary
+http_response_size_bytes_count{handler="/v1/chat/completions"} 6946.0
+http_response_size_bytes_sum{handler="/v1/chat/completions"} 7.313624e+06
+# HELP http_response_size_bytes_created Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes_created gauge
+http_response_size_bytes_created{handler="/v1/chat/completions"} 1.7982109094717376e+09
+# HELP http_request_duration_highr_seconds Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds histogram
+http_request_duration_highr_seconds_bucket{le="0.01"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.025"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.05"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.075"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.1"} 0.0
+http_request_duration_highr_seconds_bucket{le="0.25"} 13.0
+http_request_duration_highr_seconds_bucket{le="0.5"} 43.0
+http_request_duration_highr_seconds_bucket{le="0.75"} 102.0
+http_request_duration_highr_seconds_bucket{le="1.0"} 197.0
+http_request_duration_highr_seconds_bucket{le="1.5"} 325.0
+http_request_duration_highr_seconds_bucket{le="2.0"} 452.0
+http_request_duration_highr_seconds_bucket{le="2.5"} 587.0
+http_request_duration_highr_seconds_bucket{le="3.0"} 777.0
+http_request_duration_highr_seconds_bucket{le="3.5"} 916.0
+http_request_duration_highr_seconds_bucket{le="4.0"} 1080.0
+http_request_duration_highr_seconds_bucket{le="4.5"} 1268.0
+http_request_duration_highr_seconds_bucket{le="5.0"} 1478.0
+http_request_duration_highr_seconds_bucket{le="7.5"} 3022.0
+http_request_duration_highr_seconds_bucket{le="10.0"} 4259.0
+http_request_duration_highr_seconds_bucket{le="30.0"} 6297.0
+http_request_duration_highr_seconds_bucket{le="60.0"} 6700.0
+http_request_duration_highr_seconds_bucket{le="+Inf"} 6946.0
+http_request_duration_highr_seconds_count 6946.0
+http_request_duration_highr_seconds_sum 129396.01717939856
+# HELP http_request_duration_highr_seconds_created Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds_created gauge
+http_request_duration_highr_seconds_created 1.7982109056924002e+09
+# HELP http_request_duration_seconds Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="0.1",method="POST"} 0.0
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="0.5",method="POST"} 43.0
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="1.0",method="POST"} 197.0
+http_request_duration_seconds_bucket{handler="/v1/chat/completions",le="+Inf",method="POST"} 6946.0
+http_request_duration_seconds_count{handler="/v1/chat/completions",method="POST"} 6946.0
+http_request_duration_seconds_sum{handler="/v1/chat/completions",method="POST"} 129396.01717939856
+# HELP http_request_duration_seconds_created Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{handler="/v1/chat/completions",method="POST"} 1.798210909471828e+09

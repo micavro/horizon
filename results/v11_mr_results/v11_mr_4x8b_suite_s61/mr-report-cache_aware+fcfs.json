@@ -1,0 +1,135 @@
+{
+ "arm": "cache_aware+fcfs",
+ "replicas": [
+  {
+   "replica": 0,
+   "prompt_tokens": 28462929.0,
+   "prefix_hits": 15266064.0,
+   "local_compute": 3491921.0,
+   "gpu_hit": 15266064.0,
+   "cpu_hit": 9704944.0,
+   "computed": 3491921.0,
+   "generation_tokens": 209038.0,
+   "preemptions": 11.0,
+   "queries": 28462929.0
+  },
+  {
+   "replica": 1,
+   "prompt_tokens": 20683070.0,
+   "prefix_hits": 8970624.0,
+   "local_compute": 2565998.0,
+   "gpu_hit": 8970624.0,
+   "cpu_hit": 9146448.0,
+   "computed": 2565998.0,
+   "generation_tokens": 175568.0,
+   "preemptions": 4.0,
+   "queries": 20683070.0
+  },
+  {
+   "replica": 2,
+   "prompt_tokens": 25622747.0,
+   "prefix_hits": 14289584.0,
+   "local_compute": 4151739.0,
+   "gpu_hit": 14289584.0,
+   "cpu_hit": 7181424.0,
+   "computed": 4151739.0,
+   "generation_tokens": 272628.0,
+   "preemptions": 22.0,
+   "queries": 25622747.0
+  },
+  {
+   "replica": 3,
+   "prompt_tokens": 30187543.0,
+   "prefix_hits": 13877488.0,
+   "local_compute": 3905351.0,
+   "gpu_hit": 13877488.0,
+   "cpu_hit": 12404704.0,
+   "computed": 3905351.0,
+   "generation_tokens": 208063.0,
+   "preemptions": 7.0,
+   "queries": 30187543.0
+  }
+ ],
+ "cluster": {
+  "prompt_tokens": 104956289.0,
+  "prefix_hits": 52403760.0,
+  "local_compute": 14115009.0,
+  "gpu_hit": 52403760.0,
+  "cpu_hit": 38437520.0,
+  "computed": 14115009.0,
+  "generation_tokens": 865297.0,
+  "preemptions": 44.0,
+  "queries": 104956289.0,
+  "hit_ratio": 0.8655,
+  "prefix_query_hit_ratio": 0.4993
+ },
+ "load_balance": {
+  "computed_share": [
+   0.2474,
+   0.1818,
+   0.2941,
+   0.2767
+  ],
+  "computed_max_over_mean": 1.1765,
+  "generation_max_over_mean": 1.2603
+ },
+ "client_tokens": {
+  "calls": 10458,
+  "prompt_tokens": 104956289,
+  "cached_tokens": 90841280,
+  "computed_tokens": 14115009,
+  "hit_ratio": 0.8655
+ },
+ "jct": {
+  "n": 200,
+  "mean": 303.88,
+  "p50": 152.7,
+  "p95": 951.72,
+  "p99": 1075.88
+ },
+ "router": {
+  "calls": 10458,
+  "completed": 10458,
+  "errors": 0,
+  "cancelled": 0,
+  "cold": 4,
+  "stay": 8596,
+  "migrations": 1092,
+  "spills": 114,
+  "colocated_branches": 456,
+  "pingpong": 430,
+  "new_tokens_dropped": 0,
+  "per_replica": [
+   2473,
+   3218,
+   2264,
+   2503
+  ],
+  "hit_mae_tokens": 882.28,
+  "hit_mae_ratio": 0.1256,
+  "overhead_ms_p50": 2.394,
+  "overhead_ms_p99": 24.183,
+  "tokens_per_char": 0.2451,
+  "decision_kinds": {
+   "cold": 4,
+   "stay": 8596,
+   "new": 196,
+   "colocate": 456,
+   "migrate": 1092,
+   "spill": 114
+  },
+  "hit_mae_tokens_from_log": 882.28,
+  "migration_rate": 0.1044,
+  "pingpong_per_migration": 0.3938,
+  "policy": {
+   "policy": "cache_aware",
+   "cache_threshold": 0.3,
+   "balance_abs_threshold": 64,
+   "balance_rel_threshold": 1.5,
+   "eviction_interval_secs": 60,
+   "max_tree_size": 67108864,
+   "source": "sglang-router 0.3.2 router_args.py (pinned wheel sha256 ba5a2495...1548eb)",
+   "algorithm": "imbalanced iff (max_load - min_load) > abs AND max_load > min_load * rel -> shortest queue; else match_rate > cache_threshold -> best-match worker; else worker with the smallest tree"
+  }
+ }
+}
